@@ -1,0 +1,19 @@
+{
+  "name": "orion-neural-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Orquestração npm para neural-core (Python) e neural-runtime (Go).",
+  "scripts": {
+    "install:python": "cd neural-core && (test -d pyvenv || python3 -m venv pyvenv) && ./pyvenv/bin/pip install -U pip setuptools wheel && ./pyvenv/bin/pip install -r requirements.txt",
+    "install:go": "cd neural-runtime && go mod download",
+    "install:all": "npm run install:python && npm run install:go",
+    "train": "cd neural-core && ./pyvenv/bin/python -m orion_neural.training.runTraining --dataset toyDataset.jsonl",
+    "infer": "cd neural-core && ./pyvenv/bin/python -m orion_neural.inference.runGenerate",
+    "export:orion": "cd neural-core && ./pyvenv/bin/python -m orion_neural.serialization.runExportOrion",
+    "load:orion": "cd neural-core && ./pyvenv/bin/python -m orion_neural.serialization.runLoadOrion",
+    "start": "cd neural-runtime && go run ./cmd/orionruntime -addr :8080 -model ../storage/models/active/model.orion",
+    "build:runtime": "cd neural-runtime && go build -o orionruntime ./cmd/orionruntime",
+    "reset:training": "find storage/models/training -maxdepth 1 -type d -name 'run_*' -exec rm -rf {} +",
+    "reset:venv": "rm -rf neural-core/pyvenv"
+  }
+}

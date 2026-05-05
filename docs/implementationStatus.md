@@ -2,11 +2,13 @@
 
 Este ficheiro regista **entregas concretas** já existentes no repositório (código, configs, CLIs, contratos). Deve ser **atualizado** sempre que uma fase ou funcionalidade relevante for concluída. O plano macro continua em **`developmentPlan.md`**.
 
+Para **correr a V1 local** (treinar, binário, Go) sem percorrer todas as fases aqui: **`docs/runV1.md`**. Na raiz do repo, **`package.json`** expõe atalhos (`npm run train`, `npm run export:orion`, `npm run start`, etc.).
+
 ---
 
 ## Fase 0 — Fundação do repositório e ambientes
 
-- Estrutura de pastas (`neural-core/`, `neural-runtime/`, `storage/`, `docker/`, `docs/`).
+- Estrutura de pastas: `neural-core/orion_neural/`, `neural-runtime/cmd/` + `internal/`, `storage/`, `docker/`, `docs/` (sem pastas placeholder vazias ao nível de `neural-core/` ou `neural-runtime/`).
 - Ambiente Python em **`neural-core/pyvenv`**; dependências em **`neural-core/pyproject.toml`** e **`neural-core/requirements.txt`** (pacote instalável `pip install -e .`).
 - Módulo Go base: **`neural-runtime/go.mod`**.
 - **`.gitignore`** ajustado ao projeto (artefatos de modelo, treino, venv, segredos, etc.).
@@ -63,11 +65,23 @@ Este ficheiro regista **entregas concretas** já existentes no repositório (có
 
 ---
 
+## Fase 7 — Runtime Go (`model.orion`)
+
+- **`neural-runtime/cmd/orionruntime`**: binário HTTP com timeouts no servidor.
+- **Loader:** `internal/orionformat` — header V1, SHA-256 do blob cifrado, **AES-256-GCM** (`crypto/aes` + `cipher.NewGCM`), parse do payload `ORPY01` (config JSON, vocab JSON, tensores float32).
+- **Pesos em memória:** mapa nome → tensor denso `[]float32` (sem CGO); forward espelha `MiniTransformerLM` V1.
+- **Tokenizer Go:** regex Unicode próxima do Python; decode com tokens especiais e `__unused_`.
+- **API Gin:** `GET /health`, `POST /v1/complete` com `{"prompt":"..."}`.
+- **Ambiente:** `ORION_MODEL_AES_KEY` (obrigatório), `ORION_MODEL_PATH` ou flag `-model`.
+- Instruções: **`neural-runtime/README.md`**.
+
+---
+
 ## Ainda não implementado (referência rápida)
 
 | Fase / tema | Estado |
 |-------------|--------|
-| Fase 7 — Runtime Go (API, loader de `.orion`, integração Orion Engine) | Só `go.mod` inicial |
+| Fase 7 — Integração Orion Engine (roteamento “Engine primeiro”) | Fora deste repo; API local pronta |
 | Fases 8–11 | Jobs, promotion, fallback learning, métricas de produto, Docker — ver **`developmentPlan.md`** |
 | Compressão opcional / assinatura assimétrica no `.orion` | Não feito |
 
@@ -78,10 +92,12 @@ Este ficheiro regista **entregas concretas** já existentes no repositório (có
 | Documento | Conteúdo |
 |-----------|----------|
 | **`developmentPlan.md`** | Roteiro por fases e critérios de pronto |
+| **`runV1.md`** | Treino, `model.orion` e runtime Go num só fluxo local |
 | **`README.md`** (em `docs/`) | Visão de produto e arquitetura |
 | **`docs.md`** | Pipeline e dimensões V1 |
 | **`modelOrionContract.md`** | Contrato e layout do ficheiro `model.orion` |
+| **`neural-runtime/README.md`** | Compilar, variáveis de ambiente, API HTTP do runtime Go |
 
 ---
 
-*Última atualização do registo: alinhada à conclusão da Fase 6 no núcleo Python; atualizar este ficheiro ao fechar novas fases.*
+*Última atualização do registo: inclui Fase 7 (runtime Go); atualizar ao fechar novas fases.*

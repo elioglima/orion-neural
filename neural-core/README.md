@@ -2,6 +2,13 @@
 
 Pacote **`orion_neural`**: carregamento de dataset, tokenizer, modelo Transformer mini (V1), treino em CPU e inferência greedy. A configuração ativa do modelo e do treino está em **`../storage/configs/modelConfigV1.json`** (relativo à raiz do repositório).
 
+## Estrutura (`neural-core/` vs `orion_neural/`)
+
+- **`neural-core/`** — pasta do **projeto Python** na raiz do monorepo: `pyproject.toml`, `requirements.txt`, venv recomendado (`pyvenv/`), e o código instalável.
+- **`neural-core/orion_neural/`** — o **pacote importável** (`import orion_neural`, `python -m orion_neural.training.runTraining`). O nome da pasta tem de coincidir com o módulo Python; o `pyproject.toml` declara `include = ["orion_neural*"]`.
+
+Ou seja: **não é duplicação errada** — `neural-core` é o *workspace* do núcleo; `orion_neural` é a biblioteca. No repositório, **`neural-runtime/`** é o módulo **Go** (com `cmd/` e `internal/`), separado do Python.
+
 ## Pré-requisitos
 
 - Python **3.13+** recomendado (ambiente local testado com 3.13).
@@ -92,6 +99,8 @@ python -m orion_neural.serialization.runLoadOrion \
 ```
 
 Detalhe do formato: **`../docs/modelOrionContract.md`**.
+
+**Consumo em Go:** após exportar `model.orion`, o serviço em **`../neural-runtime/`** carrega o mesmo formato (ver **`../neural-runtime/README.md`**).
 
 ## Resolução da raiz do repositório
 

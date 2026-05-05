@@ -1,6 +1,6 @@
 # Contrato do arquivo `model.orion` (Orion Neural)
 
-Este documento fixa o **contrato lógico** do artefato binário `model.orion` para implementações em Python (`neural-core/serialization/`) e Go (`neural-runtime/loaders/`). Detalhes de layout byte-a-byte serão definidos na Fase 6; aqui permanecem **campos obrigatórios**, **semântica** e **evolução por versão**.
+Este documento fixa o **contrato lógico** do artefato binário `model.orion` para implementações em Python (`neural-core/orion_neural/serialization/`) e Go (`neural-runtime/internal/orionformat/`). Detalhes de layout byte-a-byte serão definidos na Fase 6; aqui permanecem **campos obrigatórios**, **semântica** e **evolução por versão**.
 
 ---
 

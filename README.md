@@ -37,9 +37,13 @@ O repositório está sob a **[PolyForm Noncommercial License 1.0.0](LICENSE)** (
 | Treino + checkpoints + métricas | Fase 4 — `orion_neural.training`, `storage/models/training/run_*` |
 | Inferência greedy | Fase 5 — `orion_neural.inference` |
 | Serialização binária + AES (`model.orion`) | Fase 6 — `orion_neural.serialization`, ver `docs/modelOrionContract.md` |
-| Runtime Go (API, loader) | Fase 7 — `neural-runtime/` com `go.mod` |
+| Runtime Go (API, loader `.orion`) | Fase 7 — `neural-runtime/` (`cmd/orionruntime`, ver `neural-runtime/README.md`) |
 
 Detalhe das fases e entregáveis: **`docs/developmentPlan.md`**.
+
+## Foco atual: LLM V1 local
+
+O trabalho prioritário é **rodar a V1 completa** no teu ambiente: **treinar** → **checkpoint** → **binário `model.orion`** → **runtime Go** que lê o binário e responde na API. Roteiro único passo a passo: **`docs/runV1.md`**. Estado do código por fase: **`docs/implementationStatus.md`**.
 
 ## Como correr o núcleo Python
 
@@ -54,6 +58,28 @@ pip install -r requirements.txt
 python -m orion_neural.training.runTraining --dataset toyDataset.jsonl
 python -m orion_neural.inference.runGenerate --checkpoint ../storage/models/training/run_<timestamp>/checkpoint.pt --prompt "Olá"
 ```
+
+**Runtime Go** (ficheiro cifrado `model.orion`): ver **`neural-runtime/README.md`** (`ORION_MODEL_AES_KEY`, `./orionruntime -model ../storage/models/active/model.orion`).
+
+## Scripts npm (raiz)
+
+Com **Node.js** instalado, na raiz do repositório podes usar o [`package.json`](package.json) como atalho (não há dependências npm; só orquestração):
+
+| Comando | Efeito |
+|--------|--------|
+| `npm run install:python` | Cria `neural-core/pyvenv` se faltar e instala `requirements.txt`. |
+| `npm run install:go` | `go mod download` em `neural-runtime/`. |
+| `npm run install:all` | `install:python` + `install:go`. |
+| `npm run train` | Treino com dataset padrão `toyDataset.jsonl` (passa mais flags com `npm run train -- --epochs 5`). |
+| `npm run infer -- --checkpoint ../storage/models/training/run_.../checkpoint.pt --prompt "Olá"` | Geração a partir de um checkpoint. |
+| `npm run export:orion -- --checkpoint ... --output ...` | Exporta `model.orion` (define `ORION_MODEL_AES_KEY` no ambiente). |
+| `npm run load:orion -- --orion ../storage/models/active/model.orion` | Carrega/valida um `.orion` (opcional `--verify-checkpoint`). |
+| `npm run start` | Sobe o runtime Go (`go run`, modelo em `storage/models/active/model.orion`; exige `ORION_MODEL_AES_KEY`). |
+| `npm run build:runtime` | Compila o binário `neural-runtime/orionruntime`. |
+| `npm run reset:training` | Remove pastas `storage/models/training/run_*`. |
+| `npm run reset:venv` | Apaga `neural-core/pyvenv`. |
+
+Detalhe de cada ferramenta: **`neural-core/README.md`** e **`neural-runtime/README.md`**.
 
 ## Estrutura principal do repositório
 
@@ -71,6 +97,7 @@ orionNeural/
 ## Documentação
 
 - **O que já foi implementado (registo):** [`docs/implementationStatus.md`](docs/implementationStatus.md)
+- **Correr a V1 local (treino + binário + Go):** [`docs/runV1.md`](docs/runV1.md)
 - **Produto e arquitetura:** `docs/README.md`
 - **Dimensões e pipeline neural (V1):** `docs/docs.md`
 - **Plano de desenvolvimento:** `docs/developmentPlan.md`
@@ -78,6 +105,7 @@ orionNeural/
 
 ## Próximos passos sugeridos
 
-- Refinar **Fase 6** (compressão opcional, assinatura, alinhamento com loader Go).
-- Evoluir **`neural-runtime`** para carregar o modelo e expor API HTTP alinhada ao Orion Engine.
-- Atualizar **este README** sempre que uma fase fechar ou mudar o fluxo de execução.
+- Manter o fluxo **V1 local** documentado em **`docs/runV1.md`** (treino, binário, Go).
+- **Docker** local e **Fases 8–10** (promotion, fallback, métricas) quando fizer sentido após a V1 estável no dia-a-dia.
+- Refinar **Fase 6** (compressão opcional, assinatura) se precisares de evolução do formato.
+- Integrar **`neural-runtime`** com o **Orion Engine** (fora deste repo).

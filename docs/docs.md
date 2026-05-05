@@ -82,21 +82,19 @@ Workers / Jobs
 orion-neural/
 │
 ├── neural-core/
-│   ├── tokenizer/
-│   ├── embeddings/
-│   ├── transformer/
-│   ├── training/
-│   ├── inference/
-│   ├── serialization/
-│   └── validation/
+│   ├── orion_neural/
+│   │   ├── tokenizer/
+│   │   ├── transformer/
+│   │   ├── training/
+│   │   ├── inference/
+│   │   ├── serialization/
+│   │   └── validation/
+│   ├── pyproject.toml
+│   └── requirements.txt
 │
 ├── neural-runtime/
-│   ├── api/
-│   ├── router/
-│   ├── fallback/
-│   ├── jobs/
-│   ├── registry/
-│   └── loaders/
+│   ├── cmd/orionruntime/
+│   └── internal/
 │
 ├── storage/
 │   ├── models/

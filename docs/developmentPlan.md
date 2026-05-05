@@ -2,6 +2,10 @@
 
 Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem certa. A especificação de produto e arquitetura está em **`docs/README.md`** (visão ampla, fluxos, storage, roadmap) e **`docs/docs.md`** (detalhe da rede V1, dimensões, pipelines). Aqui consolidamos **fases**, **entregáveis**, **dependências** e **critérios de pronto** para você pedir cada etapa no chat conforme avançarmos.
 
+**Âmbito por enquanto:** o **objetivo operacional** deste plano é **sempre local** — desenvolvimento na tua máquina e, quando existir, Docker/compose **só no host local**. Não tratamos cloud, deploy remoto, registry nem CI como requisito até decisão explícita em contrário.
+
+**Execução V1 (LLM) end-to-end** — treino Python, `model.orion`, runtime Go: **`docs/runV1.md`**.
+
 ---
 
 ## Como usar este plano
@@ -15,6 +19,7 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 
 ## Princípios fixos (extraídos da documentação)
 
+- **Local primeiro:** entregáveis e critérios de pronto assumem **ambiente local**; integrações remotas ou de produção entram só quando o plano for explicitamente alargado.
 - **Ordem de uso no produto:** Orion Engine →, se necessário, **Orion Neural** →, se necessário, GPT/Claude/Meta; respostas alimentam aprendizado (`README.md` §3).
 - **Dataset:** JSONL mínimo `input`/`output`; formato rico opcional com `source`, `approved`, `tags`, `language` (`README.md` §6).
 - **Fluxo de dados:** `pending/` → validação → `approved/` → treino → `trained/` (`README.md` §7).
@@ -31,7 +36,7 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 | Core neural | `neural-core/` | Python, PyTorch, tokenizer, modelo, treino, inferência, serialização (lado Python) |
 | Runtime | `neural-runtime/` | Go, API, carregamento do modelo, jobs, integração |
 | Dados e artefatos | `storage/` | datasets, modelos, vocab, configs |
-| Infra local | `docker/` | Opcional: imagens para treino/inferência |
+| Infra local | `docker/` | Opcional: imagens para treino/inferência **no host local** |
 | Documentação | `docs/` | README, docs técnicos, **este plano** |
 
 ---
@@ -70,7 +75,7 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 
 ---
 
-# Fase 2 — Tokenização (`neural-core/tokenizer/`)
+# Fase 2 — Tokenização (`neural-core/orion_neural/tokenizer/`)
 
 **Objetivo:** texto ↔ IDs determinísticos, reprodutíveis entre treino e inferência.
 
@@ -89,7 +94,7 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 
 ---
 
-# Fase 3 — Núcleo do modelo (`neural-core/embeddings/`, `transformer/`)
+# Fase 3 — Núcleo do modelo (`neural-core/orion_neural/transformer/`)
 
 **Objetivo:** implementar o mini Transformer autoregressivo descrito em `docs.md` (uma camada ou o mínimo necessário para V1).
 
@@ -110,7 +115,7 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 
 ---
 
-# Fase 4 — Treinamento (`neural-core/training/`)
+# Fase 4 — Treinamento (`neural-core/orion_neural/training/`)
 
 **Objetivo:** loop supervisionado “próximo token” alinhado a `README.md` §9 e `docs.md` §“Pipeline de Treinamento”.
 
@@ -131,7 +136,7 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 
 ---
 
-# Fase 5 — Inferência e geração (`neural-core/inference/`)
+# Fase 5 — Inferência e geração (`neural-core/orion_neural/inference/`)
 
 **Objetivo:** produzir texto a partir de prompt usando o mesmo modelo e tokenizer.
 
@@ -149,7 +154,7 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 
 ---
 
-# Fase 6 — Serialização e segurança (`neural-core/serialization/` + validação)
+# Fase 6 — Serialização e segurança (`neural-core/orion_neural/serialization/` + validação)
 
 **Objetivo:** arquivo `model.orion` conforme `README.md` §10–12 e `docs.md` (header + payload).
 
@@ -159,7 +164,7 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 | 6.2 | Header público | magic `ORION`, `version`, `model_id`, `created_at`, `checksum`, indicação AES-256. |
 | 6.3 | Criptografia AES-256 do payload | Chave fora do repo; fluxo de load no runtime valida checksum antes de decrypt. |
 | 6.4 | Compressão (se na V1) | Opcional; se adiar, documentar como “V1.1”. |
-| 6.5 | Validação pós-load | Testar que pesos carregados batem com forward de referência (`neural-core/validation/`). |
+| 6.5 | Validação pós-load | Testar que pesos carregados batem com forward de referência (`neural-core/orion_neural/validation/`). |
 
 **Pronto quando:** fluxo **exportar** (Python) e **importar** (Python primeiro; Go na Fase 7) reproduz mesma inferência byte-a-byte de pesos.
 
@@ -184,6 +189,8 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 **Pronto quando:** runtime Go responde com latência medida em ambiente local usando `active/model.orion` de teste.
 
 **Depende de:** Fase 6 (formato estável). Pode avançar em paralelo com **stub** de loader se o binário ainda não existir, mas o plano recomenda fechar 6 antes de “terminar” 7.
+
+**Implementação:** `neural-runtime/cmd/orionruntime`, `internal/orionformat` (loader + GCM), `internal/model` (pesos em memória como tensores float32 densos, inferência em Go puro), `internal/api` (Gin: `/health`, `POST /v1/complete`), chave `ORION_MODEL_AES_KEY`, caminho `ORION_MODEL_PATH` ou `-model`. Ver **`neural-runtime/README.md`**.
 
 ---
 
@@ -235,17 +242,17 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 
 ---
 
-# Fase 11 — Docker e reprodutibilidade de ambiente
+# Fase 11 — Docker e reprodutibilidade de ambiente (escopo local)
 
-**Objetivo:** `docker/` para builds previsíveis (`README.md` §5).
+**Objetivo:** `docker/` para builds previsíveis na **máquina de desenvolvimento** (`README.md` §5). **Fora de escopo nesta fase:** pipelines de CI/CD, registry remoto e deploy — só o que for útil para correr treino/runtime de forma repetível **localmente**.
 
 | # | Entregável | Notas |
 |---|------------|--------|
 | 11.1 | Imagem de treino | Python + dependências fixadas (requirements/poetry — decisão do time). |
 | 11.2 | Imagem de runtime | Go + bibliotecas crypto necessárias. |
-| 11.3 | Compose opcional | Subir API + volume `storage/`. |
+| 11.3 | Compose opcional | Subir API + volume `storage/` no host (dev local). |
 
-**Pronto quando:** `docker build` e um smoke test documentado funcionam em máquina limpa.
+**Pronto quando:** `docker build` / `docker compose` e um smoke test documentado funcionam numa máquina limpa **local**; quem quiser CI reutiliza as mesmas imagens mais tarde, sem ser requisito desta etapa.
 
 ---
 
@@ -264,7 +271,7 @@ Cada item só entra no plano ativo depois de fechar **export/import** estável (
 2. Fase 6 (empacotar e proteger o modelo).  
 3. Fase 7 (Go consome `model.orion`).  
 4. Fases 8–10 (operação e aprendizado contínuo).  
-5. Fase 11 (Docker) pode iniciar após Fase 4 ou em paralelo, conforme necessidade de CI.
+5. Fase 11 (Docker) **deve ser feita** e pode iniciar após Fase 4 ou em paralelo; **âmbito apenas local** (reprodutibilidade no dev), sem obrigação de CI neste passo.
 
 ---
 
