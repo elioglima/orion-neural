@@ -36,7 +36,7 @@ O repositório está sob a **[PolyForm Noncommercial License 1.0.0](LICENSE)** (
 | Mini Transformer (V1) | Fase 3 — `orion_neural.transformer` |
 | Treino + checkpoints + métricas | Fase 4 — `orion_neural.training`, `storage/models/training/run_*` |
 | Inferência greedy | Fase 5 — `orion_neural.inference` |
-| Serialização binária + AES (`model.orion`) | Fase 6 — planeada |
+| Serialização binária + AES (`model.orion`) | Fase 6 — `orion_neural.serialization`, ver `docs/modelOrionContract.md` |
 | Runtime Go (API, loader) | Fase 7 — `neural-runtime/` com `go.mod` |
 
 Detalhe das fases e entregáveis: **`docs/developmentPlan.md`**.
@@ -62,7 +62,7 @@ orionNeural/
 ├── neural-core/          # Python: pacote orion_neural (README com comandos)
 ├── neural-runtime/       # Go: módulo em go.mod
 ├── storage/              # configs, datasets, vocab, modelos
-├── docs/                 # README de produto, plano, contratos
+├── docs/                 # README de produto, plano, contratos, estado de implementação
 ├── docker/
 ├── LICENSE
 └── README.md             # este ficheiro (evolutivo)
@@ -70,6 +70,7 @@ orionNeural/
 
 ## Documentação
 
+- **O que já foi implementado (registo):** [`docs/implementationStatus.md`](docs/implementationStatus.md)
 - **Produto e arquitetura:** `docs/README.md`
 - **Dimensões e pipeline neural (V1):** `docs/docs.md`
 - **Plano de desenvolvimento:** `docs/developmentPlan.md`
@@ -77,6 +78,6 @@ orionNeural/
 
 ## Próximos passos sugeridos
 
-- Implementar **Fase 6** (export/import `model.orion` com header e payload cifrado).
+- Refinar **Fase 6** (compressão opcional, assinatura, alinhamento com loader Go).
 - Evoluir **`neural-runtime`** para carregar o modelo e expor API HTTP alinhada ao Orion Engine.
 - Atualizar **este README** sempre que uma fase fechar ou mudar o fluxo de execução.

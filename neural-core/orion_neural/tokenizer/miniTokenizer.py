@@ -3,7 +3,7 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
-from typing import Dict, List, Mapping, Sequence
+from typing import Any, Dict, List, Mapping, Sequence
 
 from orion_neural.validation.datasetRecord import DatasetRecord
 from orion_neural.validation.modelConfig import ModelConfigV1
@@ -88,6 +88,15 @@ class MiniTokenizer:
     @staticmethod
     def load(path: Path, config: ModelConfigV1) -> MiniTokenizer:
         raw = json.loads(path.read_text(encoding="utf-8"))
+        return MiniTokenizer._fromVocabDict(raw, config)
+
+    @staticmethod
+    def loadFromJsonBytes(data: bytes, config: ModelConfigV1) -> MiniTokenizer:
+        raw = json.loads(data.decode("utf-8"))
+        return MiniTokenizer._fromVocabDict(raw, config)
+
+    @staticmethod
+    def _fromVocabDict(raw: Mapping[str, Any], config: ModelConfigV1) -> MiniTokenizer:
         token_to_id_raw = raw["tokenToId"]
         id_to_token_raw = raw["idToToken"]
         if not isinstance(token_to_id_raw, dict) or not isinstance(id_to_token_raw, list):

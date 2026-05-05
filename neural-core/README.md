@@ -62,13 +62,45 @@ python -m orion_neural.inference.runGenerate \
 
 A config e o vocabulário lidos são os da raiz do repo (`storage/configs/modelConfigV1.json` e `storage/vocab/vocabulary.json`). Garanta que o vocabulário corresponde ao treino que produziu o checkpoint (ou volte a treinar para alinhar).
 
+## Exportar e carregar `model.orion` (Fase 6)
+
+Define **`ORION_MODEL_AES_KEY`**: 32 bytes em **hexadecimal (64 caracteres)** ou **Base64** (44 caracteres típicos). Exemplo de hex: `export ORION_MODEL_AES_KEY=$(python -c "import secrets; print(secrets.token_hex(32))")`.
+
+**Exportar** a partir de um `checkpoint.pt` (usa `modelConfigV1.snapshot.json` na mesma pasta do checkpoint, se existir; caso contrário a config global do repo; vocabulário via paths da config):
+
+```bash
+python -m orion_neural.serialization.runExportOrion \
+  --checkpoint ../storage/models/training/run_<timestamp>/checkpoint.pt \
+  --output ../storage/models/active/model.orion
+```
+
+**Verificar** que o `.orion` contém os mesmos pesos que o checkpoint:
+
+```bash
+python -m orion_neural.serialization.runLoadOrion \
+  --orion ../storage/models/active/model.orion \
+  --verify-checkpoint ../storage/models/training/run_<timestamp>/checkpoint.pt
+```
+
+**Inferência** a partir do artefato cifrado (sem `checkpoint.pt`):
+
+```bash
+python -m orion_neural.serialization.runLoadOrion \
+  --orion ../storage/models/active/model.orion \
+  --prompt "Qual é o seu nome?" \
+  --device cpu
+```
+
+Detalhe do formato: **`../docs/modelOrionContract.md`**.
+
 ## Resolução da raiz do repositório
 
 Os scripts procuram **`storage/configs/modelConfigV1.json`** a partir do diretório de trabalho atual e pastas superiores. Execute normalmente a partir de **`neural-core`** ou da **raiz do repo**; não é necessário exportar `PYTHONPATH` manualmente após `pip install -e .`.
 
 ## Documentação relacionada
 
+- O que já foi implementado: `../docs/implementationStatus.md`
 - Licença (uso não comercial): `../LICENSE`
 - Plano de fases: `../docs/developmentPlan.md`
-- Contrato `model.orion` (próximas fases): `../docs/modelOrionContract.md`
+- Contrato `model.orion`: `../docs/modelOrionContract.md`
 - Visão de produto e arquitetura: `../docs/README.md`

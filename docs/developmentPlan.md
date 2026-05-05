@@ -165,6 +165,8 @@ Este arquivo é o **roteiro mestre** para implementarmos o projeto na ordem cert
 
 **Depende de:** Fases 3–5.
 
+**Implementação:** `orion_neural.serialization` (`orionHeader`, `orionCrypto` AES-256-GCM, `orionPayload`, `orionArchive`, `orionWeightVerify`), CLIs `runExportOrion` / `runLoadOrion`; contrato binário em `docs/modelOrionContract.md` §Layout binário V1.
+
 ---
 
 # Fase 7 — Runtime Go (`neural-runtime/`)

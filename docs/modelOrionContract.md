@@ -74,11 +74,42 @@ Nenhuma chave ou segredo deve ser embutido no arquivo.
 
 ---
 
+## Layout binário V1 (implementação Python)
+
+**`payload_checksum` (V1):** SHA-256 dos bytes **cifrados** armazenados no ficheiro (blob `nonce ‖ ciphertext‖tag` da GCM), antes da decifragem.
+
+### Header (ordem, little-endian)
+
+| Campo | Tamanho | Notas |
+|-------|---------|--------|
+| `magic` | 8 | Constante `ORION` + três bytes `0x00` |
+| `format_version` | 4 | `uint32`, valor `1` |
+| `model_id_len` | 2 | `uint16` |
+| `model_id` | variável | UTF-8 |
+| `created_at_unix` | 8 | `uint64`, epoch UTC |
+| `encryption` | 4 | `uint32`, `1` = AES-256-GCM (nonce 12 bytes + ciphertext com tag) |
+| `payload_sha256` | 32 | SHA-256 do blob cifrado |
+| `payload_byte_length` | 8 | `uint64`, tamanho do blob após o header |
+
+O ficheiro completo é **`header ‖ blob_cifrado`**.
+
+### Payload em claro (antes de AES-GCM)
+
+Prefixo **`ORPY01`**, seguido de:
+
+1. `uint32` tamanho + bytes da **config** (mesmo JSON que `modelConfigV1.json` / snapshot).
+2. `uint32` tamanho + bytes do **vocabulário** (mesmo JSON que `vocabulary.json`).
+3. `uint32` número de tensores; para cada tensor: `uint16` tamanho do nome, nome UTF-8, `uint8` dtype (`1` = float32), `uint8` número de dimensões, para cada dim `uint64`, `uint64` nbytes, bytes row-major C (`numpy` / `torch` float32).
+
+Chave: variável de ambiente **`ORION_MODEL_AES_KEY`**, 32 bytes em **hexadecimal (64 caracteres)** ou **Base64** standard.
+
+---
+
 ## Changelog do formato
 
 | Data | format_version | Alteração |
 |------|----------------|-----------|
-| 2026-05-05 | 1 | Definição inicial do contrato lógico (header + payload AES-256 + SHA-256). Layout binário e escolha exata GCM/stream a cargo da Fase 6. |
+| 2026-05-05 | 1 | Contrato lógico + layout binário V1: header público, payload AES-256-GCM, SHA-256 do ciphertext, `orion_neural.serialization`. |
 
 ---
 
