@@ -68,6 +68,7 @@ vendor/
 *~
 
 *.orion
+storage/models/active/promptCheckpoint.txt
 *.orion.key
 orionSecrets/
 
@@ -80,10 +81,36 @@ orionSecrets/
 storage/models/training/*
 !storage/models/training/.gitkeep
 
+storage/models/versions/**
+!storage/models/versions/.gitkeep
+!storage/models/versions/registry.json
+
 storage/vocab/vocabulary.json
 
 storage/datasets/**/*.jsonl
 !storage/datasets/approved/toyDataset.jsonl
+!storage/datasets/approved/testTrainingMass.jsonl
+!storage/datasets/pending/pendingTrainMass.jsonl
+!storage/datasets/pending/conversationMass.jsonl
+!storage/datasets/pending/greetingMassExtended.jsonl
+!storage/datasets/pending/technologyBasicsMass.jsonl
+!storage/datasets/pending/artificialIntelligenceBasicsMass.jsonl
+!storage/datasets/pending/programmingLanguagesMass.jsonl
+!storage/datasets/pending/databasesMass.jsonl
+!storage/datasets/pending/healthWellnessBasicsMass.jsonl
+!storage/datasets/pending/personalFinanceBasicsMass.jsonl
+!storage/datasets/pending/brazilHistoryBasicsMass.jsonl
+!storage/datasets/pending/geographyClimateBasicsMass.jsonl
+!storage/datasets/pending/humanBiologyBasicsMass.jsonl
+!storage/datasets/pending/everydayScienceBasicsMass.jsonl
+!storage/datasets/pending/studySkillsBasicsMass.jsonl
+!storage/datasets/pending/workplaceSoftSkillsMass.jsonl
+!storage/datasets/pending/sustainabilityBasicsMass.jsonl
+!storage/datasets/pending/cookingNutritionBasicsMass.jsonl
+!storage/datasets/pending/universeAstronomyBasicsMass.jsonl
+!storage/datasets/pending/mathematicsBasicsMass.jsonl
+!storage/datasets/pending/programmingLogicBasicsMass.jsonl
+!storage/datasets/pending/subjectMass*.jsonl
 
 .cache/
 tmp/

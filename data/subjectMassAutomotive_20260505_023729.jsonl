@@ -1,0 +1,4 @@
+{"input": "O que é motor híbrido?", "output": "Combina motor térmico e elétrico.", "approved": true, "language": "pt-BR"}
+{"input": "Para que serve câmbio?", "output": "Câmbio adapta torque e rotação às marchas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é ABS?", "output": "ABS evita travamento das rodas na frenagem.", "approved": true, "language": "pt-BR"}
+{"input": "O que mede odômetro?", "output": "Distância total percorrida pelo veículo.", "approved": true, "language": "pt-BR"}

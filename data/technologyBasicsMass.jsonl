@@ -1,0 +1,46 @@
+{"input":"O que é hardware?","output":"Hardware é a parte física do computador: processador, memória, disco, placa-mãe e periféricos.","approved":true,"language":"pt-BR"}
+{"input":"O que é software?","output":"Software são programas e instruções que rodam no hardware, como sistemas operativos e aplicações.","approved":true,"language":"pt-BR"}
+{"input":"Diferença entre RAM e disco","output":"RAM é memória volátil e rápida para o processador trabalhar no momento. Disco guarda dados de forma persistente, mais lento que a RAM.","approved":true,"language":"pt-BR"}
+{"input":"O que é um sistema operativo?","output":"É o software base que gere hardware, ficheiros, processos e interfaces, como Windows, macOS ou Linux.","approved":true,"language":"pt-BR"}
+{"input":"O que é CPU?","output":"CPU é o processador central: executa instruções dos programas e coordena o resto do sistema.","approved":true,"language":"pt-BR"}
+{"input":"O que é GPU?","output":"GPU processa muitos cálculos em paralelo, útil em gráficos, jogos e alguns treinos de IA.","approved":true,"language":"pt-BR"}
+{"input":"O que é rede de computadores?","output":"É a ligação entre dispositivos para partilhar dados e serviços, por cabo ou Wi‑Fi.","approved":true,"language":"pt-BR"}
+{"input":"O que é IP?","output":"IP é um endereço numérico que identifica um dispositivo numa rede, como uma morada na internet.","approved":true,"language":"pt-BR"}
+{"input":"O que é DNS?","output":"DNS traduz nomes como exemplo.pt em endereços IP para o tráfego encontrar servidores.","approved":true,"language":"pt-BR"}
+{"input":"O que é HTTP?","output":"HTTP é um protocolo usado para pedir e receber páginas e APIs na web.","approved":true,"language":"pt-BR"}
+{"input":"O que é HTTPS?","output":"HTTPS é HTTP com criptografia TLS, protegendo dados em trânsito entre cliente e servidor.","approved":true,"language":"pt-BR"}
+{"input":"O que é um router?","output":"Router encaminha pacotes entre redes, por exemplo entre a tua casa e a internet.","approved":true,"language":"pt-BR"}
+{"input":"O que é firewall?","output":"Firewall filtra tráfego de rede com regras para reduzir acessos indesejados.","approved":true,"language":"pt-BR"}
+{"input":"O que é malware?","output":"Malware é software malicioso: vírus, ransomware, spyware, entre outros.","approved":true,"language":"pt-BR"}
+{"input":"O que é phishing?","output":"Phishing engana pessoas para revelarem palavras-passe ou dados, muitas vezes por email ou SMS falso.","approved":true,"language":"pt-BR"}
+{"input":"O que é backup?","output":"Backup é cópia de dados para recuperar se houver falha, roubo ou apagamento acidental.","approved":true,"language":"pt-BR"}
+{"input":"O que é cloud computing?","output":"Cloud é usar servidores e serviços pela internet em vez de só máquinas locais, com pagamento por uso comum.","approved":true,"language":"pt-BR"}
+{"input":"O que é virtualização?","output":"Virtualização permite correr várias máquinas virtuais num só hardware físico, isoladas entre si.","approved":true,"language":"pt-BR"}
+{"input":"O que é open source?","output":"Open source é software com código público e licença que permite ver, usar e muitas vezes modificar e partilhar.","approved":true,"language":"pt-BR"}
+{"input":"O que é API?","output":"API é interface para programas comunicarem: pedidos e respostas padronizados entre sistemas.","approved":true,"language":"pt-BR"}
+{"input":"O que é base de dados?","output":"Base de dados armazena dados estruturados para consulta e transações eficientes, como SQL ou NoSQL.","approved":true,"language":"pt-BR"}
+{"input":"O que é SQL?","output":"SQL é linguagem declarativa para consultar e manipular dados em bases relacionais.","approved":true,"language":"pt-BR"}
+{"input":"O que é Git?","output":"Git é sistema de controlo de versões para registar alterações em código e colaborar em branches.","approved":true,"language":"pt-BR"}
+{"input":"O que é CI/CD?","output":"CI/CD automatiza testes e entrega de software: integração contínua e implementação contínua.","approved":true,"language":"pt-BR"}
+{"input":"O que é container Docker?","output":"Container empacota aplicação e dependências de forma isolada e reprodutível num host.","approved":true,"language":"pt-BR"}
+{"input":"O que é latência?","output":"Latência é o atraso entre um pedido e a resposta, importante em redes e serviços em tempo real.","approved":true,"language":"pt-BR"}
+{"input":"O que é largura de banda?","output":"Largura de banda é a capacidade máxima de transferência de dados na rede num intervalo de tempo.","approved":true,"language":"pt-BR"}
+{"input":"O que é SSD?","output":"SSD é armazenamento flash sem partes móveis, mais rápido que discos HDD mecânicos.","approved":true,"language":"pt-BR"}
+{"input":"O que é driver?","output":"Driver é software que permite o sistema operativo comunicar com um hardware específico.","approved":true,"language":"pt-BR"}
+{"input":"O que é protocolo de rede?","output":"Protocolo define regras e formatos para dispositivos trocarem mensagens, como TCP/IP.","approved":true,"language":"pt-BR"}
+{"input":"O que é TCP?","output":"TCP garante entrega ordenada e fiável de dados entre aplicações na internet.","approved":true,"language":"pt-BR"}
+{"input":"O que é UDP?","output":"UDP envia pacotes sem garantia forte de ordem ou entrega, útil para streaming e jogos em tempo real.","approved":true,"language":"pt-BR"}
+{"input":"O que é criptografia?","output":"Criptografia transforma dados para ficarem ilegíveis sem chave, protegendo confidencialidade e integridade.","approved":true,"language":"pt-BR"}
+{"input":"O que é hash?","output":"Hash produz impressão digital de tamanho fixo a partir de dados; útil para verificar integridade.","approved":true,"language":"pt-BR"}
+{"input":"O que é autenticação de dois fatores?","output":"2FA exige dois meios de prova, por exemplo palavra-passe mais código numa app ou SMS.","approved":true,"language":"pt-BR"}
+{"input":"O que é IoT?","output":"Internet das Coisas liga sensores e dispositivos do dia a dia à rede para recolher e controlar dados.","approved":true,"language":"pt-BR"}
+{"input":"O que é edge computing?","output":"Edge processa dados perto de onde são gerados para reduzir latência e tráfego para a cloud.","approved":true,"language":"pt-BR"}
+{"input":"O que é microserviço?","output":"Microserviço divide uma aplicação em serviços pequenos e independentes, implantáveis separadamente.","approved":true,"language":"pt-BR"}
+{"input":"O que é REST?","output":"REST é estilo de API web usando HTTP com recursos, verbos e muitas vezes JSON.","approved":true,"language":"pt-BR"}
+{"input":"O que é JSON?","output":"JSON é formato texto leve para trocar dados estruturados, comum em APIs.","approved":true,"language":"pt-BR"}
+{"input":"O que é XML?","output":"XML é formato marcado para documentos e dados estruturados com tags aninhadas.","approved":true,"language":"pt-BR"}
+{"input":"O que é debugging?","output":"Debugging é o processo de encontrar e corrigir erros num programa.","approved":true,"language":"pt-BR"}
+{"input":"O que é stack trace?","output":"Stack trace mostra a cadeia de chamadas de funções quando ocorre uma exceção.","approved":true,"language":"pt-BR"}
+{"input":"O que é SLA?","output":"SLA define níveis de serviço acordados, como disponibilidade e tempos de resposta.","approved":true,"language":"pt-BR"}
+{"input":"O que é monitorização?","output":"Monitorização acompanha métricas e alertas de sistemas para detetar falhas e gargalos.","approved":true,"language":"pt-BR"}
+{"input":"O que é log?","output":"Log regista eventos de aplicações e servidores para auditoria e diagnóstico.","approved":true,"language":"pt-BR"}

@@ -1,0 +1,663 @@
+{
+  "version": 1,
+  "entries": {
+    "06465794552e5dfcca1f3a81eb8ce45373ea88671947409538e9b82f1f230823": {
+      "input": "Quando foi a independência brasileira?",
+      "output": "O processo culminou em 1822, com reconhecimento gradual por Portugal nos anos seguintes.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "0988fd6583bd0b96e1d3eebaf2bcf375a6dba41f13ab5ac69c1f144b372db318": {
+      "input": "O que é prompt?",
+      "output": "Prompt é o texto de entrada que guia um modelo generativo a produzir uma resposta.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "0a66d87a8aab45e5cf58bbafe43684a7cbbe83dd21322597a11e375460e34fd2": {
+      "input": "O que é benchmark em IA?",
+      "output": "Benchmark é conjunto padronizado de tarefas e métricas para comparar modelos.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "0cb6b79d29c859f6409125ee046e2820752c84e03bb7207d850dec8105861879": {
+      "input": "O que foi a independencia do brasil",
+      "output": "Em 1822 o Brasil tornou-se independente de Portugal, sob Dom Pedro I, com o Grito do Ipiranga em 7 de setembro.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "0db61b30a18adb5135f082615075cbb1f3adb4f83b988c97cf5b623eab76e6c6": {
+      "input": "O que é orquestração de modelos?",
+      "output": "Coordena vários passos ou modelos num pipeline, como classificar depois gerar resposta.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "0e0ad1695becf02a3dccfe04427fb923adb003bf54aa22b8bd6172b9e5d9ccf3": {
+      "input": "O que é tokenização em LLM?",
+      "output": "Tokenização divide texto em unidades que o modelo processa, que podem ser subpalavras ou símbolos.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "117fa3a85d9b04bdbaf1f503e87601dedbe4d3c3aa89b1e5e2af0356f12e9639": {
+      "input": "O que é deep learning?",
+      "output": "Deep learning usa redes neurais com muitas camadas para aprender representações complexas.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "1331e1acb0432906fdf1d87b9b6e8df05287536c282bc6ec49aea96a98d80b41": {
+      "input": "O que é função de ativação?",
+      "output": "Introduz não-linearidade nas camadas, permitindo redes aproximarem relações complexas.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "162c48ba44bd3934a9751fefa2899f18f9530bf9bd8945ea0dabb06b107e8aa7": {
+      "input": "O que foi a Revolução de 1930?",
+      "output": "Movimento que derrubou Washington Luís e colocou Getúlio Vargas no poder, encerrando a República Velha.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "18b6d1f8a1af8c97089c88e68fee8657919e68bccf25c006be8809e23e7c025f": {
+      "input": "O que é modelo generativo?",
+      "output": "Aprende a gerar novas amostras semelhantes aos dados, como texto ou imagem.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "1a5f7ad44c4cc1e1f8cd44b1c5ea780fc2d7a138b16fb2c68740ff3500882af3": {
+      "input": "O que é anonimização de dados?",
+      "output": "Remove ou altera identificadores para reduzir risco de expor pessoas nos dados de treino.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "1b6c191c6479fa697a76022ac10d24fe1e6b6f56a5dac81ef7fea2973a1269a2": {
+      "input": "O que é embedding?",
+      "output": "Embedding é representação vectorial de texto ou entidades num espaço contínuo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "1c94f8d42c42a024aacfa3bf91c60810b738a8d73a7f6779dae38af968a89f4f": {
+      "input": "O que foi a Proclamação da República?",
+      "output": "Em 15 de novembro de 1889 militares e civis depuseram o imperador Dom Pedro II e instauraram o regime republicano federativo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "1f19fa585fadc426c3ca7ba54e402bae43b8969f4ba8655fdf377613aaaada21": {
+      "input": "O que é inferência?",
+      "output": "Inferência é usar o modelo já treinado para prever ou gerar saídas com novos dados.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "24db8ff81802ef4b10683705f92aad6a0eac4891135f6ad4f3ad31ff51c32879": {
+      "input": "O que é rede neural?",
+      "output": "Rede neural é modelo inspirado em neurónios, com camadas que transformam dados numericamente.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "25bec2f932b2c945cdacac35ccdd1421265277b1932dadd23c66923dfd5e0477": {
+      "input": "Quem foi Zumbi dos Palmares?",
+      "output": "Foi líder quilombola no século XVII, símbolo da resistência negra contra a escravatura no Brasil colonial.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "2dc30b7e136a9c3723ef241b9f2c26d461712c520ec296e45762c01753f0eca8": {
+      "input": "O que foi o período colonial?",
+      "output": "Foi a fase em que Portugal administrou o território com economia de exportação, exploração de pau-brasil, açúcar, mineração e trabalho escravizado.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "315a84b906febc98fad1af30043117145f69d1bf78e2f045e7f134fc1af4dbb8": {
+      "input": "O que foi a ditadura militar?",
+      "output": "Período de 1964 a 1985 em que governos militares governaram com restrições democráticas, censura e repressão a opositores.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "3498e8c708a23c26f118b0b451d5bacc6d57340c4fec6664fd1768242b811587": {
+      "input": "O que foi o Grito do Ipiranga?",
+      "output": "É o episódio simbólico de 7 de setembro de 1822 em que Dom Pedro I teria proclamado Independência ou Morte, selando a separação de Portugal.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "3502e398867a7c8321fce88832ca54828c3be718f13c673d5cb3c3a55b2a069e": {
+      "input": "O que é softmax?",
+      "output": "Softmax converte logits em probabilidades que somam um sobre classes.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "356fcd20ffb7869f6d666f727f26b18988920950c0f7c0c089d9fa867ee14969": {
+      "input": "O que foi a República Velha?",
+      "output": "Primeira fase republicana no Brasil entre 1889 e 1930, marcada por federalismo, café com leite na política e voto restrito.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "3bceeb5efc0cea1ec017dc33371c38e8dc31fd401a658a342365af9be8dd945a": {
+      "input": "O que é conjunto de treino e validação?",
+      "output": "Treino ajusta o modelo; validação mede desempenho em dados não usados diretamente no ajuste, para detetar overfitting.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "3c5554a941f963d25292b6396bb4e9c9b7c4af997f9107cfcb571f31c688bb96": {
+      "input": "O que é época?",
+      "output": "Época é uma passagem completa pelo conjunto de treino durante o aprendizado.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "3db5d3ee9fd9293b2b71bcfbfb9494b69664d61ece16e39e7e0251c02d47ae64": {
+      "input": "O que foi a Independência?",
+      "output": "Foi o processo pelo qual o Brasil deixou de ser colónia de Portugal e passou a ser um império independente, concluído em 1822 com Dom Pedro I.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "3e9fad465ec9e1a290f63f6f5b2d04ae7d47ba52e03d34595e3777d39fb8c7e1": {
+      "input": "O que foi a Era Vargas?",
+      "output": "Conjunto de governos de Getúlio Vargas entre 1930 e 1945 e retorno depois de 1951, marcado por centralização, políticas trabalhistas e modernização do Estado.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "40d22847b1723943018b4704e10bd47a11cebe5c77ddf2755342a3a35668c8a0": {
+      "input": "O que foi o Plano Real?",
+      "output": "Foi o plano económico dos anos 1990 que criou a moeda real e ajudou a estabilizar a inflação alta no Brasil.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "449aa8f2828a77739482199bf9610221d7edb2f19503aac86d5f920b67909255": {
+      "input": "O que é a Constituição Cidadã?",
+      "output": "É o nome popular da Constituição de 1988, que reorganizou o Estado democrático após a ditadura militar.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "47261d9fdf4db2f264161f146fcfc4a161129976266732091920740ff6b26e7b": {
+      "input": "7 de setembro o que se comemora?",
+      "output": "Comemora-se a independência do Brasil em relação a Portugal, data associada ao Grito do Ipiranga em 1822.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "4987f0ab3e4d7052a5b3a0cf024c0887a229ba9c46937d2f0e099407e2310cfc": {
+      "input": "O que é batch?",
+      "output": "Batch é um grupo de exemplos processados juntos num passo de atualização do modelo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "4b1a018dad348d8e2a42e4ff809c8b3338b6abb380e22ce3636410945def95ad": {
+      "input": "O que foi a Guerra dos Farrapos?",
+      "output": "Revolução regional de 1835 a 1845 no sul do Império, com motivações políticas e económicas contra o Rio de Janeiro.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "4fde052caac296cbd809780c1b7113932a50dfd51697368d251870bf1484d98a": {
+      "input": "O que foi a Inconfidência Mineira?",
+      "output": "Movimento separatista e republicano de 1789 em Minas Gerais, reprimido pela Coroa; Tiradentes tornou-se mártir simbólico.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "5041df37b472f3905c85a94aeb757edcad9a7df3e9787b88aec4af28aa7fe6cc": {
+      "input": "Quando foi o Descobrimento oficial?",
+      "output": "A chegada portuguesa ao litoral que viria a ser o Brasil é tradicionalmente assinalada em 1500, com a expedição de Pedro Álvares Cabral.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "5139722add0b80e6755c4a826b15446cbcb3df78367c3bf449605d1455385869": {
+      "input": "O que é clustering?",
+      "output": "Clustering agrupa dados sem etiquetas pré-definidas por semelhança.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "52893685bcc255d3cff3d2ffe3cbb0b452bd22c2855697801a260b7f2fa3eb7b": {
+      "input": "O que é gradiente?",
+      "output": "Gradiente indica direção de maior subida da loss; o treino move pesos na direção oposta para minimizar.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "5659bfc3b6591e443c21b8c41e30470f81a542d00b21c1486df2376b9f6156ce": {
+      "input": "O que é República Federativa?",
+      "output": "É a forma de Estado do Brasil: república com união, estados, Distrito Federal e municípios, todos com repartição de competências na Constituição.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "5b69d2c261452073f773134006e13577d22609168a7d335a729dc08f6951f1fe": {
+      "input": "O que foi a abolição da escravatura?",
+      "output": "A Lei Áurea de 13 de maio de 1888, assinada pela princesa Isabel, extinguiu a escravatura legal no Brasil.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "5dbdec0bbe3d2b4cd3d9fa79bd7dd5bb55e6a88e3577fc61341478740a725a5b": {
+      "input": "O que é atenção em redes neurais?",
+      "output": "Mecanismo de atenção pesos importância de partes da entrada ao produzir cada parte da saída.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "5edeae431f4dba8cd4b6c55fdbe3fa62a9f7cefcf1d314d93bb52baf3c459dca": {
+      "input": "O que foi a Revolta da Chibata?",
+      "output": "Revolta de marinheiros em 1910 no Rio de Janeiro contra castigos físicos na Marinha; levou a reformas nas punições.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "5f3ec98ab6b0f17d1016a37ce3f6aca44db5892cf35885b8304bb264d73891cc": {
+      "input": "O que é LLM?",
+      "output": "Large Language Model é um modelo grande treinado em texto para gerar e compreender linguagem natural.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "637e956e74b92a64531f9209db60b85386ce219ab3a01442f214667e16871477": {
+      "input": "O que é CNN?",
+      "output": "Rede convolucional é arquitetura forte para imagens, com filtros locais partilhados.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "64ca0da2336eea68d773b1298fe19fff24b404e3f0c2b91315e3dc5569247791": {
+      "input": "O que foi o Estado Novo?",
+      "output": "Regime autoritário de 1937 a 1945 no Brasil, liderado por Getúlio Vargas, com censura e centralização do poder executivo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "67d3f6898972d8870242e2bcd0ccd0d4d4cab32934bc4e81b89680fae78dc9c8": {
+      "input": "O que é regressão?",
+      "output": "Regressão prevê valores numéricos contínuos a partir de entradas.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "691e2313b6cec2fdb390e0cab70d21935060225140ff756f5eff09ea9d892e89": {
+      "input": "O que é classificação?",
+      "output": "Classificação prevê uma categoria entre opções discretas para cada entrada.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "6cf6ea7b2e2b3ad82e022b63ca7b768cf5c5b46f036d050429f5e7cd9f64027f": {
+      "input": "O que é transformer?",
+      "output": "Transformer é arquitetura baseada em atenção, comum em modelos de linguagem modernos.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "6da2963ee4005336ca35657608717f2108155b27d7a908a7d2dea89eeaa1c13a": {
+      "input": "O que é explicabilidade?",
+      "output": "Explicabilidade procura tornar compreensíveis as razões das decisões ou saídas do modelo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "6e107df2e59d59a8c218a4bc486f9b46009fd91936e4fa75f52c9bd0d9a4e66d": {
+      "input": "Quando virou república o Brasil?",
+      "output": "A Proclamação da República ocorreu em 1889, pondo fim ao Império e criando a República dos Estados Unidos do Brasil.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "73c3c32edc1553d943b35e04840d8ef323e24a00fa8a0e9858cfd0685c650277": {
+      "input": "O que foi a Guerra do Paraguai?",
+      "output": "Conflito de 1864 a 1870 envolvendo Brasil, Argentina e Uruguai contra o Paraguai; teve grande custo humano e financeiro para o Império.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "766874b050357fe311de549130b4a128c90fd39cbc8e9c5996d3fa29b0990fc8": {
+      "input": "O que foi a Coluna Prestes?",
+      "output": "Foi uma marcha rebelde de 1924 a 1927 contra o governo de Artur Bernardes, liderada entre outros por Luís Carlos Prestes.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "790eb1d0a68b14f6a37ffda79b21facef7e657d48946ca68c9db7d92b6c950dd": {
+      "input": "O que é reforço?",
+      "output": "Aprendizagem por reforço otimiza ações com recompensas e penalidades ao longo do tempo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "7a124b83a57a1bf5503445198bb5f79321617c3476b4a0499f0cb44032f24525": {
+      "input": "O que é visão por computador?",
+      "output": "Campo que extrai informação de imagens e vídeo, como deteção de objetos.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "7c3e4a01ca6d7679ddddf47e55c40cfa293cc9bd6641e74ae9b83032777c1f76": {
+      "input": "O que é IA ética?",
+      "output": "IA ética trata privacidade, transparência, justiça e impacto social dos sistemas.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "8446b43bff02a157d79af34c22b80ef92af1fc2d36d916838a020503bc065d70": {
+      "input": "O que é modelo discriminativo?",
+      "output": "Aprende fronteiras entre classes para classificar ou regressar.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "8a03a2c7a2e1f2ec1afd1876257719bef8c8a37a8a71f2bd8de270e1fb3af99f": {
+      "input": "O que foi a Independência do Brasil?",
+      "output": "Em 1822 o Brasil separou-se politicamente de Portugal. Dom Pedro I proclamou a independência; o marco simbólico é o Grito do Ipiranga a 7 de setembro de 1822.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "8bff85e8f619f4737e752e2ffcb0470fc91483c60aa7997008c592b65514b5de": {
+      "input": "O que foi o Tratado de Tordesilhas?",
+      "output": "Acordo de 1494 entre Portugal e Castela que dividiu zonas de influência no Atlântico e influenciou as reivindicações sobre terras americanas.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "96acd8a9fff7829145d062059f5f9a6272cb177d776b66d06b98955fe14811bc": {
+      "input": "O que é NLP?",
+      "output": "Processamento de linguagem natural estuda como máquinas compreendem e geram texto humano.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "982a0074c4654b10e453bc42e5b672e2b1a8188e96f5a146dc6bdaca5d900154": {
+      "input": "O que é aprendizagem supervisionada?",
+      "output": "Usa exemplos com etiquetas corretas para treinar o modelo a prever saídas para novas entradas.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "987fedb89dcea2e639c8522c1923528a483ce5494e2a3b828d43ea18bb804ebc": {
+      "input": "O que é learning rate?",
+      "output": "Learning rate controla o tamanho dos passos na otimização dos pesos do modelo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "996756c82f5977b5c0b1c1f91fe5bf8de1da1fb05e27539c10af2ab4afbd7d04": {
+      "input": "O que é viés em IA?",
+      "output": "Viés ocorre quando dados ou desenho do sistema favorecem grupos ou conclusões injustas.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "99b6411d2165f21c933b10558066a45096fce369ba42a69057a7ee5de8e7370f": {
+      "input": "Quem foi Tiradentes?",
+      "output": "Joaquim José da Silva Xavier, dentista e militar mineiro, líder inconfidente executado em 1792 e símbolo da resistência à Coroa.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "9a8f7ce9d860f4e242d380165a5fecbf170ad8232c1e550c86b87733c4da4ae6": {
+      "input": "Quando acabou a ditadura no Brasil?",
+      "output": "O regime militar cedeu lugar à redemocratização com a eleição presidencial de 1985 e posse civil em 1985, consolidando-se a nova Constituição em 1988.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "9eba93e0b982ce4adad37b4fa63631457bc850283ff483b68bbf6b704831c852": {
+      "input": "O que foi o período regencial?",
+      "output": "Entre 1831 e 1840, regências governaram após a abdicação de Dom Pedro I até a maioridade de Dom Pedro II.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "a096e3714ba39ecdf51148790b434668b3e78a9e9435801d5581ef6302ece29c": {
+      "input": "Quando foi a redemocratização brasileira?",
+      "output": "A transição da ditadura para o regime civil-democrático consolidou-se no final dos anos 1980, culminando na Constituição de 1988.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "a44a202ba02ca2c0dd03eac3232097cf19f573fff69da3dd13bc9e6d57dccad9": {
+      "input": "O que é RNN?",
+      "output": "Rede recorrente processa sequências mantendo estado oculto ao longo do tempo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "a7724a8645891a201c25e4d0991c70edffa76525fa87de7b60b27d85e50cced0": {
+      "input": "O que é dataset?",
+      "output": "Dataset é o conjunto de dados usado para treinar ou avaliar um modelo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "a7f398dbf6b98c328ba63517eda3a5317729eedd35116e73e985a477d9ea15a8": {
+      "input": "Quem assinou a Lei Áurea?",
+      "output": "A princesa Isabel, como regente, sancionou a lei em maio de 1888.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "a984552a78f04993d7c5d50ea30d667d797090e8f7c03a4b59a94ce9e54ac0f6": {
+      "input": "O que foi o ciclo da borracha?",
+      "output": "Boom económico na Amazónia no fim do século XIX e início do XX com exportação de látex, ligado a cidades como Manaus e Belém.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "b02b388584dc253d372b5ceedeacb64f40afb6404e466165af8521541c3e86d7": {
+      "input": "O que é modelo proprietário vs aberto?",
+      "output": "Proprietário restringe acesso ao modelo; aberto partilha pesos ou código conforme licença.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "b2112834c44a07b5c14a39333f782231b7a4a3e23ffc8859d48cb4eb8f9c5894": {
+      "input": "O que é GPU no treino de IA?",
+      "output": "GPU acelera operações matriciais paralelas comuns no treino de redes neurais.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "b2e8171d864565780f43dbbfd8d0ca1fe47f78d9fefeff577743cab5cc9bd137": {
+      "input": "Quem era Dom Pedro I na independência?",
+      "output": "Era príncipe regente e depois imperador; liderou a ruptura com Portugal e foi figura central na independência de 1822.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "b455835d382446ad22c6b52f107b54f086b8894aa51444834fcc85df5d74df9e": {
+      "input": "O que foi o ciclo do ouro no Brasil?",
+      "output": "Foi o período colonial em que a mineração, sobretudo em Minas Gerais, movimentou a economia e a sociedade no século XVIII.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "b75fab287316443dbc16b44da6789988cdc3639bde39fcf646eba89d87a986a3": {
+      "input": "Como era o Brasil colonial?",
+      "output": "Sociedade escravista, economia agrícola e mineral rentista, forte presença da Coroa portuguesa e da Igreja, com centros no Nordeste e depois Minas Gerais.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "b89c9c407df9b7094b4c0bcf3918bad223ae382b44b55f3d66378bb4f7022465": {
+      "input": "Quem foi Getúlio Vargas?",
+      "output": "Foi presidente e ditador eleito no Brasil, figura central na política entre 1930 e 1954, associado à Era Vargas e ao Estado Novo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "bacdfb5780d2c477d1b69f59a0be8d1d8f075e35df898b3f857add78db75dfa1": {
+      "input": "O que é loss no treino?",
+      "output": "Loss mede o erro do modelo; o treino tenta minimizá-la com otimização.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "c123face1a87e3862cc707db7cdd193e5b886cc7f71c6b58f3212f477ba35a1f": {
+      "input": "O que é regularização?",
+      "output": "Técnicas que penalizam complexidade excessiva do modelo para reduzir overfitting.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "c307d7bd0a0f0ce22472fd3eeb974bb7c34117f83d053e22e1e9a7f2e83e0d02": {
+      "input": "O que foi o Descobrimento do Brasil?",
+      "output": "Foi a chegada da frota portuguesa em 1500 e o início da colonização europeia da região.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "c49ecf370d11311f6594cd0609e9d016837776f25675421ef1c836eb8972e631": {
+      "input": "O que foi o AI-5?",
+      "output": "Foi o Ato Institucional número cinco de 1968, que aprofundou o autoritarismo na ditadura militar com fechamento do Congresso e censura.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "d285ee7fe08268c0d6cef1bf453d20f42622043ca3c495f7227d3c5152a0eb35": {
+      "input": "O que eram as capitanias hereditárias?",
+      "output": "Foram divisões coloniais do litoral brasileiro do século XVI concedidas a particulares para povoamento e defesa, com pouco sucesso geral.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "d679b7d4b7f43deead3cf184c2b9606f00e6e5e21971da80e69d4ea44436c535": {
+      "input": "O que é alucinação em IA generativa?",
+      "output": "Alucinação é quando o modelo produz conteúdo plausível mas incorreto ou inventado.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "d6ce4517d45af6f58ff53558a125777ad2f7be26ec78a9198db4b8af4b239878": {
+      "input": "Diferença entre IA e machine learning",
+      "output": "Machine learning é uma forma de IA onde modelos aprendem padrões a partir de dados, sem regras manuais para tudo.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "d824c0a5532bf89505e0beb37ce3d59d5fc2994b043d66ccee6243955a6fd983": {
+      "input": "Explique a independência do Brasil em poucas frases.",
+      "output": "Colonizado por Portugal, o Brasil tornou-se reino unido a Portugal e depois proclamou a independência em 1822, liderada por Dom Pedro, tornando-se Império do Brasil.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "e163da364bdc4f89ddcb0d541fe7d6196d7bdb244a40a80f37cb2d9dbcf9bf7a": {
+      "input": "O que foi o Quilombo dos Palmares?",
+      "output": "Foi uma grande formação de resistência de pessoas escravizadas fugidas no Nordeste colonial, associada a líderes como Zumbi.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "e77aa30e805fdda03f0100f0c89de44c1d15392412a9955500394d3f7f6713de": {
+      "input": "Quando Brasília foi fundada?",
+      "output": "A capital federal foi inaugurada em 21 de abril de 1960, transferindo o centro administrativo do Rio de Janeiro para o Planalto Central.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "f248c8715bbc1eb621def2e4671978110b124ab894655f4332c597e6fb10b5b5": {
+      "input": "O que é aprendizagem não supervisionada?",
+      "output": "Explora dados sem etiquetas, por exemplo para agrupar ou reduzir dimensionalidade.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "f273e22cd3eff0346b4108cb96aecb28513dd78a29866af80f6b1f379ff84d68": {
+      "input": "O que é overfitting?",
+      "output": "Overfitting é quando o modelo decora o treino e generaliza mal a exemplos novos.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "f2ee4a9521f94db346dd389d7084547e70b1c1cfa7ad357cfe66d8a25c31a601": {
+      "input": "O que é fine-tuning?",
+      "output": "Fine-tuning continua o treino num modelo pré-treinado com dados específicos da tarefa.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "f449c8533693deafb0c851e21b5a4812ee9bec5f1e243006e568c265acd7db64": {
+      "input": "O que foi o Diretas Já?",
+      "output": "Campanha de 1984 por eleições diretas para presidente; a emenda não passou, mas acelerou a transição para a democracia.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "f5387008c0300f6ee6a99d7b008f16199697cd091411d6777943a358fec43e27": {
+      "input": "O que é inteligência artificial?",
+      "output": "IA é campo da computação que cria sistemas capazes de tarefas que parecem inteligentes, como reconhecer padrões e decidir.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "f60ffc853497822143c4beac0ecf8055f3a47c6506ff2008687fd52a715e8e09": {
+      "input": "O que é agente de IA?",
+      "output": "Agente percebe ambiente, decide ações e pode usar ferramentas para cumprir objetivos.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "f680e327e6baa000dc8518fa373c2ce893c2c9d94a4e40d48a4c72d07e678c5d": {
+      "input": "O que foi o Brasil Império?",
+      "output": "Foi a fase entre a independência em 1822 e a Proclamação da República em 1889, governada por imperadores da família imperial brasileira.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "f78607765146b2b4d6ea57daa39491027ab8b69a16b8e766d3de6387410777a8": {
+      "input": "Quando surgiu o real?",
+      "output": "A moeda real entrou em circulação em 1994, no âmbito do Plano Real de estabilização.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "fb69f81ce56b7d4e92a43cc75fd06ba23b6f15326e9c8b44ffdc9b693b69dc37": {
+      "input": "O que é RAG?",
+      "output": "Retrieval-Augmented Generation combina recuperação de documentos com geração para respostas fundamentadas.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "fb8c14d2b7309d10e4382cbedbea767a2b0cdd48261754b0faa88f9711e3e578": {
+      "input": "O que foi a Constituição de 1988?",
+      "output": "É a Constituição Federal vigente, promulgada em 5 de outubro de 1988, chamada de Constituição Cidadã por ampliar direitos sociais e democráticos.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "fcf5d980ea1bda848ca0d508a8441b9017120ab49af1dde232e2f21f2fd8b145": {
+      "input": "Quando o Brasil foi descoberto?",
+      "output": "Em 1500 chegaram navegadores portugueses à costa brasileira; a data marca o início do contacto colonial sistemático com o território.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    },
+    "ff6a2c2658849e1641640600c29b10206ddd52a3b114e4cd4beebfffcf85b04a": {
+      "input": "O que foi a Lei Áurea?",
+      "output": "Foi a lei de 1888 que libertou os escravizados remanescentes no Brasil, encerrando legalmente a escravatura.",
+      "firstSeenAtUnix": 1777985796,
+      "lastSeenAtUnix": 1777985796,
+      "seenCount": 1
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "sequence": 31,
+  "entries": [
+    {
+      "id": "v0001",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_020309",
+      "createdAtUnix": 1777957390
+    },
+    {
+      "id": "v0002",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_020313",
+      "createdAtUnix": 1777957394
+    },
+    {
+      "id": "v0003",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_020316",
+      "createdAtUnix": 1777957397
+    },
+    {
+      "id": "v0004",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_020353",
+      "createdAtUnix": 1777957461
+    },
+    {
+      "id": "v0005",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_020919",
+      "createdAtUnix": 1777957761
+    },
+    {
+      "id": "v0006",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_020928",
+      "createdAtUnix": 1777957770
+    },
+    {
+      "id": "v0007",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_021126",
+      "createdAtUnix": 1777957914
+    },
+    {
+      "id": "v0008",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_021348",
+      "createdAtUnix": 1777958030
+    },
+    {
+      "id": "v0009",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_021602",
+      "createdAtUnix": 1777958200
+    },
+    {
+      "id": "v0010",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_022121",
+      "createdAtUnix": 1777958491
+    },
+    {
+      "id": "v0011",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_022135",
+      "createdAtUnix": 1777958541
+    },
+    {
+      "id": "v0012",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_022618",
+      "createdAtUnix": 1777958837
+    },
+    {
+      "id": "v0013",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_023347",
+      "createdAtUnix": 1777959236
+    },
+    {
+      "id": "v0014",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_023433",
+      "createdAtUnix": 1777959450
+    },
+    {
+      "id": "v0015",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_024539",
+      "createdAtUnix": 1777960072
+    },
+    {
+      "id": "v0016",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_025330",
+      "createdAtUnix": 1777960586
+    },
+    {
+      "id": "v0017",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_030615",
+      "createdAtUnix": 1777961962
+    },
+    {
+      "id": "v0018",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_080747",
+      "createdAtUnix": 1777979284
+    },
+    {
+      "id": "v0019",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_080847",
+      "createdAtUnix": 1777979344
+    },
+    {
+      "id": "v0020",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_082903",
+      "createdAtUnix": 1777980545
+    },
+    {
+      "id": "v0021",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_082956",
+      "createdAtUnix": 1777980598
+    },
+    {
+      "id": "v0022",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_084435",
+      "createdAtUnix": 1777981482
+    },
+    {
+      "id": "v0023",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_090103",
+      "createdAtUnix": 1777982470
+    },
+    {
+      "id": "v0024",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_090154",
+      "createdAtUnix": 1777982518
+    },
+    {
+      "id": "v0025",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_090216",
+      "createdAtUnix": 1777982539
+    },
+    {
+      "id": "v0026",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_090231",
+      "createdAtUnix": 1777982555
+    },
+    {
+      "id": "v0027",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_091035",
+      "createdAtUnix": 1777983042
+    },
+    {
+      "id": "v0028",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_091221",
+      "createdAtUnix": 1777983149
+    },
+    {
+      "id": "v0029",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_091330",
+      "createdAtUnix": 1777983228
+    },
+    {
+      "id": "v0030",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_092002",
+      "createdAtUnix": 1777983629
+    },
+    {
+      "id": "v0031",
+      "runDir": "/Users/elioglima/projects/neocoode/git/orionNeural/storage/models/training/run_2026_05_05_095636",
+      "createdAtUnix": 1777985799
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{"input": "o que é node js", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "o que é node", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona node js", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "o que é npm", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "o que é package json", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "o que é express", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "o que é middleware no express", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "o que é event loop", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "o que é callback", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "o que é promise", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "o que é async await", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "o que é commonjs", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "o que é esm", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "o que é stream no node", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "o que é buffer", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "o que é fs no node", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "o que é path no node", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "o que é dotenv", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "o que é nodemon", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "o que é api rest com node", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é node js", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é node", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "explique como funciona node js", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é npm", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é package json", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é express", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é middleware no express", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é event loop", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é callback", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é promise", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é async await", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é commonjs", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é esm", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é stream no node", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é buffer", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é fs no node", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é path no node", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é dotenv", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é nodemon", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é api rest com node", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é node js", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é node", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "me diga como funciona node js", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é npm", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é package json", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é express", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é middleware no express", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é event loop", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é callback", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é promise", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é async await", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é commonjs", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é esm", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é stream no node", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é buffer", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é fs no node", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é path no node", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é dotenv", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é nodemon", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é api rest com node", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é node js", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é node", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender como funciona node js", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é npm", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é package json", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é express", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é middleware no express", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é event loop", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é callback", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é promise", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é async await", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é commonjs", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é esm", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é stream no node", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é buffer", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é fs no node", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é path no node", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é dotenv", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é nodemon", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é api rest com node", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é node js", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é node", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "resuma como funciona node js", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é npm", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é package json", "output": "package.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é express", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é middleware no express", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é event loop", "output": "Event loop é o mecanismo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é callback", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é promise", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é async await", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é commonjs", "output": "CommonJS é o sistema tradicional de módulos do Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é esm", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é stream no node", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é buffer", "output": "Buffer é uma estrutura usada no Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é fs no node", "output": "fs é o módulo nativo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é path no node", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é dotenv", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é nodemon", "output": "Nodemon reinicia automaticamente a aplicação Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é api rest com node", "output": "Uma API REST com Node.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é node js", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é node", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "defina como funciona node js", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é npm", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é package json", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é express", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é middleware no express", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é event loop", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é callback", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é promise", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é async await", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é commonjs", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é esm", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é stream no node", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é buffer", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é fs no node", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é path no node", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é dotenv", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é nodemon", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é api rest com node", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é node js", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é node", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona como funciona node js", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é npm", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é package json", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é express", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é middleware no express", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é event loop", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é callback", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é promise", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é async await", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é commonjs", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é esm", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é stream no node", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é buffer", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é fs no node", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é path no node", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é dotenv", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é nodemon", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é api rest com node", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "o que é node js?", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "o que é node?", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona node js?", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "o que é npm?", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "o que é package json?", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "o que é express?", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "o que é middleware no express?", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "o que é event loop?", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "o que é callback?", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "o que é promise?", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "o que é async await?", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "o que é commonjs?", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "o que é esm?", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "o que é stream no node?", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "o que é buffer?", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "o que é fs no node?", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "o que é path no node?", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "o que é dotenv?", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "o que é nodemon?", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "o que é api rest com node?", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é node js?", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é node?", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "explique como funciona node js?", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é npm?", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é package json?", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é express?", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é middleware no express?", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é event loop?", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é callback?", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é promise?", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é async await?", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é commonjs?", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é esm?", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é stream no node?", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é buffer?", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é fs no node?", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é path no node?", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é dotenv?", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é nodemon?", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é api rest com node?", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é node js?", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é node?", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "me diga como funciona node js?", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é npm?", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é package json?", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é express?", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é middleware no express?", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é event loop?", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é callback?", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é promise?", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é async await?", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é commonjs?", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é esm?", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é stream no node?", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é buffer?", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é fs no node?", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é path no node?", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é dotenv?", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é nodemon?", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é api rest com node?", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é node js?", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é node?", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender como funciona node js?", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é npm?", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é package json?", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é express?", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é middleware no express?", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é event loop?", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é callback?", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é promise?", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é async await?", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é commonjs?", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é esm?", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é stream no node?", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é buffer?", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é fs no node?", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é path no node?", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é dotenv?", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é nodemon?", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é api rest com node?", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é node js?", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é node?", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "resuma como funciona node js?", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é npm?", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é package json?", "output": "package.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é express?", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é middleware no express?", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é event loop?", "output": "Event loop é o mecanismo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é callback?", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é promise?", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é async await?", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é commonjs?", "output": "CommonJS é o sistema tradicional de módulos do Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é esm?", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é stream no node?", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é buffer?", "output": "Buffer é uma estrutura usada no Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é fs no node?", "output": "fs é o módulo nativo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é path no node?", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é dotenv?", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é nodemon?", "output": "Nodemon reinicia automaticamente a aplicação Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é api rest com node?", "output": "Uma API REST com Node.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é node js?", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é node?", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "defina como funciona node js?", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é npm?", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é package json?", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é express?", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é middleware no express?", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é event loop?", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é callback?", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é promise?", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é async await?", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é commonjs?", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é esm?", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é stream no node?", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é buffer?", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é fs no node?", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é path no node?", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é dotenv?", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é nodemon?", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é api rest com node?", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é node js?", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é node?", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona como funciona node js?", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é npm?", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é package json?", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é express?", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é middleware no express?", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é event loop?", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é callback?", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é promise?", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é async await?", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é commonjs?", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é esm?", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é stream no node?", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é buffer?", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é fs no node?", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é path no node?", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é dotenv?", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é nodemon?", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é api rest com node?", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "o que é node js de forma simples", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é node de forma simples", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona node js de forma simples", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é npm de forma simples", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é package json de forma simples", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é express de forma simples", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é middleware no express de forma simples", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é event loop de forma simples", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é callback de forma simples", "output": "Callback é uma função passada como argumento para ser executada posteriormente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é promise de forma simples", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é async await de forma simples", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é commonjs de forma simples", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é esm de forma simples", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é stream no node de forma simples", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é buffer de forma simples", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é fs no node de forma simples", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é path no node de forma simples", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é dotenv de forma simples", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é nodemon de forma simples", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é api rest com node de forma simples", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é node js de forma simples", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é node de forma simples", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique como funciona node js de forma simples", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é npm de forma simples", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é package json de forma simples", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é express de forma simples", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é middleware no express de forma simples", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é event loop de forma simples", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é callback de forma simples", "output": "Callback é uma função passada como argumento para ser executada posteriormente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é promise de forma simples", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é async await de forma simples", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é commonjs de forma simples", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é esm de forma simples", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é stream no node de forma simples", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é buffer de forma simples", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é fs no node de forma simples", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é path no node de forma simples", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é dotenv de forma simples", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é nodemon de forma simples", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é api rest com node de forma simples", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é node js de forma simples", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é node de forma simples", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga como funciona node js de forma simples", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é npm de forma simples", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é package json de forma simples", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é express de forma simples", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é middleware no express de forma simples", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é event loop de forma simples", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é callback de forma simples", "output": "Callback é uma função passada como argumento para ser executada posteriormente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é promise de forma simples", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é async await de forma simples", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é commonjs de forma simples", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é esm de forma simples", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é stream no node de forma simples", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é buffer de forma simples", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é fs no node de forma simples", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é path no node de forma simples", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é dotenv de forma simples", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é nodemon de forma simples", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é api rest com node de forma simples", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é node js de forma simples", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é node de forma simples", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender como funciona node js de forma simples", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é npm de forma simples", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é package json de forma simples", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é express de forma simples", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é middleware no express de forma simples", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é event loop de forma simples", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é callback de forma simples", "output": "Callback é uma função passada como argumento para ser executada posteriormente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é promise de forma simples", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é async await de forma simples", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é commonjs de forma simples", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é esm de forma simples", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é stream no node de forma simples", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é buffer de forma simples", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é fs no node de forma simples", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é path no node de forma simples", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é dotenv de forma simples", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é nodemon de forma simples", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é api rest com node de forma simples", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é node js de forma simples", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é node de forma simples", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "resuma como funciona node js de forma simples", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é npm de forma simples", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é package json de forma simples", "output": "package.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é express de forma simples", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é middleware no express de forma simples", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é event loop de forma simples", "output": "Event loop é o mecanismo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é callback de forma simples", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é promise de forma simples", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é async await de forma simples", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é commonjs de forma simples", "output": "CommonJS é o sistema tradicional de módulos do Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é esm de forma simples", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é stream no node de forma simples", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é buffer de forma simples", "output": "Buffer é uma estrutura usada no Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é fs no node de forma simples", "output": "fs é o módulo nativo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é path no node de forma simples", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é dotenv de forma simples", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é nodemon de forma simples", "output": "Nodemon reinicia automaticamente a aplicação Node.", "approved": true, "language": "pt-BR"}
+{"input": "resuma o que é api rest com node de forma simples", "output": "Uma API REST com Node.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é node js de forma simples", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é node de forma simples", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina como funciona node js de forma simples", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é npm de forma simples", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é package json de forma simples", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é express de forma simples", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é middleware no express de forma simples", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é event loop de forma simples", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é callback de forma simples", "output": "Callback é uma função passada como argumento para ser executada posteriormente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é promise de forma simples", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é async await de forma simples", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é commonjs de forma simples", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é esm de forma simples", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é stream no node de forma simples", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é buffer de forma simples", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é fs no node de forma simples", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é path no node de forma simples", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é dotenv de forma simples", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é nodemon de forma simples", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "defina o que é api rest com node de forma simples", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é node js de forma simples", "output": "Node.js é um ambiente de execução JavaScript que permite rodar código fora do navegador, geralmente no backend. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é node de forma simples", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona como funciona node js de forma simples", "output": "Node.js utiliza um event loop não bloqueante para lidar com operações assíncronas de forma eficiente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é npm de forma simples", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é package json de forma simples", "output": "package.json é o arquivo que define dependências, scripts e metadados de um projeto Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é express de forma simples", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.js. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é middleware no express de forma simples", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é event loop de forma simples", "output": "Event loop é o mecanismo do Node.js responsável por processar operações assíncronas sem bloquear a thread principal. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é callback de forma simples", "output": "Callback é uma função passada como argumento para ser executada posteriormente. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é promise de forma simples", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é async await de forma simples", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é commonjs de forma simples", "output": "CommonJS é o sistema tradicional de módulos do Node.js usando require e module.exports. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é esm de forma simples", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é stream no node de forma simples", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é buffer de forma simples", "output": "Buffer é uma estrutura usada no Node.js para manipular dados binários diretamente na memória. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é fs no node de forma simples", "output": "fs é o módulo nativo do Node.js usado para manipular arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é path no node de forma simples", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é dotenv de forma simples", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .env. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é nodemon de forma simples", "output": "Nodemon reinicia automaticamente a aplicação Node.js durante desenvolvimento ao detectar alterações. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona o que é api rest com node de forma simples", "output": "Uma API REST com Node.js é um serviço HTTP que expõe endpoints para operações como GET, POST, PUT e DELETE. É um conceito importante para quem desenvolve backend com JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "o que é node js resumido", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "o que é node resumido", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "como funciona node js resumido", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "o que é npm resumido", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.", "approved": true, "language": "pt-BR"}
+{"input": "o que é package json resumido", "output": "package.", "approved": true, "language": "pt-BR"}
+{"input": "o que é express resumido", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.", "approved": true, "language": "pt-BR"}
+{"input": "o que é middleware no express resumido", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "o que é event loop resumido", "output": "Event loop é o mecanismo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "o que é callback resumido", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "o que é promise resumido", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "o que é async await resumido", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "o que é commonjs resumido", "output": "CommonJS é o sistema tradicional de módulos do Node.", "approved": true, "language": "pt-BR"}
+{"input": "o que é esm resumido", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "o que é stream no node resumido", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "o que é buffer resumido", "output": "Buffer é uma estrutura usada no Node.", "approved": true, "language": "pt-BR"}
+{"input": "o que é fs no node resumido", "output": "fs é o módulo nativo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "o que é path no node resumido", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "o que é dotenv resumido", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .", "approved": true, "language": "pt-BR"}
+{"input": "o que é nodemon resumido", "output": "Nodemon reinicia automaticamente a aplicação Node.", "approved": true, "language": "pt-BR"}
+{"input": "o que é api rest com node resumido", "output": "Uma API REST com Node.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é node js resumido", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é node resumido", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "explique como funciona node js resumido", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é npm resumido", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é package json resumido", "output": "package.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é express resumido", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é middleware no express resumido", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é event loop resumido", "output": "Event loop é o mecanismo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é callback resumido", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é promise resumido", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é async await resumido", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é commonjs resumido", "output": "CommonJS é o sistema tradicional de módulos do Node.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é esm resumido", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é stream no node resumido", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é buffer resumido", "output": "Buffer é uma estrutura usada no Node.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é fs no node resumido", "output": "fs é o módulo nativo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é path no node resumido", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é dotenv resumido", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é nodemon resumido", "output": "Nodemon reinicia automaticamente a aplicação Node.", "approved": true, "language": "pt-BR"}
+{"input": "explique o que é api rest com node resumido", "output": "Uma API REST com Node.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é node js resumido", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é node resumido", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "me diga como funciona node js resumido", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é npm resumido", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é package json resumido", "output": "package.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é express resumido", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é middleware no express resumido", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é event loop resumido", "output": "Event loop é o mecanismo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é callback resumido", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é promise resumido", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é async await resumido", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é commonjs resumido", "output": "CommonJS é o sistema tradicional de módulos do Node.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é esm resumido", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é stream no node resumido", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é buffer resumido", "output": "Buffer é uma estrutura usada no Node.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é fs no node resumido", "output": "fs é o módulo nativo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é path no node resumido", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é dotenv resumido", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é nodemon resumido", "output": "Nodemon reinicia automaticamente a aplicação Node.", "approved": true, "language": "pt-BR"}
+{"input": "me diga o que é api rest com node resumido", "output": "Uma API REST com Node.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é node js resumido", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é node resumido", "output": "Node é uma plataforma baseada no motor V8 que executa JavaScript no servidor.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender como funciona node js resumido", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é npm resumido", "output": "NPM é o gerenciador de pacotes padrão do ecossistema Node.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é package json resumido", "output": "package.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é express resumido", "output": "Express é um framework minimalista para criação de APIs e aplicações web em Node.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é middleware no express resumido", "output": "Middleware é uma função que intercepta requisições e respostas durante o ciclo de processamento no Express.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é event loop resumido", "output": "Event loop é o mecanismo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é callback resumido", "output": "Callback é uma função passada como argumento para ser executada posteriormente.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é promise resumido", "output": "Promise é um objeto que representa o resultado futuro de uma operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é async await resumido", "output": "Async/await é uma sintaxe que facilita o uso de código assíncrono com promises.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é commonjs resumido", "output": "CommonJS é o sistema tradicional de módulos do Node.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é esm resumido", "output": "ESM é o sistema moderno de módulos JavaScript usando import e export.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é stream no node resumido", "output": "Streams permitem processar dados em partes, sem carregar tudo na memória de uma vez.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é buffer resumido", "output": "Buffer é uma estrutura usada no Node.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é fs no node resumido", "output": "fs é o módulo nativo do Node.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é path no node resumido", "output": "path é o módulo usado para trabalhar com caminhos de arquivos e diretórios.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é dotenv resumido", "output": "dotenv é uma biblioteca usada para carregar variáveis de ambiente de um arquivo .", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é nodemon resumido", "output": "Nodemon reinicia automaticamente a aplicação Node.", "approved": true, "language": "pt-BR"}
+{"input": "quero entender o que é api rest com node resumido", "output": "Uma API REST com Node.", "approved": true, "language": "pt-BR"}

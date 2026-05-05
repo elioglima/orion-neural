@@ -1,0 +1,62 @@
+{"input": "O que é o universo observável?", "output": "Região da cosmologia da qual a luz teve tempo de nos chegar desde o Big Bang.", "approved": true, "language": "pt-BR"}
+{"input": "O que é o Big Bang?", "output": "Modelo em que o universo em expansão começou num estado inicial extremamente quente e denso.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma galáxia?", "output": "Grande conjunto de estrelas, gás, poeira e matéria escura ligados pela gravidade.", "approved": true, "language": "pt-BR"}
+{"input": "O que é a Via Láctea?", "output": "Galáxia espiral onde o Sistema Solar está localizado.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma estrela?", "output": "Esfera de plasma que gera energia por fusão nuclear no núcleo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é o Sol?", "output": "Estrela do Sistema Solar que fornece luz e calor à Terra.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um planeta?", "output": "Corpo que orbita uma estrela, tem massa suficiente para forma esférica e limpou a vizinhança orbital.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um satélite natural?", "output": "Corpo que orbita um planeta, como a Lua em torno da Terra.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um ano-luz?", "output": "Distância que a luz percorre no vácuo em um ano, cerca de 9,46 trilhões de quilómetros.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um parseque?", "output": "Unidade astronómica de distância usada entre estrelas e galáxias.", "approved": true, "language": "pt-BR"}
+{"input": "O que é gravidade segundo a relatividade geral?", "output": "Curvatura do espaço-tempo causada por massa e energia.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma órbita?", "output": "Trajectória fechada ou aberta de um corpo sob influência gravitacional.", "approved": true, "language": "pt-BR"}
+{"input": "O que é velocidade de escape?", "output": "Velocidade mínima para um objecto deixar o poço gravitacional de um corpo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um buraco negro?", "output": "Região onde a gravidade é tão intensa que nem a luz escapa além do horizonte de eventos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um buraco negro supermassivo?", "output": "Objeto milhões a bilhões de vezes a massa do Sol no centro de galáxias.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma nebulosa?", "output": "Nuvem de gás e poeira interestelar, berço de estrelas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma supernova?", "output": "Explosão terminal de certas estrelas, espalha elementos pesados.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma anã branca?", "output": "Remanescente denso de estrelas de massa semelhante ao Sol.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma estrela de neutrões?", "output": "Remanescente ultradenso após supernova de estrela massiva.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um pulsar?", "output": "Estrela de neutrões em rotação rápida que emite feixes de radiação.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um quasar?", "output": "Núcleo galáctico extremamente luminoso alimentado por gás em queda para buraco negro.", "approved": true, "language": "pt-BR"}
+{"input": "O que é matéria escura?", "output": "Componente invisível que explica curvas de rotação galáctica e lentes gravitacionais.", "approved": true, "language": "pt-BR"}
+{"input": "O que é energia escura?", "output": "Hipótese que acelera a expansão cósmica observada.", "approved": true, "language": "pt-BR"}
+{"input": "O que é radiação cósmica de fundo?", "output": "Relíquio de micro-ondas do universo primordial.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um exoplaneta?", "output": "Planeta fora do Sistema Solar orbitando outra estrela.", "approved": true, "language": "pt-BR"}
+{"input": "O que é zona habitável?", "output": "Faixa orbital onde água líquida poderia existir na superfície.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Mercúrio?", "output": "Planeta rochoso mais próximo do Sol.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Vénus?", "output": "Planeta rochoso com atmosfera densa e efeito estufa extremo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Marte?", "output": "Planeta rochoso vermelho com calotas polares de gelo seco e água.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Júpiter?", "output": "Gigante gasoso, maior planeta do Sistema Solar.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Saturno?", "output": "Gigante gasoso famoso pelos anéis de gelo e rocha.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Urano?", "output": "Gigante de gelo com eixo de rotação muito inclinado.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Neptuno?", "output": "Gigante de gelo com ventos intensos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é o cinturão de asteroides?", "output": "Região entre Marte e Júpiter com numerosos corpos rochosos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é o cinturão de Kuiper?", "output": "Região transnetuniana de corpos gelados incluindo planetas anões.", "approved": true, "language": "pt-BR"}
+{"input": "O que é a nuvem de Oort?", "output": "Hipotética esfera cometária no limite do Sistema Solar.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um cometa?", "output": "Corpo gelado que desenvolve coma e cauda ao aproximar-se do Sol.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um meteorito?", "output": "Fragmento de asteroide ou cometa que sobrevive à entrada na atmosfera.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma constelação?", "output": "Padrão aparente de estrelas visto da Terra, convenção cultural.", "approved": true, "language": "pt-BR"}
+{"input": "O que é magnitude aparente?", "output": "Brilho de um astro visto da Terra em escala logarítmica.", "approved": true, "language": "pt-BR"}
+{"input": "O que é paralaxe?", "output": "Método de medir distâncias a estrelas próximas pelo movimento aparente.", "approved": true, "language": "pt-BR"}
+{"input": "O que é lei de Kepler?", "output": "Descreve órbitas elípticas e períodos dos planetas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é lei da gravitação universal?", "output": "Força proporcional às massas e inversa ao quadrado da distância.", "approved": true, "language": "pt-BR"}
+{"input": "O que é espectro electromagnético?", "output": "Gama de frequências da radiação desde rádio a raios gama.", "approved": true, "language": "pt-BR"}
+{"input": "O que é desvio para o vermelho?", "output": "Alongamento de comprimento de onda por expansão do universo ou movimento.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um telescópio óptico?", "output": "Instrumento que recolhe e foca luz visível para imagens ampliadas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é interferometria?", "output": "Combina sinais de vários telescópios para maior resolução.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um satélite artificial?", "output": "Objeto colocado em órbita para comunicações, navegação ou ciência.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Estação Espacial Internacional?", "output": "Laboratório habitado em órbita terrestre baixa.", "approved": true, "language": "pt-BR"}
+{"input": "O que é eclipse solar?", "output": "Lua cobre o disco solar visto da Terra.", "approved": true, "language": "pt-BR"}
+{"input": "O que é eclipse lunar?", "output": "Terra projeta sombra na Lua.", "approved": true, "language": "pt-BR"}
+{"input": "O que é maré?", "output": "Deformação oceânica por gravidade da Lua e do Sol.", "approved": true, "language": "pt-BR"}
+{"input": "O que é rotação da Terra?", "output": "Movimento diário que origina dia e noite.", "approved": true, "language": "pt-BR"}
+{"input": "O que é precessão do eixo?", "output": "Lenta mudança da orientação do eixo de rotação terrestre.", "approved": true, "language": "pt-BR"}
+{"input": "O que é magnetosfera?", "output": "Região onde o campo magnético planetário deflecta o vento solar.", "approved": true, "language": "pt-BR"}
+{"input": "O que é aurora polar?", "output": "Luz emitida quando partículas solares excitam a atmosfera alta.", "approved": true, "language": "pt-BR"}
+{"input": "O que é vácuo espacial?", "output": "Região com densidade extremamente baixa, não ausência total de matéria.", "approved": true, "language": "pt-BR"}
+{"input": "O que é temperatura cósmica de fundo?", "output": "Temperatura média do universo hoje cerca de 2,7 kelvin.", "approved": true, "language": "pt-BR"}
+{"input": "O que é nucleossíntese primordial?", "output": "Formação de hidrogénio e hélio leves nos primeiros minutos do universo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é nucleossíntese estelar?", "output": "Fusão em estrelas que produz elementos até ao ferro.", "approved": true, "language": "pt-BR"}
+{"input": "O que é nucleossíntese explosiva?", "output": "Processos em supernovas que forjam elementos mais pesados que o ferro.", "approved": true, "language": "pt-BR"}
+{"input": "O que é multiverso?", "output": "Hipótese de múltiplos universos além do observável, ainda especulativa.", "approved": true, "language": "pt-BR"}

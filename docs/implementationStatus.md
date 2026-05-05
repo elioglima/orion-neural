@@ -2,7 +2,7 @@
 
 Este ficheiro regista **entregas concretas** já existentes no repositório (código, configs, CLIs, contratos). Deve ser **atualizado** sempre que uma fase ou funcionalidade relevante for concluída. O plano macro continua em **`developmentPlan.md`**.
 
-Para **correr a V1 local** (treinar, binário, Go) sem percorrer todas as fases aqui: **`docs/runV1.md`**. Na raiz do repo, **`package.json`** expõe atalhos (`npm run train`, `npm run export:orion`, `npm run start`, etc.).
+Para **correr a V1 local** (treinar, binário, Go) sem percorrer todas as fases aqui: **`docs/runV1.md`**. **Ordem dos passos:** **`docs/trainOrder.md`**. Na raiz do repo, **`package.json`** expõe atalhos (`npm run train`, `npm run train:auto`, `npm run export:orion`, `npm run start`, etc.); **`scripts/trainFromPendingOrDefault.sh`** é usado por `train:auto`.
 
 ---
 
@@ -22,7 +22,7 @@ Para **correr a V1 local** (treinar, binário, Go) sem percorrer todas as fases 
 - **`storage/configs/modelConfigV1.json`** — hiperparâmetros V1, paths de `storage/`, tokens especiais, `trainingHyperparams`, etc.
 - **`storage/configs/datasetRecord.schema.json`** — JSON Schema das linhas JSONL.
 - Pacote **`orion_neural.validation`**: `DatasetRecord`, `parseDatasetRecord`, loaders (`loadApprovedDataset`, `iterDatasetRecords`, `batchRecords`, `trainValSplit`), `loadModelConfig`, `findRepoRoot`, `resolvePath`.
-- Dataset de exemplo: **`storage/datasets/approved/toyDataset.jsonl`**.
+- Dataset de exemplo: **`storage/datasets/approved/toyDataset.jsonl`**, **`approved/testTrainingMass.jsonl`**, **`pending/pendingTrainMass.jsonl`**, **`pending/subjectMass*.jsonl`** (58 ficheiros na raiz de `pending/`, sem subpastas; gerador **`scripts/buildSubjectMassPending.py`** / `npm run build:subjectMass`). Loader de `pending` usa só **`*.jsonl` na raiz**; promote move para `approved/` com o mesmo basename (conflito → sufixo de data).
 
 ---
 
@@ -43,7 +43,8 @@ Para **correr a V1 local** (treinar, binário, Go) sem percorrer todas as fases 
 ## Fase 4 — Treinamento
 
 - **`orion_neural.training`**: `recordsToTrainingSequences`, `padBatch`, `truncateSequences`, `forwardLanguageModelLoss`, `evaluateLoss`, `trainMiniLm`.
-- **`runTraining.py`**: treino com AdamW, clip de gradiente, métricas, snapshot de config por run.
+- **`runTraining.py`**: treino com AdamW, clip de gradiente, métricas, snapshot de config por run; **`--from-pending`** (todos os `*.jsonl` em `storage/datasets/pending/`) e **`--promote-pending`** (mover esses ficheiros para `approved/` após sucesso).
+- **`datasetLoader`**: `loadPendingDatasetRecords`, `movePendingJsonlToApproved`; split treino/val robusto para listas com um só exemplo.
 - Artefatos por run: **`storage/models/training/run_<timestamp>/`** (`checkpoint.pt`, `metrics.json`, `modelConfigV1.snapshot.json`).
 
 ---

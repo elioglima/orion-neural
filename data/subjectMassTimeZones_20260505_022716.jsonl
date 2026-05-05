@@ -1,0 +1,4 @@
+{"input": "O que é UTC?", "output": "Tempo Universal Coordenado referência global.", "approved": true, "language": "pt-BR"}
+{"input": "Por que horário de verão?", "output": "Ajusta relógios para melhor uso da luz natural.", "approved": true, "language": "pt-BR"}
+{"input": "O que é fuso horário?", "output": "Região que adota mesmo deslocamento em relação ao UTC.", "approved": true, "language": "pt-BR"}
+{"input": "Quantos fusos aproximadamente?", "output": "Há cerca de vinte e quatro referências principais.", "approved": true, "language": "pt-BR"}

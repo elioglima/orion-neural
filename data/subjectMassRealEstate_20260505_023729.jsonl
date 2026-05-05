@@ -1,0 +1,4 @@
+{"input": "O que é IPTU?", "output": "Imposto sobre propriedade predial urbana.", "approved": true, "language": "pt-BR"}
+{"input": "Para que serve escritura?", "output": "Documento que registra transferência de imóvel.", "approved": true, "language": "pt-BR"}
+{"input": "O que é condomínio?", "output": "Regime de propriedade compartilhada de áreas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é avaliação de imóvel?", "output": "Estimativa de valor de mercado.", "approved": true, "language": "pt-BR"}

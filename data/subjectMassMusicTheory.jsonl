@@ -1,0 +1,4 @@
+{"input": "O que é uma escala maior?", "output": "Escala maior segue padrão de tons e semitons W-W-H-W-W-W-H.", "approved": true, "language": "pt-BR"}
+{"input": "Defina compasso 4/4.", "output": "Quatro batidas por compasso com semínima como unidade.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um acorde menor?", "output": "Acorde menor tem terça menor sobre a fundamental.", "approved": true, "language": "pt-BR"}
+{"input": "Para que serve a clave de fá?", "output": "Clave de fá indica notas graves em partituras.", "approved": true, "language": "pt-BR"}

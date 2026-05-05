@@ -1,0 +1,4 @@
+{"input": "O que é phishing?", "output": "Fraude que engana para roubar credenciais.", "approved": true, "language": "pt-BR"}
+{"input": "Defina MFA.", "output": "Autenticação multifator exige mais de um fator.", "approved": true, "language": "pt-BR"}
+{"input": "O que é ransomware?", "output": "Malware que cifra dados e exige resgate.", "approved": true, "language": "pt-BR"}
+{"input": "Por que atualizar software?", "output": "Correções fecham falhas de segurança.", "approved": true, "language": "pt-BR"}

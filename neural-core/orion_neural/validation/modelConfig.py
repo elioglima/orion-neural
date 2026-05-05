@@ -51,6 +51,7 @@ class TrainingHyperparams:
     grad_clip_norm: float
     log_interval_steps: int
     inference_max_new_tokens: int
+    early_stopping_patience: int = 0
 
 
 @dataclass(frozen=True)
@@ -140,6 +141,7 @@ def _parse_training_hyperparams(raw: Any) -> TrainingHyperparams:
         grad_clip_norm=_opt_float(data, "gradClipNorm", 1.0),
         log_interval_steps=_opt_int(data, "logIntervalSteps", 5),
         inference_max_new_tokens=_opt_int(data, "inferenceMaxNewTokens", 64),
+        early_stopping_patience=_opt_int(data, "earlyStoppingPatience", 0),
     )
 
 
@@ -210,6 +212,66 @@ def loadModelConfig(path: Path) -> ModelConfigV1:
     text = path.read_text(encoding="utf-8")
     data: Dict[str, Any] = json.loads(text)
     return modelConfigV1FromDict(data)
+
+
+def modelConfigV1ToJsonDict(cfg: ModelConfigV1) -> Dict[str, Any]:
+    st = cfg.special_tokens
+    paths = cfg.paths
+    dl = cfg.dataset_loader
+    ts = cfg.training_split
+    vp = cfg.vocab_persistence
+    th = cfg.training_hyperparams
+    return {
+        "modelVersion": cfg.model_version,
+        "embeddingDim": cfg.embedding_dim,
+        "vocabSize": cfg.vocab_size,
+        "maxPositions": cfg.max_positions,
+        "attentionDim": cfg.attention_dim,
+        "ffnHiddenDim": cfg.ffn_hidden_dim,
+        "projectionVocabDim": cfg.projection_vocab_dim,
+        "specialTokens": {
+            "padId": st.pad_id,
+            "unkId": st.unk_id,
+            "bosId": st.bos_id,
+            "eosId": st.eos_id,
+            "reservedCount": st.reserved_count,
+            "firstUserTokenId": st.first_user_token_id,
+        },
+        "vocabPersistence": {
+            "fileName": vp.file_name,
+            "relativeTo": vp.relative_to,
+        },
+        "paths": {
+            "datasetsPending": paths.datasets_pending,
+            "datasetsApproved": paths.datasets_approved,
+            "datasetsRejected": paths.datasets_rejected,
+            "datasetsTrained": paths.datasets_trained,
+            "vocabDir": paths.vocab_dir,
+            "configsDir": paths.configs_dir,
+            "modelsActive": paths.models_active,
+            "modelsStaging": paths.models_staging,
+            "modelsArchive": paths.models_archive,
+            "modelsTraining": paths.models_training,
+        },
+        "datasetLoader": {
+            "assumeApprovedWhenMissing": dl.assume_approved_when_missing,
+            "skipWhenApprovedFalse": dl.skip_when_approved_false,
+        },
+        "trainingSplit": {
+            "trainRatio": ts.train_ratio,
+            "seed": ts.seed,
+        },
+        "trainingHyperparams": {
+            "epochs": th.epochs,
+            "batchSize": th.batch_size,
+            "learningRate": th.learning_rate,
+            "weightDecay": th.weight_decay,
+            "gradClipNorm": th.grad_clip_norm,
+            "logIntervalSteps": th.log_interval_steps,
+            "inferenceMaxNewTokens": th.inference_max_new_tokens,
+            "earlyStoppingPatience": th.early_stopping_patience,
+        },
+    }
 
 
 def defaultModelConfigPath(repo_root: Path) -> Path:

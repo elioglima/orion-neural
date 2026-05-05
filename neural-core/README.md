@@ -36,11 +36,32 @@ A partir de **`neural-core`**, com o venv ativo:
 python -m orion_neural.training.runTraining --dataset toyDataset.jsonl
 ```
 
+### Fluxo com ficheiros **pendentes** (`../storage/datasets/pending/`)
+
+1. Copia ou gera um ou mais `.jsonl` na **raiz** de **`storage/datasets/pending/`** (sem subpastas; ver `pending/README.md`).
+2. Treina fundindo **todos** os `.jsonl` dessa pasta:
+
+```bash
+python -m orion_neural.training.runTraining --from-pending
+```
+
+3. Opcional — após treino concluído, mover esses `.jsonl` para **`approved/`**:
+
+```bash
+python -m orion_neural.training.runTraining --from-pending --promote-pending
+```
+
+Na raiz do monorepo: `npm run train:pending` e `npm run train:pending:promote`.
+
+Ordem geral sugerida (instalar → dados → treinar → testar): **`docs/trainOrder.md`**. Atalho **`npm run train:auto`** na raiz: com `.jsonl` em **`storage/datasets/pending/`** treina e **promove** para **`approved/`**; sem pendentes usa `toyDataset.jsonl`. Exemplo versionado: **`../storage/datasets/pending/pendingTrainMass.jsonl`**. Extras: `npm run train:auto -- --epochs 10`.
+
 Opções úteis:
 
 | Opção | Descrição |
 |--------|-----------|
-| `--dataset` | Nome do ficheiro JSONL dentro de `storage/datasets/approved/` (padrão: `toyDataset.jsonl`). |
+| `--dataset` | Nome do ficheiro JSONL dentro de `storage/datasets/approved/` (padrão: `toyDataset.jsonl`; para massa maior de teste: `testTrainingMass.jsonl`). Ignorado se usar `--from-pending`. |
+| `--from-pending` | Usa todos os `*.jsonl` em `storage/datasets/pending/` como base de treino (ordem: nome do ficheiro). |
+| `--promote-pending` | Só com `--from-pending`: após treino bem-sucedido, move cada `.jsonl` de `pending/` para `approved/`. |
 | `--device` | `cpu` ou `cuda` (padrão: `cpu`). |
 | `--epochs` | Sobrescreve só o número de épocas definido em `modelConfigV1.json` → `trainingHyperparams.epochs`. |
 

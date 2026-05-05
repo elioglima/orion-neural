@@ -1,0 +1,4 @@
+{"input": "O que é planta baixa?", "output": "Vista superior cortada mostrando ambientes.", "approved": true, "language": "pt-BR"}
+{"input": "Defina fachada.", "output": "Face externa visível do edifício.", "approved": true, "language": "pt-BR"}
+{"input": "O que é carga estrutural?", "output": "Peso que vigas e pilares devem suportar.", "approved": true, "language": "pt-BR"}
+{"input": "O que é ventilação cruzada?", "output": "Entrada e saída de ar em lados opostos.", "approved": true, "language": "pt-BR"}

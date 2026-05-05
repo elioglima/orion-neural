@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import re
+from dataclasses import replace
 from pathlib import Path
 from typing import Any, Dict, List, Mapping, Sequence
 
@@ -35,6 +36,9 @@ class MiniTokenizer:
     @property
     def token_to_id(self) -> Mapping[str, int]:
         return self._token_to_id
+
+    def vocab_tables(self) -> tuple[Dict[str, int], List[str]]:
+        return dict(self._token_to_id), list(self._id_to_token)
 
     def encode(self, text: str) -> List[int]:
         st = self._config.special_tokens
@@ -103,4 +107,7 @@ class MiniTokenizer:
             raise ValueError("Invalid vocabulary file")
         token_to_id: Dict[str, int] = {str(k): int(v) for k, v in token_to_id_raw.items()}
         id_to_token: List[str] = [str(x) for x in id_to_token_raw]
+        n = len(id_to_token)
+        if config.vocab_size != n or config.projection_vocab_dim != n:
+            config = replace(config, vocab_size=n, projection_vocab_dim=n)
         return MiniTokenizer(config, token_to_id, id_to_token)

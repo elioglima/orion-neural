@@ -1,0 +1,4 @@
+{"input": "O que é bitola?", "output": "Distância entre trilhos paralelos.", "approved": true, "language": "pt-BR"}
+{"input": "Para que serve pantógrafo?", "output": "Coleta energia elétrica da catenária.", "approved": true, "language": "pt-BR"}
+{"input": "O que é sinalização ferroviária?", "output": "Indica velocidade e ocupação de trechos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é metrô?", "output": "Ferrovia urbana de alta capacidade.", "approved": true, "language": "pt-BR"}

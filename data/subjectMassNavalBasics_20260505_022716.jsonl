@@ -1,0 +1,4 @@
+{"input": "O que é empuxo?", "output": "Força vertical que equilibra peso do navio flutuando.", "approved": true, "language": "pt-BR"}
+{"input": "Para que serve leme?", "output": "Leme controla guinada e direção.", "approved": true, "language": "pt-BR"}
+{"input": "O que é calado?", "output": "Profundidade vertical submersa do casco.", "approved": true, "language": "pt-BR"}
+{"input": "O que é borda?", "output": "Lateral do casco acima da linha d'água.", "approved": true, "language": "pt-BR"}

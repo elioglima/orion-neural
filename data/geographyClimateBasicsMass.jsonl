@@ -1,0 +1,10 @@
+{"input": "O que é latitude?", "output": "Distância norte ou sul do equador, medida em graus.", "approved": true, "language": "pt-BR"}
+{"input": "O que é longitude?", "output": "Distância leste ou oeste do meridiano de referência.", "approved": true, "language": "pt-BR"}
+{"input": "O que é clima tropical?", "output": "Altas temperaturas médias com estação seca e chuvosa marcadas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é bioma?", "output": "Conjunto de vida e clima numa grande região, como Amazónia ou Cerrado.", "approved": true, "language": "pt-BR"}
+{"input": "O que é curso de um rio?", "output": "Trajecto desde a nascente até a foz.", "approved": true, "language": "pt-BR"}
+{"input": "O que é placa tectónica?", "output": "Fragmento da crosta terrestre em movimento lento.", "approved": true, "language": "pt-BR"}
+{"input": "O que é efeito estufa natural?", "output": "Gases retêm calor tornando a Terra habitável.", "approved": true, "language": "pt-BR"}
+{"input": "O que é maré?", "output": "Subida e descida do nível do mar por influência lunar e solar.", "approved": true, "language": "pt-BR"}
+{"input": "O que é relevo?", "output": "Formas da superfície: montanhas, planícies, planaltos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é fuso horário?", "output": "Divisão da Terra em faixas de hora local.", "approved": true, "language": "pt-BR"}

@@ -1,0 +1,1000 @@
+{"input": "oi", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "bom dia", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "boa tarde", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "boa noite", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "preciso de ajuda", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma dúvida", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "você pode me explicar uma coisa", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda a organizar uma ideia", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "quero aprender sobre ia", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "o que é inteligência artificial", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "o que é machine learning", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "o que é node js", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "me explique node js simples", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "como criar uma api em node", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "o que é express", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "o que é jsonl", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "como treinar uma ia", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "como melhorar meu dataset", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "me dê um exemplo", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "não entendi", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "explique melhor", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "resuma isso", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "faça mais curto", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "faça mais profissional", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "faça em português", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "faça em inglês", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "corrija esse texto", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "melhore esse texto", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "crie uma documentação", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "crie um exemplo de código", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "me mostre passo a passo", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "qual a melhor opção", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "isso está certo", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "tem erro aqui", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "como resolver esse erro", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "obrigado", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "valeu", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "até mais", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "tchau", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "encerrar", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "quero falar sobre arquitetura", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "o que é backend", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "o que é frontend", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "o que é api", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "o que é banco de dados", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "o que é autenticação", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "o que é autorização", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "o que é token", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "o que é cache", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "o que é fila", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "o que é log", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, oi", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "por favor, bom dia", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "por favor, boa tarde", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "por favor, boa noite", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "por favor, preciso de ajuda", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, tenho uma dúvida", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, você pode me explicar uma coisa", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, me ajuda a organizar uma ideia", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, quero aprender sobre ia", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é inteligência artificial", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é machine learning", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é node js", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, me explique node js simples", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, como criar uma api em node", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é express", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é jsonl", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, como treinar uma ia", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, como melhorar meu dataset", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, me dê um exemplo", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, não entendi", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, explique melhor", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, resuma isso", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, faça mais curto", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, faça mais profissional", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, faça em português", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, faça em inglês", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, corrija esse texto", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, melhore esse texto", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, crie uma documentação", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, crie um exemplo de código", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, me mostre passo a passo", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, qual a melhor opção", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, isso está certo", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, tem erro aqui", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, como resolver esse erro", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, obrigado", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, valeu", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, até mais", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, tchau", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, encerrar", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, quero falar sobre arquitetura", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é backend", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é frontend", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é api", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é banco de dados", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é autenticação", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é autorização", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é token", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é cache", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é fila", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é log", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: oi", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "me explica: bom dia", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "me explica: boa tarde", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "me explica: boa noite", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "me explica: preciso de ajuda", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: tenho uma dúvida", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: você pode me explicar uma coisa", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: me ajuda a organizar uma ideia", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: quero aprender sobre ia", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é inteligência artificial", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é machine learning", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é node js", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: me explique node js simples", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: como criar uma api em node", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é express", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é jsonl", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: como treinar uma ia", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: como melhorar meu dataset", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: me dê um exemplo", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: não entendi", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: explique melhor", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: resuma isso", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: faça mais curto", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: faça mais profissional", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: faça em português", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: faça em inglês", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: corrija esse texto", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: melhore esse texto", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: crie uma documentação", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: crie um exemplo de código", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: me mostre passo a passo", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: qual a melhor opção", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: isso está certo", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: tem erro aqui", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: como resolver esse erro", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: obrigado", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: valeu", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: até mais", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: tchau", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: encerrar", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: quero falar sobre arquitetura", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é backend", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é frontend", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é api", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é banco de dados", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é autenticação", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é autorização", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é token", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é cache", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é fila", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é log", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: oi", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: bom dia", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: boa tarde", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: boa noite", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: preciso de ajuda", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: tenho uma dúvida", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: você pode me explicar uma coisa", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: me ajuda a organizar uma ideia", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: quero aprender sobre ia", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é inteligência artificial", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é machine learning", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é node js", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: me explique node js simples", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: como criar uma api em node", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é express", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é jsonl", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: como treinar uma ia", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: como melhorar meu dataset", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: me dê um exemplo", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: não entendi", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: explique melhor", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: resuma isso", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: faça mais curto", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: faça mais profissional", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: faça em português", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: faça em inglês", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: corrija esse texto", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: melhore esse texto", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: crie uma documentação", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: crie um exemplo de código", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: me mostre passo a passo", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: qual a melhor opção", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: isso está certo", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: tem erro aqui", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: como resolver esse erro", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: obrigado", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: valeu", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: até mais", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: tchau", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: encerrar", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: quero falar sobre arquitetura", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é backend", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é frontend", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é api", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é banco de dados", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é autenticação", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é autorização", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é token", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é cache", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é fila", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é log", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer oi?", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer bom dia?", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer boa tarde?", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer boa noite?", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer preciso de ajuda?", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer tenho uma dúvida?", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer você pode me explicar uma coisa?", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer me ajuda a organizar uma ideia?", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer quero aprender sobre ia?", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é inteligência artificial?", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é machine learning?", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é node js?", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer me explique node js simples?", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer como criar uma api em node?", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é express?", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é jsonl?", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer como treinar uma ia?", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer como melhorar meu dataset?", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer me dê um exemplo?", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer não entendi?", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer explique melhor?", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer resuma isso?", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer faça mais curto?", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer faça mais profissional?", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer faça em português?", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer faça em inglês?", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer corrija esse texto?", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer melhore esse texto?", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer crie uma documentação?", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer crie um exemplo de código?", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer me mostre passo a passo?", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer qual a melhor opção?", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer isso está certo?", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer tem erro aqui?", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer como resolver esse erro?", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer obrigado?", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer valeu?", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer até mais?", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer tchau?", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer encerrar?", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer quero falar sobre arquitetura?", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é backend?", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é frontend?", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é api?", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é banco de dados?", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é autenticação?", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é autorização?", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é token?", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é cache?", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é fila?", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é log?", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: oi", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: bom dia", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: boa tarde", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: boa noite", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: preciso de ajuda", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: tenho uma dúvida", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: você pode me explicar uma coisa", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: me ajuda a organizar uma ideia", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: quero aprender sobre ia", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é inteligência artificial", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é machine learning", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é node js", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: me explique node js simples", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: como criar uma api em node", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é express", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é jsonl", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: como treinar uma ia", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: como melhorar meu dataset", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: me dê um exemplo", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: não entendi", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: explique melhor", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: resuma isso", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: faça mais curto", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: faça mais profissional", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: faça em português", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: faça em inglês", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: corrija esse texto", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: melhore esse texto", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: crie uma documentação", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: crie um exemplo de código", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: me mostre passo a passo", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: qual a melhor opção", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: isso está certo", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: tem erro aqui", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: como resolver esse erro", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: obrigado", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: valeu", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: até mais", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: tchau", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: encerrar", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: quero falar sobre arquitetura", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é backend", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é frontend", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é api", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é banco de dados", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é autenticação", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é autorização", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é token", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é cache", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é fila", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é log", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: oi", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: bom dia", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: boa tarde", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: boa noite", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: preciso de ajuda", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: tenho uma dúvida", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: você pode me explicar uma coisa", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: me ajuda a organizar uma ideia", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: quero aprender sobre ia", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é inteligência artificial", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é machine learning", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é node js", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: me explique node js simples", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: como criar uma api em node", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é express", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é jsonl", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: como treinar uma ia", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: como melhorar meu dataset", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: me dê um exemplo", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: não entendi", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: explique melhor", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: resuma isso", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: faça mais curto", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: faça mais profissional", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: faça em português", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: faça em inglês", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: corrija esse texto", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: melhore esse texto", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: crie uma documentação", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: crie um exemplo de código", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: me mostre passo a passo", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: qual a melhor opção", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: isso está certo", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: tem erro aqui", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: como resolver esse erro", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: obrigado", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: valeu", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: até mais", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: tchau", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: encerrar", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: quero falar sobre arquitetura", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é backend", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é frontend", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é api", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é banco de dados", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é autenticação", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é autorização", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é token", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é cache", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é fila", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é log", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, oi", "output": "Olá! Como posso ajudar você hoje? Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, bom dia", "output": "Bom dia! Em que posso ajudar? Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, boa tarde", "output": "Boa tarde! Como posso ajudar você? Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, boa noite", "output": "Boa noite! Em que posso ajudar? Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, preciso de ajuda", "output": "Claro! Me diga no que você precisa de ajuda. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, tenho uma dúvida", "output": "Pode perguntar. Vou te ajudar da melhor forma possível. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, você pode me explicar uma coisa", "output": "Claro! Me diga o que você quer entender. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, me ajuda a organizar uma ideia", "output": "Claro! Me conte a ideia e eu ajudo a estruturar. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, quero aprender sobre ia", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é inteligência artificial", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é machine learning", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é node js", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, me explique node js simples", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, como criar uma api em node", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é express", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é jsonl", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, como treinar uma ia", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, como melhorar meu dataset", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, me dê um exemplo", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, não entendi", "output": "Sem problema. Vou explicar de uma forma mais simples. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, explique melhor", "output": "Claro. Vou detalhar melhor e usar um exemplo prático. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, resuma isso", "output": "Claro. Vou resumir mantendo apenas os pontos principais. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, faça mais curto", "output": "Claro. Vou deixar a resposta mais objetiva. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, faça mais profissional", "output": "Claro. Vou ajustar o texto para um tom mais profissional. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, faça em português", "output": "Claro. Vou responder em português. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, faça em inglês", "output": "Claro. Vou adaptar a resposta para o inglês. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, corrija esse texto", "output": "Claro. Envie o texto que eu faço a correção. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, melhore esse texto", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, crie uma documentação", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, crie um exemplo de código", "output": "Claro. Posso montar um exemplo simples e funcional. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, me mostre passo a passo", "output": "Claro. Vou organizar em etapas para facilitar o entendimento. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, qual a melhor opção", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, isso está certo", "output": "Posso verificar. Envie o conteúdo ou explique o cenário. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, tem erro aqui", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, como resolver esse erro", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, obrigado", "output": "De nada! Sempre que precisar, estou aqui. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, valeu", "output": "Por nada! Conte comigo. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, até mais", "output": "Até mais! Estarei aqui quando precisar. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, tchau", "output": "Tchau! Tenha um ótimo dia. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, encerrar", "output": "Tudo certo. Conversa encerrada. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, quero falar sobre arquitetura", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é backend", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é frontend", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é api", "output": "API é uma interface que permite a comunicação entre sistemas. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é banco de dados", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é autenticação", "output": "Autenticação é o processo de verificar quem é o usuário. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é autorização", "output": "Autorização define o que um usuário pode acessar depois de autenticado. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é token", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é cache", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é fila", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é log", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, oi", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "resumido, bom dia", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "resumido, boa tarde", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "resumido, boa noite", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "resumido, preciso de ajuda", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, tenho uma dúvida", "output": "Pode perguntar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, você pode me explicar uma coisa", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, me ajuda a organizar uma ideia", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, quero aprender sobre ia", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é inteligência artificial", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é machine learning", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é node js", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, me explique node js simples", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, como criar uma api em node", "output": "Você pode criar uma API em Node.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é express", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é jsonl", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, como treinar uma ia", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, como melhorar meu dataset", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, me dê um exemplo", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, não entendi", "output": "Sem problema.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, explique melhor", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, resuma isso", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, faça mais curto", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, faça mais profissional", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, faça em português", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, faça em inglês", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, corrija esse texto", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, melhore esse texto", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, crie uma documentação", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, crie um exemplo de código", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, me mostre passo a passo", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, qual a melhor opção", "output": "Depende do objetivo.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, isso está certo", "output": "Posso verificar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, tem erro aqui", "output": "Posso ajudar a identificar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, como resolver esse erro", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, obrigado", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, valeu", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, até mais", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, tchau", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, encerrar", "output": "Tudo certo.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, quero falar sobre arquitetura", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é backend", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é frontend", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é api", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é banco de dados", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é autenticação", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é autorização", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é token", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é cache", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é fila", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é log", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, oi", "output": "Olá! Como posso ajudar você hoje? Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, bom dia", "output": "Bom dia! Em que posso ajudar? Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, boa tarde", "output": "Boa tarde! Como posso ajudar você? Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, boa noite", "output": "Boa noite! Em que posso ajudar? Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, preciso de ajuda", "output": "Claro! Me diga no que você precisa de ajuda. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, tenho uma dúvida", "output": "Pode perguntar. Vou te ajudar da melhor forma possível. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, você pode me explicar uma coisa", "output": "Claro! Me diga o que você quer entender. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, me ajuda a organizar uma ideia", "output": "Claro! Me conte a ideia e eu ajudo a estruturar. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, quero aprender sobre ia", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é inteligência artificial", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é machine learning", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é node js", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, me explique node js simples", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, como criar uma api em node", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é express", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é jsonl", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, como treinar uma ia", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, como melhorar meu dataset", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, me dê um exemplo", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, não entendi", "output": "Sem problema. Vou explicar de uma forma mais simples. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, explique melhor", "output": "Claro. Vou detalhar melhor e usar um exemplo prático. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, resuma isso", "output": "Claro. Vou resumir mantendo apenas os pontos principais. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, faça mais curto", "output": "Claro. Vou deixar a resposta mais objetiva. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, faça mais profissional", "output": "Claro. Vou ajustar o texto para um tom mais profissional. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, faça em português", "output": "Claro. Vou responder em português. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, faça em inglês", "output": "Claro. Vou adaptar a resposta para o inglês. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, corrija esse texto", "output": "Claro. Envie o texto que eu faço a correção. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, melhore esse texto", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, crie uma documentação", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, crie um exemplo de código", "output": "Claro. Posso montar um exemplo simples e funcional. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, me mostre passo a passo", "output": "Claro. Vou organizar em etapas para facilitar o entendimento. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, qual a melhor opção", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, isso está certo", "output": "Posso verificar. Envie o conteúdo ou explique o cenário. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, tem erro aqui", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, como resolver esse erro", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, obrigado", "output": "De nada! Sempre que precisar, estou aqui. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, valeu", "output": "Por nada! Conte comigo. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, até mais", "output": "Até mais! Estarei aqui quando precisar. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, tchau", "output": "Tchau! Tenha um ótimo dia. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, encerrar", "output": "Tudo certo. Conversa encerrada. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, quero falar sobre arquitetura", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é backend", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é frontend", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é api", "output": "API é uma interface que permite a comunicação entre sistemas. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é banco de dados", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é autenticação", "output": "Autenticação é o processo de verificar quem é o usuário. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é autorização", "output": "Autorização define o que um usuário pode acessar depois de autenticado. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é token", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é cache", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é fila", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é log", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "oi #511", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "bom dia #512", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "boa tarde #513", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "boa noite #514", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "preciso de ajuda #515", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma dúvida #516", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "você pode me explicar uma coisa #517", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda a organizar uma ideia #518", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "quero aprender sobre ia #519", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "o que é inteligência artificial #520", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "o que é machine learning #521", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "o que é node js #522", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "me explique node js simples #523", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "como criar uma api em node #524", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "o que é express #525", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "o que é jsonl #526", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "como treinar uma ia #527", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "como melhorar meu dataset #528", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "me dê um exemplo #529", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "não entendi #530", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "explique melhor #531", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "resuma isso #532", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "faça mais curto #533", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "faça mais profissional #534", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "faça em português #535", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "faça em inglês #536", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "corrija esse texto #537", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "melhore esse texto #538", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "crie uma documentação #539", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "crie um exemplo de código #540", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "me mostre passo a passo #541", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "qual a melhor opção #542", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "isso está certo #543", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "tem erro aqui #544", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "como resolver esse erro #545", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "obrigado #546", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "valeu #547", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "até mais #548", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "tchau #549", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "encerrar #550", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "quero falar sobre arquitetura #551", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "o que é backend #552", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "o que é frontend #553", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "o que é api #554", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "o que é banco de dados #555", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "o que é autenticação #556", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "o que é autorização #557", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "o que é token #558", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "o que é cache #559", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "o que é fila #560", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "o que é log #561", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, oi #562", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "por favor, bom dia #563", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "por favor, boa tarde #564", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "por favor, boa noite #565", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "por favor, preciso de ajuda #566", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, tenho uma dúvida #567", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, você pode me explicar uma coisa #568", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, me ajuda a organizar uma ideia #569", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, quero aprender sobre ia #570", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é inteligência artificial #571", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é machine learning #572", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é node js #573", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, me explique node js simples #574", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, como criar uma api em node #575", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é express #576", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é jsonl #577", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, como treinar uma ia #578", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, como melhorar meu dataset #579", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, me dê um exemplo #580", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, não entendi #581", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, explique melhor #582", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, resuma isso #583", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, faça mais curto #584", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, faça mais profissional #585", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, faça em português #586", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, faça em inglês #587", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, corrija esse texto #588", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, melhore esse texto #589", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, crie uma documentação #590", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, crie um exemplo de código #591", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, me mostre passo a passo #592", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, qual a melhor opção #593", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, isso está certo #594", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, tem erro aqui #595", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, como resolver esse erro #596", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, obrigado #597", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, valeu #598", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, até mais #599", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, tchau #600", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, encerrar #601", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, quero falar sobre arquitetura #602", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é backend #603", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é frontend #604", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é api #605", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é banco de dados #606", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é autenticação #607", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é autorização #608", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é token #609", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é cache #610", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é fila #611", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "por favor, o que é log #612", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: oi #613", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "me explica: bom dia #614", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "me explica: boa tarde #615", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "me explica: boa noite #616", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "me explica: preciso de ajuda #617", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: tenho uma dúvida #618", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: você pode me explicar uma coisa #619", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: me ajuda a organizar uma ideia #620", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: quero aprender sobre ia #621", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é inteligência artificial #622", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é machine learning #623", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é node js #624", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: me explique node js simples #625", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: como criar uma api em node #626", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é express #627", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é jsonl #628", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: como treinar uma ia #629", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: como melhorar meu dataset #630", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: me dê um exemplo #631", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: não entendi #632", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: explique melhor #633", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: resuma isso #634", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: faça mais curto #635", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: faça mais profissional #636", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: faça em português #637", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: faça em inglês #638", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: corrija esse texto #639", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: melhore esse texto #640", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: crie uma documentação #641", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: crie um exemplo de código #642", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: me mostre passo a passo #643", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: qual a melhor opção #644", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: isso está certo #645", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: tem erro aqui #646", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: como resolver esse erro #647", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: obrigado #648", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: valeu #649", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: até mais #650", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: tchau #651", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: encerrar #652", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: quero falar sobre arquitetura #653", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é backend #654", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é frontend #655", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é api #656", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é banco de dados #657", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é autenticação #658", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é autorização #659", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é token #660", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é cache #661", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é fila #662", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "me explica: o que é log #663", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: oi #664", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: bom dia #665", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: boa tarde #666", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: boa noite #667", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: preciso de ajuda #668", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: tenho uma dúvida #669", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: você pode me explicar uma coisa #670", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: me ajuda a organizar uma ideia #671", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: quero aprender sobre ia #672", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é inteligência artificial #673", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é machine learning #674", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é node js #675", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: me explique node js simples #676", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: como criar uma api em node #677", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é express #678", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é jsonl #679", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: como treinar uma ia #680", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: como melhorar meu dataset #681", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: me dê um exemplo #682", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: não entendi #683", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: explique melhor #684", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: resuma isso #685", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: faça mais curto #686", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: faça mais profissional #687", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: faça em português #688", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: faça em inglês #689", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: corrija esse texto #690", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: melhore esse texto #691", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: crie uma documentação #692", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: crie um exemplo de código #693", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: me mostre passo a passo #694", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: qual a melhor opção #695", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: isso está certo #696", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: tem erro aqui #697", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: como resolver esse erro #698", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: obrigado #699", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: valeu #700", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: até mais #701", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: tchau #702", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: encerrar #703", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: quero falar sobre arquitetura #704", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é backend #705", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é frontend #706", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é api #707", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é banco de dados #708", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é autenticação #709", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é autorização #710", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é token #711", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é cache #712", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é fila #713", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "quero saber: o que é log #714", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer oi? #715", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer bom dia? #716", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer boa tarde? #717", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer boa noite? #718", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer preciso de ajuda? #719", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer tenho uma dúvida? #720", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer você pode me explicar uma coisa? #721", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer me ajuda a organizar uma ideia? #722", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer quero aprender sobre ia? #723", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é inteligência artificial? #724", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é machine learning? #725", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é node js? #726", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer me explique node js simples? #727", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer como criar uma api em node? #728", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é express? #729", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é jsonl? #730", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer como treinar uma ia? #731", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer como melhorar meu dataset? #732", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer me dê um exemplo? #733", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer não entendi? #734", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer explique melhor? #735", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer resuma isso? #736", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer faça mais curto? #737", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer faça mais profissional? #738", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer faça em português? #739", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer faça em inglês? #740", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer corrija esse texto? #741", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer melhore esse texto? #742", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer crie uma documentação? #743", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer crie um exemplo de código? #744", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer me mostre passo a passo? #745", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer qual a melhor opção? #746", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer isso está certo? #747", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer tem erro aqui? #748", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer como resolver esse erro? #749", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer obrigado? #750", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer valeu? #751", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer até mais? #752", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer tchau? #753", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer encerrar? #754", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer quero falar sobre arquitetura? #755", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é backend? #756", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é frontend? #757", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é api? #758", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é banco de dados? #759", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é autenticação? #760", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é autorização? #761", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é token? #762", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é cache? #763", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é fila? #764", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "pode me dizer o que é log? #765", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: oi #766", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: bom dia #767", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: boa tarde #768", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: boa noite #769", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: preciso de ajuda #770", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: tenho uma dúvida #771", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: você pode me explicar uma coisa #772", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: me ajuda a organizar uma ideia #773", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: quero aprender sobre ia #774", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é inteligência artificial #775", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é machine learning #776", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é node js #777", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: me explique node js simples #778", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: como criar uma api em node #779", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é express #780", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é jsonl #781", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: como treinar uma ia #782", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: como melhorar meu dataset #783", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: me dê um exemplo #784", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: não entendi #785", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: explique melhor #786", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: resuma isso #787", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: faça mais curto #788", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: faça mais profissional #789", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: faça em português #790", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: faça em inglês #791", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: corrija esse texto #792", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: melhore esse texto #793", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: crie uma documentação #794", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: crie um exemplo de código #795", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: me mostre passo a passo #796", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: qual a melhor opção #797", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: isso está certo #798", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: tem erro aqui #799", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: como resolver esse erro #800", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: obrigado #801", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: valeu #802", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: até mais #803", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: tchau #804", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: encerrar #805", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: quero falar sobre arquitetura #806", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é backend #807", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é frontend #808", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é api #809", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é banco de dados #810", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é autenticação #811", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é autorização #812", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é token #813", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é cache #814", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é fila #815", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda com isso: o que é log #816", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: oi #817", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: bom dia #818", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: boa tarde #819", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: boa noite #820", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: preciso de ajuda #821", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: tenho uma dúvida #822", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: você pode me explicar uma coisa #823", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: me ajuda a organizar uma ideia #824", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: quero aprender sobre ia #825", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é inteligência artificial #826", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é machine learning #827", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é node js #828", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: me explique node js simples #829", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: como criar uma api em node #830", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é express #831", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é jsonl #832", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: como treinar uma ia #833", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: como melhorar meu dataset #834", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: me dê um exemplo #835", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: não entendi #836", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: explique melhor #837", "output": "Claro. Vou detalhar melhor e usar um exemplo prático.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: resuma isso #838", "output": "Claro. Vou resumir mantendo apenas os pontos principais.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: faça mais curto #839", "output": "Claro. Vou deixar a resposta mais objetiva.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: faça mais profissional #840", "output": "Claro. Vou ajustar o texto para um tom mais profissional.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: faça em português #841", "output": "Claro. Vou responder em português.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: faça em inglês #842", "output": "Claro. Vou adaptar a resposta para o inglês.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: corrija esse texto #843", "output": "Claro. Envie o texto que eu faço a correção.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: melhore esse texto #844", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: crie uma documentação #845", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: crie um exemplo de código #846", "output": "Claro. Posso montar um exemplo simples e funcional.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: me mostre passo a passo #847", "output": "Claro. Vou organizar em etapas para facilitar o entendimento.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: qual a melhor opção #848", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: isso está certo #849", "output": "Posso verificar. Envie o conteúdo ou explique o cenário.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: tem erro aqui #850", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: como resolver esse erro #851", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: obrigado #852", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: valeu #853", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: até mais #854", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: tchau #855", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: encerrar #856", "output": "Tudo certo. Conversa encerrada.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: quero falar sobre arquitetura #857", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é backend #858", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é frontend #859", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é api #860", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é banco de dados #861", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é autenticação #862", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é autorização #863", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é token #864", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é cache #865", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é fila #866", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma pergunta: o que é log #867", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, oi #868", "output": "Olá! Como posso ajudar você hoje? Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, bom dia #869", "output": "Bom dia! Em que posso ajudar? Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, boa tarde #870", "output": "Boa tarde! Como posso ajudar você? Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, boa noite #871", "output": "Boa noite! Em que posso ajudar? Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, preciso de ajuda #872", "output": "Claro! Me diga no que você precisa de ajuda. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, tenho uma dúvida #873", "output": "Pode perguntar. Vou te ajudar da melhor forma possível. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, você pode me explicar uma coisa #874", "output": "Claro! Me diga o que você quer entender. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, me ajuda a organizar uma ideia #875", "output": "Claro! Me conte a ideia e eu ajudo a estruturar. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, quero aprender sobre ia #876", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é inteligência artificial #877", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é machine learning #878", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é node js #879", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, me explique node js simples #880", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, como criar uma api em node #881", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é express #882", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é jsonl #883", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, como treinar uma ia #884", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, como melhorar meu dataset #885", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, me dê um exemplo #886", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, não entendi #887", "output": "Sem problema. Vou explicar de uma forma mais simples. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, explique melhor #888", "output": "Claro. Vou detalhar melhor e usar um exemplo prático. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, resuma isso #889", "output": "Claro. Vou resumir mantendo apenas os pontos principais. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, faça mais curto #890", "output": "Claro. Vou deixar a resposta mais objetiva. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, faça mais profissional #891", "output": "Claro. Vou ajustar o texto para um tom mais profissional. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, faça em português #892", "output": "Claro. Vou responder em português. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, faça em inglês #893", "output": "Claro. Vou adaptar a resposta para o inglês. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, corrija esse texto #894", "output": "Claro. Envie o texto que eu faço a correção. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, melhore esse texto #895", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, crie uma documentação #896", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, crie um exemplo de código #897", "output": "Claro. Posso montar um exemplo simples e funcional. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, me mostre passo a passo #898", "output": "Claro. Vou organizar em etapas para facilitar o entendimento. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, qual a melhor opção #899", "output": "Depende do objetivo. Posso comparar as opções e indicar a mais adequada. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, isso está certo #900", "output": "Posso verificar. Envie o conteúdo ou explique o cenário. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, tem erro aqui #901", "output": "Posso ajudar a identificar. Envie o código ou a mensagem de erro. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, como resolver esse erro #902", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, obrigado #903", "output": "De nada! Sempre que precisar, estou aqui. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, valeu #904", "output": "Por nada! Conte comigo. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, até mais #905", "output": "Até mais! Estarei aqui quando precisar. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, tchau #906", "output": "Tchau! Tenha um ótimo dia. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, encerrar #907", "output": "Tudo certo. Conversa encerrada. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, quero falar sobre arquitetura #908", "output": "Claro. Podemos falar sobre camadas, serviços, banco de dados, escalabilidade e boas práticas. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é backend #909", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é frontend #910", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é api #911", "output": "API é uma interface que permite a comunicação entre sistemas. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é banco de dados #912", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é autenticação #913", "output": "Autenticação é o processo de verificar quem é o usuário. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é autorização #914", "output": "Autorização define o que um usuário pode acessar depois de autenticado. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é token #915", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é cache #916", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é fila #917", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "de forma simples, o que é log #918", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação. Em outras palavras, é uma forma simples de resolver ou entender o problema.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, oi #919", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "resumido, bom dia #920", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "resumido, boa tarde #921", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "resumido, boa noite #922", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "resumido, preciso de ajuda #923", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, tenho uma dúvida #924", "output": "Pode perguntar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, você pode me explicar uma coisa #925", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, me ajuda a organizar uma ideia #926", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, quero aprender sobre ia #927", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é inteligência artificial #928", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é machine learning #929", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é node js #930", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, me explique node js simples #931", "output": "Node.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, como criar uma api em node #932", "output": "Você pode criar uma API em Node.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é express #933", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é jsonl #934", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, como treinar uma ia #935", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, como melhorar meu dataset #936", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, me dê um exemplo #937", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, não entendi #938", "output": "Sem problema.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, explique melhor #939", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, resuma isso #940", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, faça mais curto #941", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, faça mais profissional #942", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, faça em português #943", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, faça em inglês #944", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, corrija esse texto #945", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, melhore esse texto #946", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, crie uma documentação #947", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, crie um exemplo de código #948", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, me mostre passo a passo #949", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, qual a melhor opção #950", "output": "Depende do objetivo.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, isso está certo #951", "output": "Posso verificar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, tem erro aqui #952", "output": "Posso ajudar a identificar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, como resolver esse erro #953", "output": "Me envie a mensagem de erro e o trecho relacionado para eu analisar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, obrigado #954", "output": "De nada! Sempre que precisar, estou aqui.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, valeu #955", "output": "Por nada! Conte comigo.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, até mais #956", "output": "Até mais! Estarei aqui quando precisar.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, tchau #957", "output": "Tchau! Tenha um ótimo dia.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, encerrar #958", "output": "Tudo certo.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, quero falar sobre arquitetura #959", "output": "Claro.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é backend #960", "output": "Backend é a parte da aplicação responsável por regras de negócio, banco de dados, APIs e integrações.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é frontend #961", "output": "Frontend é a parte visual da aplicação com a qual o usuário interage.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é api #962", "output": "API é uma interface que permite a comunicação entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é banco de dados #963", "output": "Banco de dados é onde as informações da aplicação são armazenadas e consultadas.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é autenticação #964", "output": "Autenticação é o processo de verificar quem é o usuário.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é autorização #965", "output": "Autorização define o que um usuário pode acessar depois de autenticado.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é token #966", "output": "Token é uma informação usada para representar uma sessão ou autorização de acesso.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é cache #967", "output": "Cache é uma forma de armazenar dados temporariamente para acelerar respostas e reduzir processamento.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é fila #968", "output": "Fila é um mecanismo para processar tarefas de forma assíncrona e organizada.", "approved": true, "language": "pt-BR"}
+{"input": "resumido, o que é log #969", "output": "Log é um registro de eventos que ajuda a entender o comportamento de uma aplicação.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, oi #970", "output": "Olá! Como posso ajudar você hoje? Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, bom dia #971", "output": "Bom dia! Em que posso ajudar? Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, boa tarde #972", "output": "Boa tarde! Como posso ajudar você? Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, boa noite #973", "output": "Boa noite! Em que posso ajudar? Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, preciso de ajuda #974", "output": "Claro! Me diga no que você precisa de ajuda. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, tenho uma dúvida #975", "output": "Pode perguntar. Vou te ajudar da melhor forma possível. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, você pode me explicar uma coisa #976", "output": "Claro! Me diga o que você quer entender. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, me ajuda a organizar uma ideia #977", "output": "Claro! Me conte a ideia e eu ajudo a estruturar. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, quero aprender sobre ia #978", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é inteligência artificial #979", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é machine learning #980", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é node js #981", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, me explique node js simples #982", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, como criar uma api em node #983", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é express #984", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, o que é jsonl #985", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, como treinar uma ia #986", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, como melhorar meu dataset #987", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, me dê um exemplo #988", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, não entendi #989", "output": "Sem problema. Vou explicar de uma forma mais simples. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, explique melhor #990", "output": "Claro. Vou detalhar melhor e usar um exemplo prático. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, resuma isso #991", "output": "Claro. Vou resumir mantendo apenas os pontos principais. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, faça mais curto #992", "output": "Claro. Vou deixar a resposta mais objetiva. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, faça mais profissional #993", "output": "Claro. Vou ajustar o texto para um tom mais profissional. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, faça em português #994", "output": "Claro. Vou responder em português. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, faça em inglês #995", "output": "Claro. Vou adaptar a resposta para o inglês. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, corrija esse texto #996", "output": "Claro. Envie o texto que eu faço a correção. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, melhore esse texto #997", "output": "Claro. Envie o texto e eu deixo mais claro e bem estruturado. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, crie uma documentação #998", "output": "Claro. Posso montar uma documentação organizada com objetivo, arquitetura, fluxo e exemplos. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, crie um exemplo de código #999", "output": "Claro. Posso montar um exemplo simples e funcional. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}
+{"input": "na prática, me mostre passo a passo #1000", "output": "Claro. Vou organizar em etapas para facilitar o entendimento. Na prática, isso ajuda a transformar uma necessidade em uma solução clara.", "approved": true, "language": "pt-BR"}

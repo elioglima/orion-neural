@@ -1,0 +1,4 @@
+{"input": "Quanto é sete vezes oito?", "output": "Sete vezes oito é cinquenta e seis.", "approved": true, "language": "pt-BR"}
+{"input": "O que é MMC?", "output": "MMC é menor múltiplo comum de dois ou mais inteiros.", "approved": true, "language": "pt-BR"}
+{"input": "Defina número primo.", "output": "Primo tem exatamente dois divisores positivos.", "approved": true, "language": "pt-BR"}
+{"input": "Como calcular média simples?", "output": "Some os valores e divida pela quantidade.", "approved": true, "language": "pt-BR"}

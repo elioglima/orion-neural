@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from collections import Counter
+from dataclasses import replace
 from pathlib import Path
 from typing import Dict, List, Sequence
 
@@ -22,10 +23,6 @@ def buildMiniTokenizerFromRecords(
         raise ValueError("reservedCount must match built-in special token list")
     if st.first_user_token_id != st.reserved_count:
         raise ValueError("first_user_token_id must equal reservedCount for compact layout")
-    first = st.first_user_token_id
-    max_user_slots = config.vocab_size - first
-    if max_user_slots < 1:
-        raise ValueError("vocab_size too small for user tokens")
 
     counter: Counter[str] = Counter()
     for record in records:
@@ -34,31 +31,52 @@ def buildMiniTokenizerFromRecords(
         for tok in splitTextToTokens(record.output):
             counter[tok] += 1
 
-    most_common = counter.most_common(max_user_slots)
-    token_to_id: Dict[str, int] = {}
-    id_to_token: List[str] = [""] * config.vocab_size
+    ordered = [t for t, _ in counter.most_common()]
 
-    for idx, sym in enumerate(_specialTokenStrings()):
-        token_to_id[sym] = idx
-        id_to_token[idx] = sym
+    id_to_token: List[str] = list(_specialTokenStrings())
+    token_to_id: Dict[str, int] = {s: i for i, s in enumerate(id_to_token)}
 
-    next_id = first
-    for tok, _freq in most_common:
-        if next_id >= config.vocab_size:
-            break
+    for tok in ordered:
         if tok in token_to_id:
             continue
-        token_to_id[tok] = next_id
-        id_to_token[next_id] = tok
-        next_id += 1
+        token_to_id[tok] = len(id_to_token)
+        id_to_token.append(tok)
 
-    for idx in range(config.vocab_size):
-        if id_to_token[idx] == "":
-            sym = f"__unused_{idx}__"
-            token_to_id[sym] = idx
-            id_to_token[idx] = sym
+    n = len(id_to_token)
+    cfg = replace(config, vocab_size=n, projection_vocab_dim=n)
+    return MiniTokenizer(cfg, token_to_id, id_to_token)
 
-    return MiniTokenizer(config, token_to_id, id_to_token)
+
+def mergeMiniTokenizerWithTrainRecords(
+    existing: MiniTokenizer,
+    train_records: Sequence[DatasetRecord],
+) -> MiniTokenizer:
+    config = existing.config
+    token_to_id, id_to_token = existing.vocab_tables()
+    token_to_id = dict(token_to_id)
+    id_to_token = list(id_to_token)
+
+    counter: Counter[str] = Counter()
+    for record in train_records:
+        for tok in splitTextToTokens(record.input):
+            if tok not in token_to_id:
+                counter[tok] += 1
+        for tok in splitTextToTokens(record.output):
+            if tok not in token_to_id:
+                counter[tok] += 1
+
+    new_ordered = [t for t, _ in counter.most_common()]
+
+    for tok in new_ordered:
+        if tok in token_to_id:
+            continue
+        idx = len(id_to_token)
+        token_to_id[tok] = idx
+        id_to_token.append(tok)
+
+    n = len(id_to_token)
+    cfg = replace(config, vocab_size=n, projection_vocab_dim=n)
+    return MiniTokenizer(cfg, token_to_id, id_to_token)
 
 
 def saveTokenizer(tokenizer: MiniTokenizer, repo_root: Path) -> Path:

@@ -1,0 +1,67 @@
+{"input": "O que é um número natural?", "output": "Elementos usados para contar: 0, 1, 2, … conforme a convenção.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um número inteiro?", "output": "Inclui negativos, zero e positivos sem parte fraccionária.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um número racional?", "output": "Quociente de dois inteiros com denominador não nulo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um número real?", "output": "Ponto na recta numérica incluindo irracionais como √2 e π.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um número complexo?", "output": "Número da forma a + bi com i² = −1.", "approved": true, "language": "pt-BR"}
+{"input": "O que é valor absoluto?", "output": "Distância de um número real a zero na recta.", "approved": true, "language": "pt-BR"}
+{"input": "O que é MMC?", "output": "Mínimo múltiplo comum, menor positivo divisível por dois inteiros dados.", "approved": true, "language": "pt-BR"}
+{"input": "O que é MDC?", "output": "Máximo divisor comum, maior inteiro que divide ambos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é decomposição em primos?", "output": "Escrever um inteiro como produto de potências de primos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma fração própria?", "output": "Numerador menor que o denominador em valor absoluto.", "approved": true, "language": "pt-BR"}
+{"input": "O que é percentagem?", "output": "Partes por cem; 25% corresponde a um quarto.", "approved": true, "language": "pt-BR"}
+{"input": "O que é proporção?", "output": "Igualdade entre duas razões a/b = c/d.", "approved": true, "language": "pt-BR"}
+{"input": "O que é regra de três?", "output": "Método para achar valor desconhecido em proporção.", "approved": true, "language": "pt-BR"}
+{"input": "O que é potência?", "output": "Produto repetido de fatores iguais; expoente indica quantas vezes.", "approved": true, "language": "pt-BR"}
+{"input": "O que é raiz quadrada?", "output": "Número que elevado ao quadrado reproduz o radicando não negativo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é logaritmo?", "output": "Expoente a que se eleva a base para obter um dado número positivo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é função exponencial?", "output": "Função da forma a^x com a positivo diferente de 1.", "approved": true, "language": "pt-BR"}
+{"input": "O que é progressão aritmética?", "output": "Sequência com diferença constante entre termos consecutivos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é progressão geométrica?", "output": "Sequência com razão constante entre termos consecutivos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é soma dos n primeiros naturais?", "output": "Fórmula n(n+1)/2.", "approved": true, "language": "pt-BR"}
+{"input": "O que é factorial?", "output": "Produto 1·2·…·n com 0! = 1 por convenção.", "approved": true, "language": "pt-BR"}
+{"input": "O que é permutação?", "output": "Ordenação de todos os elementos de um conjunto finito.", "approved": true, "language": "pt-BR"}
+{"input": "O que é arranjo?", "output": "Escolha ordenada de k elementos entre n.", "approved": true, "language": "pt-BR"}
+{"input": "O que é combinação?", "output": "Escolha não ordenada de k elementos entre n.", "approved": true, "language": "pt-BR"}
+{"input": "O que é princípio multiplicativo?", "output": "Se há m formas num passo e n noutro, há m·n sequências.", "approved": true, "language": "pt-BR"}
+{"input": "O que é princípio aditivo?", "output": "Eventos disjuntos somam possibilidades.", "approved": true, "language": "pt-BR"}
+{"input": "O que é probabilidade clássica?", "output": "Razão entre casos favoráveis e equiprováveis e casos possíveis.", "approved": true, "language": "pt-BR"}
+{"input": "O que é probabilidade condicionada?", "output": "Probabilidade de A sabendo B, P(A|B) = P(A∩B)/P(B) se P(B)>0.", "approved": true, "language": "pt-BR"}
+{"input": "O que é teorema de Bayes?", "output": "Relaciona probabilidades condicionadas invertendo condicionante.", "approved": true, "language": "pt-BR"}
+{"input": "O que é variável aleatória?", "output": "Função que associa resultados de um experimento a números.", "approved": true, "language": "pt-BR"}
+{"input": "O que é esperança matemática?", "output": "Média ponderada dos valores por suas probabilidades.", "approved": true, "language": "pt-BR"}
+{"input": "O que é variância?", "output": "Média dos quadrados dos desvios à média.", "approved": true, "language": "pt-BR"}
+{"input": "O que é desvio padrão?", "output": "Raiz quadrada da variância, mesma unidade dos dados.", "approved": true, "language": "pt-BR"}
+{"input": "O que é distribuição normal?", "output": "Curva em sino descrita por média e desvio padrão.", "approved": true, "language": "pt-BR"}
+{"input": "O que é média aritmética?", "output": "Soma dos valores dividida pela quantidade.", "approved": true, "language": "pt-BR"}
+{"input": "O que é mediana?", "output": "Valor central após ordenar os dados.", "approved": true, "language": "pt-BR"}
+{"input": "O que é moda?", "output": "Valor mais frequente num conjunto.", "approved": true, "language": "pt-BR"}
+{"input": "O que é quartil?", "output": "Valores que dividem dados ordenados em quatro partes.", "approved": true, "language": "pt-BR"}
+{"input": "O que é equação do 1.º grau?", "output": "ax + b = 0 com a ≠ 0.", "approved": true, "language": "pt-BR"}
+{"input": "O que é equação do 2.º grau?", "output": "ax² + bx + c = 0 com a ≠ 0; raízes pela fórmula de Bhaskara.", "approved": true, "language": "pt-BR"}
+{"input": "O que é sistema linear?", "output": "Conjunto de equações lineares nas mesmas incógnitas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é matriz?", "output": "Tabela rectangular de números usada em álgebra linear.", "approved": true, "language": "pt-BR"}
+{"input": "O que é determinante?", "output": "Escalar associado a matriz quadrada com propriedades geométricas e solução de sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é função?", "output": "Regra que associa cada elemento do domínio a um único da imagem.", "approved": true, "language": "pt-BR"}
+{"input": "O que é função composta?", "output": "Aplicar uma função ao resultado de outra, (f∘g)(x) = f(g(x)).", "approved": true, "language": "pt-BR"}
+{"input": "O que é função inversa?", "output": "Troca papéis de entrada e saída quando f é bijectiva.", "approved": true, "language": "pt-BR"}
+{"input": "O que é limite?", "output": "Valor que f(x) aproxima quando x tende a um ponto.", "approved": true, "language": "pt-BR"}
+{"input": "O que é continuidade?", "output": "Limite coincide com o valor da função no ponto.", "approved": true, "language": "pt-BR"}
+{"input": "O que é derivada?", "output": "Taxa instantânea de variação; inclinação da tangente.", "approved": true, "language": "pt-BR"}
+{"input": "O que é regra da cadeia?", "output": "Derivada de composição: (f∘g)' = (f'∘g)·g'.", "approved": true, "language": "pt-BR"}
+{"input": "O que é integral definida?", "output": "Área com sinal sob o gráfico entre dois extremos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é teorema fundamental do cálculo?", "output": "Liga derivada e integral através primitivas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é série geométrica?", "output": "Soma infinita a + ar + ar² + … converge se |r|<1.", "approved": true, "language": "pt-BR"}
+{"input": "O que é indução matemática?", "output": "Provar P(n) para todo natural mostrando base e passo indutivo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é contrapositivo?", "output": "¬q → ¬p é equivalente a p → q em lógica clássica.", "approved": true, "language": "pt-BR"}
+{"input": "O que é conjunto?", "output": "Coleção de objectos distintos sem ordem intrínseca.", "approved": true, "language": "pt-BR"}
+{"input": "O que é união de conjuntos?", "output": "Elementos que pertencem a A ou a B.", "approved": true, "language": "pt-BR"}
+{"input": "O que é intersecção de conjuntos?", "output": "Elementos que pertencem a A e a B.", "approved": true, "language": "pt-BR"}
+{"input": "O que é complemento?", "output": "Elementos do universo que não estão no conjunto.", "approved": true, "language": "pt-BR"}
+{"input": "O que é produto cartesiano?", "output": "Pares ordenados (a,b) com a em A e b em B.", "approved": true, "language": "pt-BR"}
+{"input": "O que é relação de equivalência?", "output": "Reflexiva, simétrica e transitiva.", "approved": true, "language": "pt-BR"}
+{"input": "O que é teorema de Pitágoras?", "output": "Em triângulo rectângulo, a² + b² = c² com c hipotenusa.", "approved": true, "language": "pt-BR"}
+{"input": "O que é seno num triângulo rectângulo?", "output": "Razão entre cateto oposto e hipotenusa.", "approved": true, "language": "pt-BR"}
+{"input": "O que é lei dos cossenos?", "output": "Generaliza Pitágoras para ângulos não rectos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é circunferência?", "output": "Conjunto de pontos equidistantes de um centro no plano.", "approved": true, "language": "pt-BR"}
+{"input": "O que é área do círculo?", "output": "π vezes raio ao quadrado.", "approved": true, "language": "pt-BR"}
+{"input": "O que é volume da esfera?", "output": "Quatro terços de π r³.", "approved": true, "language": "pt-BR"}

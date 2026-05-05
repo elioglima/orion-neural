@@ -1,8 +1,12 @@
 from orion_neural.validation.datasetLoader import (
     batchRecords,
     iterDatasetRecords,
+    loadAllApprovedDatasetRecords,
+    loadApprovedAllPlusPendingRecords,
     loadApprovedDataset,
     loadDatasetRecords,
+    loadPendingDatasetRecords,
+    movePendingJsonlToApproved,
     trainValSplit,
 )
 from orion_neural.validation.datasetRecord import DatasetRecord, parseDatasetRecord
@@ -22,8 +26,12 @@ __all__ = [
     "batchRecords",
     "findRepoRoot",
     "iterDatasetRecords",
+    "loadAllApprovedDatasetRecords",
+    "loadApprovedAllPlusPendingRecords",
     "loadApprovedDataset",
     "loadDatasetRecords",
+    "loadPendingDatasetRecords",
+    "movePendingJsonlToApproved",
     "loadModelConfig",
     "parseDatasetRecord",
     "resolvePath",

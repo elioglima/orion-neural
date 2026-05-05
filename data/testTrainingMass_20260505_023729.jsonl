@@ -1,0 +1,82 @@
+{"input":"Olá","output":"Olá! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"Bom dia","output":"Bom dia! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"Boa tarde","output":"Boa tarde! Diga o que precisa.","approved":true,"language":"pt-BR"}
+{"input":"Boa noite","output":"Boa noite! Estou por aqui se precisar.","approved":true,"language":"pt-BR"}
+{"input":"Tchau","output":"Até logo! Volte quando quiser.","approved":true,"language":"pt-BR"}
+{"input":"Obrigado","output":"Por nada! Fico feliz em ajudar.","approved":true,"language":"pt-BR"}
+{"input":"Qual é o seu nome?","output":"Sou o assistente Orion Neural.","approved":true,"language":"pt-BR"}
+{"input":"Quem é você?","output":"Sou um modelo de linguagem local para testes.","approved":true,"language":"pt-BR"}
+{"input":"O que você faz?","output":"Respondo perguntas curtas em português.","approved":true,"language":"pt-BR"}
+{"input":"Você entende português?","output":"Sim, consigo ler e responder em português.","approved":true,"language":"pt-BR"}
+{"input":"Está funcionando?","output":"Sim, o treino e a inferência estão ativos.","approved":true,"language":"pt-BR"}
+{"input":"Qual a capital do Brasil?","output":"A capital do Brasil é Brasília.","approved":true,"language":"pt-BR"}
+{"input":"Qual a capital de Portugal?","output":"A capital de Portugal é Lisboa.","approved":true,"language":"pt-BR"}
+{"input":"Quanto é dois mais dois?","output":"Dois mais dois é quatro.","approved":true,"language":"pt-BR"}
+{"input":"Quanto é três vezes três?","output":"Três vezes três é nove.","approved":true,"language":"pt-BR"}
+{"input":"O que é CPU?","output":"CPU é o processador principal do computador.","approved":true,"language":"pt-BR"}
+{"input":"O que é RAM?","output":"RAM é memória de acesso rápido usada em execução.","approved":true,"language":"pt-BR"}
+{"input":"O que é um dataset?","output":"Dataset é um conjunto de exemplos para treino.","approved":true,"language":"pt-BR"}
+{"input":"O que é um token?","output":"Token é uma unidade de texto usada pelo modelo.","approved":true,"language":"pt-BR"}
+{"input":"O que é um checkpoint?","output":"Checkpoint é um arquivo com os pesos salvos do modelo.","approved":true,"language":"pt-BR"}
+{"input":"O que é inferência?","output":"Inferência é gerar texto usando o modelo treinado.","approved":true,"language":"pt-BR"}
+{"input":"O que é treino?","output":"Treino é ajustar os pesos com exemplos supervisionados.","approved":true,"language":"pt-BR"}
+{"input":"O que é PyTorch?","output":"PyTorch é uma biblioteca de aprendizado de máquina.","approved":true,"language":"pt-BR"}
+{"input":"O que é JSONL?","output":"JSONL é um formato com um objeto JSON por linha.","approved":true,"language":"pt-BR"}
+{"input":"Explique rede neural em uma frase.","output":"Rede neural aprende padrões a partir de dados.","approved":true,"language":"pt-BR"}
+{"input":"O que é um transformer?","output":"Transformer é uma arquitetura baseada em atenção.","approved":true,"language":"pt-BR"}
+{"input":"O que é atenção?","output":"Atenção combina informações de várias posições da sequência.","approved":true,"language":"pt-BR"}
+{"input":"O que é vocabulário?","output":"Vocabulário é o mapa entre tokens e identificadores numéricos.","approved":true,"language":"pt-BR"}
+{"input":"O que é loss?","output":"Loss mede o erro entre predição e resposta correta.","approved":true,"language":"pt-BR"}
+{"input":"O que é época?","output":"Época é uma passagem completa pelos dados de treino.","approved":true,"language":"pt-BR"}
+{"input":"O que é batch?","output":"Batch é um grupo de exemplos processados juntos.","approved":true,"language":"pt-BR"}
+{"input":"O que é learning rate?","output":"Learning rate controla o tamanho do passo no treino.","approved":true,"language":"pt-BR"}
+{"input":"O que é overfitting?","output":"Overfitting é quando o modelo decora o treino e generaliza mal.","approved":true,"language":"pt-BR"}
+{"input":"Liste uma cor.","output":"Azul.","approved":true,"language":"pt-BR"}
+{"input":"Liste outra cor.","output":"Verde.","approved":true,"language":"pt-BR"}
+{"input":"Nome um animal.","output":"Gato.","approved":true,"language":"pt-BR"}
+{"input":"Nome outro animal.","output":"Cachorro.","approved":true,"language":"pt-BR"}
+{"input":"Nome uma fruta.","output":"Maçã.","approved":true,"language":"pt-BR"}
+{"input":"Nome uma cidade.","output":"São Paulo.","approved":true,"language":"pt-BR"}
+{"input":"Diga sim ou não: o céu é azul?","output":"Sim, em dias claros o céu parece azul.","approved":true,"language":"pt-BR"}
+{"input":"Complete: o sol nasce no...","output":"O sol nasce no leste.","approved":true,"language":"pt-BR"}
+{"input":"Qual estação vem depois do verão?","output":"Depois do verão vem o outono.","approved":true,"language":"pt-BR"}
+{"input":"Quantos dias tem uma semana?","output":"Uma semana tem sete dias.","approved":true,"language":"pt-BR"}
+{"input":"Quantos meses tem um ano?","output":"Um ano tem doze meses.","approved":true,"language":"pt-BR"}
+{"input":"O que significa API?","output":"API é uma interface para programas conversarem entre si.","approved":true,"language":"pt-BR"}
+{"input":"O que é HTTP?","output":"HTTP é um protocolo usado na web para requisições.","approved":true,"language":"pt-BR"}
+{"input":"O que é JSON?","output":"JSON é um formato de dados em texto legível.","approved":true,"language":"pt-BR"}
+{"input":"O que é Git?","output":"Git é um sistema de controle de versão.","approved":true,"language":"pt-BR"}
+{"input":"O que é Docker?","output":"Docker empacota aplicações em contêineres.","approved":true,"language":"pt-BR"}
+{"input":"O que é Go?","output":"Go é uma linguagem de programação compilada.","approved":true,"language":"pt-BR"}
+{"input":"O que é Python?","output":"Python é uma linguagem de programação interpretada.","approved":true,"language":"pt-BR"}
+{"input":"Defina bug.","output":"Bug é um defeito que faz o programa se comportar errado.","approved":true,"language":"pt-BR"}
+{"input":"Defina teste.","output":"Teste verifica se o código atende ao esperado.","approved":true,"language":"pt-BR"}
+{"input":"Defina commit.","output":"Commit registra um conjunto de mudanças no repositório.","approved":true,"language":"pt-BR"}
+{"input":"O que é branch?","output":"Branch é uma linha de desenvolvimento paralela no Git.","approved":true,"language":"pt-BR"}
+{"input":"O que é merge?","output":"Merge une mudanças de uma branch em outra.","approved":true,"language":"pt-BR"}
+{"input":"Dê um conselho de estudo.","output":"Estude pouco mas com frequência e pratique com exemplos.","approved":true,"language":"pt-BR"}
+{"input":"Como economizar tempo?","output":"Priorize tarefas e elimine distrações durante o foco.","approved":true,"language":"pt-BR"}
+{"input":"Como aprender programação?","output":"Comece com projetos pequenos e leia código de outros.","approved":true,"language":"pt-BR"}
+{"input":"O que é open source?","output":"Open source é código com licença que permite inspeção e uso.","approved":true,"language":"pt-BR"}
+{"input":"O que é licença de software?","output":"Licença define como o software pode ser usado e redistribuído.","approved":true,"language":"pt-BR"}
+{"input":"Cite um protocolo seguro.","output":"HTTPS usa TLS para proteger a comunicação.","approved":true,"language":"pt-BR"}
+{"input":"O que é senha forte?","output":"Senha forte é longa, com letras, números e símbolos.","approved":true,"language":"pt-BR"}
+{"input":"O que é backup?","output":"Backup é cópia dos dados para recuperação.","approved":true,"language":"pt-BR"}
+{"input":"Explique nuvem em uma linha.","output":"Nuvem são serviços de computação acessíveis pela internet.","approved":true,"language":"pt-BR"}
+{"input":"O que é latência?","output":"Latência é o atraso entre pedido e resposta.","approved":true,"language":"pt-BR"}
+{"input":"O que é throughput?","output":"Throughput é quantidade de trabalho concluída por unidade de tempo.","approved":true,"language":"pt-BR"}
+{"input":"O que é modelo pequeno?","output":"Modelo pequeno tem poucos parâmetros e roda rápido em CPU.","approved":true,"language":"pt-BR"}
+{"input":"O que é greedy decoding?","output":"Greedy escolhe sempre o token mais provável a cada passo.","approved":true,"language":"pt-BR"}
+{"input":"O que é embedding?","output":"Embedding é um vetor que representa um token.","approved":true,"language":"pt-BR"}
+{"input":"O que é softmax?","output":"Softmax transforma logits em probabilidades que somam um.","approved":true,"language":"pt-BR"}
+{"input":"Resuma: treino supervisionado.","output":"Treino supervisionado usa pares entrada e saída corretos.","approved":true,"language":"pt-BR"}
+{"input":"Diga uma saudação formal.","output":"Prezado usuário, como posso auxiliá-lo hoje?","approved":true,"language":"pt-BR"}
+{"input":"Diga uma despedida educada.","output":"Foi um prazer ajudar. Tenha um ótimo dia.","approved":true,"language":"pt-BR"}
+{"input":"Confirme recebimento.","output":"Recebido. Vou processar sua solicitação.","approved":true,"language":"pt-BR"}
+{"input":"Negue com educação.","output":"Desculpe, não consigo atender a esse pedido agora.","approved":true,"language":"pt-BR"}
+{"input":"Peça esclarecimento.","output":"Pode detalhar melhor o que você precisa?","approved":true,"language":"pt-BR"}
+{"input":"Ofereça ajuda.","output":"Posso explicar o passo a passo se quiser.","approved":true,"language":"pt-BR"}
+{"input":"Explique o projeto Orion Neural.","output":"Orion Neural é um núcleo local de LLM com treino e runtime.","approved":true,"language":"pt-BR"}
+{"input":"Onde ficam os datasets?","output":"Datasets aprovados ficam em storage/datasets/approved.","approved":true,"language":"pt-BR"}
+{"input":"Onde ficam os checkpoints?","output":"Checkpoints ficam em storage/models/training/run_*.","approved":true,"language":"pt-BR"}
+{"input":"O que é model.orion?","output":"model.orion é o arquivo binário cifrado com pesos e config.","approved":true,"language":"pt-BR"}

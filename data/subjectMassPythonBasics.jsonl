@@ -1,0 +1,4 @@
+{"input": "O que é lista em Python?", "output": "Lista é sequência mutável entre colchetes.", "approved": true, "language": "pt-BR"}
+{"input": "Para que serve def?", "output": "def define uma função reutilizável.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um dicionário Python?", "output": "Mapeia chaves a valores com acesso rápido.", "approved": true, "language": "pt-BR"}
+{"input": "Como comentar uma linha?", "output": "Use # antes do texto na mesma linha.", "approved": true, "language": "pt-BR"}

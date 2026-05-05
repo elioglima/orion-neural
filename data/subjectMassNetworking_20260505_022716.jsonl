@@ -1,0 +1,4 @@
+{"input": "O que é endereço IP?", "output": "IP identifica host em rede.", "approved": true, "language": "pt-BR"}
+{"input": "Para que serve DNS?", "output": "DNS traduz nomes de domínio em endereços IP.", "approved": true, "language": "pt-BR"}
+{"input": "O que é porta TCP?", "output": "Porta identifica serviço dentro do host.", "approved": true, "language": "pt-BR"}
+{"input": "O que é latência de rede?", "output": "Atraso entre envio e recepção de pacotes.", "approved": true, "language": "pt-BR"}

@@ -43,7 +43,7 @@ Detalhe das fases e entregáveis: **`docs/developmentPlan.md`**.
 
 ## Foco atual: LLM V1 local
 
-O trabalho prioritário é **rodar a V1 completa** no teu ambiente: **treinar** → **checkpoint** → **binário `model.orion`** → **runtime Go** que lê o binário e responde na API. Roteiro único passo a passo: **`docs/runV1.md`**. Estado do código por fase: **`docs/implementationStatus.md`**.
+O trabalho prioritário é **rodar a V1 completa** no teu ambiente: **treinar** → **checkpoint** → **binário `model.orion`** → **runtime Go** que lê o binário e responde na API. Roteiro único passo a passo: **`docs/runV1.md`**. **Ordem certa** (instalar → dados → treinar → testar): **`docs/trainOrder.md`**. Estado do código por fase: **`docs/implementationStatus.md`**.
 
 ## Como correr o núcleo Python
 
@@ -63,6 +63,8 @@ python -m orion_neural.inference.runGenerate --checkpoint ../storage/models/trai
 
 ## Scripts npm (raiz)
 
+**Chave AES (`ORION_MODEL_AES_KEY`):** copia [`.env.example`](.env.example) para **`.env`** na raiz, gera um valor com `python3 -c "import secrets; print(secrets.token_hex(32))"` e cola em **`ORION_MODEL_AES_KEY=`**. Os scripts `train:auto`, `train:autoAndVersion`, `train:all`, `train:allAndVersion`, `model:active`, `export:orion`, `load:orion` e `start` carregam o `.env` automaticamente (se existir). O ficheiro **`.env`** não vai para o Git.
+
 Com **Node.js** instalado, na raiz do repositório podes usar o [`package.json`](package.json) como atalho (não há dependências npm; só orquestração):
 
 | Comando | Efeito |
@@ -70,8 +72,19 @@ Com **Node.js** instalado, na raiz do repositório podes usar o [`package.json`]
 | `npm run install:python` | Cria `neural-core/pyvenv` se faltar e instala `requirements.txt`. |
 | `npm run install:go` | `go mod download` em `neural-runtime/`. |
 | `npm run install:all` | `install:python` + `install:go`. |
+| `npm run build:subjectMass` | Regenera os **58** `.jsonl` **`subjectMass*.jsonl`** em **`storage/datasets/pending/`** (sem subpastas). |
 | `npm run train` | Treino com dataset padrão `toyDataset.jsonl` (passa mais flags com `npm run train -- --epochs 5`). |
-| `npm run infer -- --checkpoint ../storage/models/training/run_.../checkpoint.pt --prompt "Olá"` | Geração a partir de um checkpoint. |
+| `npm run train:testMass` | Treino com **`testTrainingMass.jsonl`** (82 exemplos em PT, para testar o pipeline com mais dados). |
+| `npm run train:pending` | Treino com **todos** os `.jsonl` em **`storage/datasets/pending/`** (coloca lá os ficheiros antes de correr). |
+| `npm run train:pending:promote` | Igual a `train:pending`, mas no fim **move** os `.jsonl` de `pending/` para **`approved/`**. |
+| `npm run train:auto` | Se existir `.jsonl` em **`storage/datasets/pending/`**, treina com **`--from-pending`** e no fim **promove** os ficheiros para **`approved/`**; senão treina com **`toyDataset.jsonl`**. Depois **incrementa** a versão em **`storage/models/versions/v0001/`…** (cópia de `checkpoint.pt` / métricas; **`model.orion`** só se **`ORION_MODEL_AES_KEY`** estiver definida). Ex.: `npm run train:auto -- --epochs 10`. Ignorar o passo: `ORION_SKIP_VERSION_BUMP=1`. |
+| `npm run train:autoAndVersion` | Igual ao **`train:auto`**, mas no fim **ativa** a versão criada: copia (ou exporta com a chave do `.env`) **`model.orion`** para **`storage/models/active/`** — o mesmo ficheiro que o **`npm run start`** usa. Ex.: `npm run train:autoAndVersion -- --epochs 10`. |
+| `npm run train:all` | Treina com **todos** os **`*.jsonl`** em **`storage/datasets/approved/`** (fusão ordenada por nome), para retreinar sobre toda a massa já aprovada. No fim corre o mesmo **bump de versão** que o `train:auto`. Ex.: `npm run train:all -- --epochs 50`. |
+| `npm run train:allAndVersion` | **Approved** (tudo) **+** **`pending/*.jsonl`** na mesma corrida; no fim **promove** os pendentes para **`approved/`** (como o `train:auto`), faz **bump** e **ativa** a nova versão (`active/model.orion` + `promptCheckpoint`). Sem ficheiros em `pending/`, equivale a `train:all` + versão ativa. Ex.: `npm run train:allAndVersion -- --epochs 80`. |
+| `npm run model:active -- v0001` | Copia **`model.orion`** da versão para **`active/`**. Se só existir **`checkpoint.pt`** (treino sem chave), exporta primeiro **desde que** **`ORION_MODEL_AES_KEY`** esteja definida no shell. |
+| `npm run infer -- --checkpoint ../storage/models/training/run_.../checkpoint.pt --prompt "Olá"` | Geração a partir de um checkpoint explícito. |
+| `npm run infer:ola` | Geração com **Olá** e o mesmo critério do **`prompt`** (`resolvePromptCheckpoint.sh`: versão ativa, senão menor valLoss). |
+| `npm run prompt -- "Bom dia"` | Usa o **`checkpoint.pt`** da **versão ativa** (`active/promptCheckpoint.txt` após `model:active` / `train:autoAndVersion`). Se não houver, **menor valLoss**. `ORION_CHECKPOINT=...` ou `ORION_PROMPT_USE_BEST_VALLOSS=1` para forçar outro comportamento. |
 | `npm run export:orion -- --checkpoint ... --output ...` | Exporta `model.orion` (define `ORION_MODEL_AES_KEY` no ambiente). |
 | `npm run load:orion -- --orion ../storage/models/active/model.orion` | Carrega/valida um `.orion` (opcional `--verify-checkpoint`). |
 | `npm run start` | Sobe o runtime Go (`go run`, modelo em `storage/models/active/model.orion`; exige `ORION_MODEL_AES_KEY`). |
@@ -87,6 +100,7 @@ Detalhe de cada ferramenta: **`neural-core/README.md`** e **`neural-runtime/READ
 orionNeural/
 ├── neural-core/          # Python: pacote orion_neural (README com comandos)
 ├── neural-runtime/       # Go: módulo em go.mod
+├── scripts/              # trainFromPendingOrDefault, runPrompt, bumpModelArtifactVersion, setActiveModelVersion, …
 ├── storage/              # configs, datasets, vocab, modelos
 ├── docs/                 # README de produto, plano, contratos, estado de implementação
 ├── docker/
@@ -98,6 +112,7 @@ orionNeural/
 
 - **O que já foi implementado (registo):** [`docs/implementationStatus.md`](docs/implementationStatus.md)
 - **Correr a V1 local (treino + binário + Go):** [`docs/runV1.md`](docs/runV1.md)
+- **Ordem certa para treinar e testar:** [`docs/trainOrder.md`](docs/trainOrder.md)
 - **Produto e arquitetura:** `docs/README.md`
 - **Dimensões e pipeline neural (V1):** `docs/docs.md`
 - **Plano de desenvolvimento:** `docs/developmentPlan.md`

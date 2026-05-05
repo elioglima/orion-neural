@@ -1,0 +1,4 @@
+{"input": "O que é HTML?", "output": "HTML estrutura conteúdo em páginas web.", "approved": true, "language": "pt-BR"}
+{"input": "Para que serve CSS?", "output": "CSS define estilo e layout visual.", "approved": true, "language": "pt-BR"}
+{"input": "O que é DOM?", "output": "DOM representa documento HTML como árvore de nós.", "approved": true, "language": "pt-BR"}
+{"input": "O que significa responsivo?", "output": "Layout adapta-se a diferentes tamanhos de tela.", "approved": true, "language": "pt-BR"}

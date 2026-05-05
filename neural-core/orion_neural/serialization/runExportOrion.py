@@ -29,9 +29,13 @@ def main() -> None:
     cfg_obj = loadModelConfig(config_path)
 
     if args.vocab is None:
-        rel = cfg_obj.vocab_persistence.relative_to.strip("/\\")
-        name = cfg_obj.vocab_persistence.file_name
-        vocab_path = (repo_root / rel / name).resolve()
+        local_v = ckpt.parent / "vocabulary.json"
+        if local_v.is_file():
+            vocab_path = local_v.resolve()
+        else:
+            rel = cfg_obj.vocab_persistence.relative_to.strip("/\\")
+            name = cfg_obj.vocab_persistence.file_name
+            vocab_path = (repo_root / rel / name).resolve()
     else:
         vocab_path = args.vocab.resolve()
 

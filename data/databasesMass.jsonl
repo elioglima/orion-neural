@@ -1,0 +1,100 @@
+{"input": "O que é base de dados relacional?", "output": "Dados em tabelas com relações por chaves.", "approved": true, "language": "pt-BR"}
+{"input": "O que é SQL?", "output": "Linguagem declarativa para consultar e manipular dados relacionais.", "approved": true, "language": "pt-BR"}
+{"input": "O que é chave primária?", "output": "Identifica unicamente cada linha.", "approved": true, "language": "pt-BR"}
+{"input": "O que é chave estrangeira?", "output": "Referencia chave primária de outra tabela.", "approved": true, "language": "pt-BR"}
+{"input": "O que é normalização?", "output": "Reduz redundância e anomalias de atualização.", "approved": true, "language": "pt-BR"}
+{"input": "O que é 1NF?", "output": "Valores atómicos por célula.", "approved": true, "language": "pt-BR"}
+{"input": "O que é 2NF?", "output": "1NF e dependências completas da chave.", "approved": true, "language": "pt-BR"}
+{"input": "O que é 3NF?", "output": "Sem dependências transitivas de não-chave.", "approved": true, "language": "pt-BR"}
+{"input": "O que é JOIN?", "output": "Combina linhas de tabelas por condição.", "approved": true, "language": "pt-BR"}
+{"input": "O que é INNER JOIN?", "output": "Só linhas com correspondência em ambas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é LEFT JOIN?", "output": "Todas da esquerda com match ou NULL.", "approved": true, "language": "pt-BR"}
+{"input": "O que é FULL OUTER JOIN?", "output": "União de ambos os lados com NULLs onde falta match.", "approved": true, "language": "pt-BR"}
+{"input": "O que é CROSS JOIN?", "output": "Produto cartesiano.", "approved": true, "language": "pt-BR"}
+{"input": "O que é WHERE?", "output": "Filtra linhas antes de agregação.", "approved": true, "language": "pt-BR"}
+{"input": "O que é GROUP BY?", "output": "Agrupa para COUNT, SUM, AVG.", "approved": true, "language": "pt-BR"}
+{"input": "O que é HAVING?", "output": "Filtra grupos após GROUP BY.", "approved": true, "language": "pt-BR"}
+{"input": "O que é ORDER BY?", "output": "Ordena resultado.", "approved": true, "language": "pt-BR"}
+{"input": "O que é LIMIT e OFFSET?", "output": "Paginação de resultados.", "approved": true, "language": "pt-BR"}
+{"input": "O que é índice?", "output": "Estrutura que acelera procuras.", "approved": true, "language": "pt-BR"}
+{"input": "O que é índice clustered?", "output": "Ordenação física alinhada à chave cluster.", "approved": true, "language": "pt-BR"}
+{"input": "O que é UNIQUE?", "output": "Garante unicidade.", "approved": true, "language": "pt-BR"}
+{"input": "O que é CHECK?", "output": "Valida expressão em linhas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é NOT NULL?", "output": "Obriga valor presente.", "approved": true, "language": "pt-BR"}
+{"input": "O que é DEFAULT?", "output": "Valor quando coluna omitida.", "approved": true, "language": "pt-BR"}
+{"input": "O que é transação?", "output": "Operações atómicas commit ou rollback.", "approved": true, "language": "pt-BR"}
+{"input": "O que é ACID?", "output": "Atomicidade, consistência, isolamento, durabilidade.", "approved": true, "language": "pt-BR"}
+{"input": "O que é isolamento READ COMMITTED?", "output": "Só lê commits confirmados.", "approved": true, "language": "pt-BR"}
+{"input": "O que é REPEATABLE READ?", "output": "Snapshot estável na transação.", "approved": true, "language": "pt-BR"}
+{"input": "O que é SERIALIZABLE?", "output": "Isolamento máximo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é deadlock?", "output": "Espera circular entre transações.", "approved": true, "language": "pt-BR"}
+{"input": "O que é lock?", "output": "Bloqueio de recursos concorrentes.", "approved": true, "language": "pt-BR"}
+{"input": "O que é MVCC?", "output": "Versões múltiplas para leituras sem bloquear escritas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é VIEW?", "output": "Consulta nomeada virtual.", "approved": true, "language": "pt-BR"}
+{"input": "O que é materialized view?", "output": "Resultado físico pré-computado.", "approved": true, "language": "pt-BR"}
+{"input": "O que é stored procedure?", "output": "Rotina no servidor chamada pelo cliente.", "approved": true, "language": "pt-BR"}
+{"input": "O que é trigger?", "output": "Dispara em INSERT/UPDATE/DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "O que é DDL?", "output": "CREATE, ALTER, DROP.", "approved": true, "language": "pt-BR"}
+{"input": "O que é DML?", "output": "SELECT, INSERT, UPDATE, DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "O que é DCL?", "output": "GRANT, REVOKE.", "approved": true, "language": "pt-BR"}
+{"input": "O que é TCL?", "output": "COMMIT, ROLLBACK.", "approved": true, "language": "pt-BR"}
+{"input": "O que é EXPLAIN?", "output": "Plano de execução da consulta.", "approved": true, "language": "pt-BR"}
+{"input": "O que é full table scan?", "output": "Lê todas as linhas sem índice útil.", "approved": true, "language": "pt-BR"}
+{"input": "O que é nested loop join?", "output": "Laço externo com procura interna.", "approved": true, "language": "pt-BR"}
+{"input": "O que é hash join?", "output": "Tabela hash para junções grandes.", "approved": true, "language": "pt-BR"}
+{"input": "O que é merge join?", "output": "Ambas as entradas ordenadas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é particionamento?", "output": "Divide tabela em partes geríveis.", "approved": true, "language": "pt-BR"}
+{"input": "O que é sharding?", "output": "Fragmentação horizontal entre servidores.", "approved": true, "language": "pt-BR"}
+{"input": "O que é replicação?", "output": "Cópias para leitura ou failover.", "approved": true, "language": "pt-BR"}
+{"input": "O que é backup completo?", "output": "Cópia integral.", "approved": true, "language": "pt-BR"}
+{"input": "O que é backup incremental?", "output": "Só alterações desde backup anterior.", "approved": true, "language": "pt-BR"}
+{"input": "O que é PITR?", "output": "Recuperação a instante com logs.", "approved": true, "language": "pt-BR"}
+{"input": "O que é WAL?", "output": "Log write-ahead para durabilidade.", "approved": true, "language": "pt-BR"}
+{"input": "O que é checkpoint?", "output": "Flush de buffers para disco.", "approved": true, "language": "pt-BR"}
+{"input": "O que é vacuum no PostgreSQL?", "output": "Reclama espaço e visibilidade.", "approved": true, "language": "pt-BR"}
+{"input": "O que é InnoDB?", "output": "Motor transacional MySQL.", "approved": true, "language": "pt-BR"}
+{"input": "O que é PostgreSQL?", "output": "SGBD relacional open source avançado.", "approved": true, "language": "pt-BR"}
+{"input": "O que é SQLite?", "output": "Motor embutido ficheiro único.", "approved": true, "language": "pt-BR"}
+{"input": "O que é SQL Server?", "output": "SGBD Microsoft.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Oracle DB?", "output": "SGBD comercial enterprise.", "approved": true, "language": "pt-BR"}
+{"input": "O que é MariaDB?", "output": "Fork open source compatível MySQL.", "approved": true, "language": "pt-BR"}
+{"input": "O que é MongoDB?", "output": "Base documental JSON-like.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Redis?", "output": "Key-value em memória com estruturas ricas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é DynamoDB?", "output": "NoSQL gerido AWS.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Cassandra?", "output": "Wide-column distribuída.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Neo4j?", "output": "Base de grafos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Elasticsearch?", "output": "Pesquisa e analytics em documentos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é NoSQL?", "output": "Modelos não apenas tabelas relacionais.", "approved": true, "language": "pt-BR"}
+{"input": "O que é document store?", "output": "Coleções de documentos semi-estruturados.", "approved": true, "language": "pt-BR"}
+{"input": "O que é key-value?", "output": "Mapa chave-valor de baixa latência.", "approved": true, "language": "pt-BR"}
+{"input": "O que é graph DB?", "output": "Vértices e arestas explícitos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é time-series DB?", "output": "Otimizada para métricas temporais.", "approved": true, "language": "pt-BR"}
+{"input": "O que é OLTP?", "output": "Transações curtas e frequentes.", "approved": true, "language": "pt-BR"}
+{"input": "O que é OLAP?", "output": "Análises pesadas e agregações.", "approved": true, "language": "pt-BR"}
+{"input": "O que é data warehouse?", "output": "Armazém analítico central.", "approved": true, "language": "pt-BR"}
+{"input": "O que é ETL?", "output": "Extract, transform, load entre sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é CDC?", "output": "Captura alterações incrementais.", "approved": true, "language": "pt-BR"}
+{"input": "O que é star schema?", "output": "Fact table e dimensões em estrela.", "approved": true, "language": "pt-BR"}
+{"input": "O que é snowflake schema?", "output": "Dimensões normalizadas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é surrogate key?", "output": "Chave técnica sem significado de negócio.", "approved": true, "language": "pt-BR"}
+{"input": "O que é natural key?", "output": "Chave derivada do negócio.", "approved": true, "language": "pt-BR"}
+{"input": "O que é SCD tipo 2?", "output": "Histórico de dimensão com validade temporal.", "approved": true, "language": "pt-BR"}
+{"input": "O que é fact table?", "output": "Métricas e chaves de dimensão.", "approved": true, "language": "pt-BR"}
+{"input": "O que é dimension table?", "output": "Contexto descritivo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é covering index?", "output": "Índice cobre colunas da consulta.", "approved": true, "language": "pt-BR"}
+{"input": "O que é buffer pool?", "output": "Cache de páginas em memória.", "approved": true, "language": "pt-BR"}
+{"input": "O que é B-tree?", "output": "Índice balanceado padrão.", "approved": true, "language": "pt-BR"}
+{"input": "O que é LSM tree?", "output": "Estrutura write-friendly.", "approved": true, "language": "pt-BR"}
+{"input": "O que é compaction?", "output": "Funde segmentos LSM.", "approved": true, "language": "pt-BR"}
+{"input": "O que é quorum?", "output": "Acordo entre réplicas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é split-brain?", "output": "Dois primários por partição.", "approved": true, "language": "pt-BR"}
+{"input": "O que é 2PC?", "output": "Two-phase commit distribuído.", "approved": true, "language": "pt-BR"}
+{"input": "O que é saga?", "output": "Transações locais com compensação.", "approved": true, "language": "pt-BR"}
+{"input": "O que é outbox pattern?", "output": "Evento na mesma transação local.", "approved": true, "language": "pt-BR"}
+{"input": "O que é idempotência?", "output": "Repetir operação não altera efeito final.", "approved": true, "language": "pt-BR"}
+{"input": "O que é upsert?", "output": "Insere ou atualiza conforme chave.", "approved": true, "language": "pt-BR"}
+{"input": "O que é MERGE?", "output": "SQL que combina insert/update.", "approved": true, "language": "pt-BR"}
+{"input": "O que é CTE?", "output": "WITH nomeia subconsulta.", "approved": true, "language": "pt-BR"}
+{"input": "O que é window function?", "output": "ROW_NUMBER, SUM OVER PARTITION.", "approved": true, "language": "pt-BR"}
+{"input": "O que é NULL em SQL?", "output": "Valor desconhecido com tri-valued logic.", "approved": true, "language": "pt-BR"}
+{"input": "O que é COALESCE?", "output": "Primeiro valor não nulo.", "approved": true, "language": "pt-BR"}

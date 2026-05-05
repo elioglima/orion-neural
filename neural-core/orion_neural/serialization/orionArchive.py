@@ -23,7 +23,11 @@ from orion_neural.serialization.orionPayload import (
 )
 from orion_neural.tokenizer.miniTokenizer import MiniTokenizer
 from orion_neural.transformer.miniTransformer import MiniTransformerLM
-from orion_neural.validation.modelConfig import ModelConfigV1, modelConfigV1FromDict
+from orion_neural.validation.modelConfig import (
+    ModelConfigV1,
+    modelConfigV1FromDict,
+    modelConfigV1ToJsonDict,
+)
 
 
 def writeOrionModelFile(
@@ -36,8 +40,16 @@ def writeOrionModelFile(
 ) -> OrionFileHeaderV1:
     key = key or loadAesKeyFromEnv()
     state_dict = loadCheckpointStateDict(checkpoint_path)
-    config_json = config_path.read_bytes()
     vocab_json = vocab_path.read_bytes()
+    cfg_disk = modelConfigV1FromDict(
+        json.loads(config_path.read_text(encoding="utf-8"))
+    )
+    tok = MiniTokenizer.loadFromJsonBytes(vocab_json, cfg_disk)
+    config_json = json.dumps(
+        modelConfigV1ToJsonDict(tok.config),
+        ensure_ascii=False,
+        indent=2,
+    ).encode("utf-8")
     plaintext = buildPayloadPlaintext(state_dict, config_json, vocab_json)
     encrypted = encryptAes256Gcm(plaintext, key)
     digest = sha256Bytes(encrypted)
@@ -91,6 +103,7 @@ def loadBundleFromOrion(
     header, cfg_b, voc_b, tensors = readOrionModelFile(path, key=key)
     config = modelConfigV1FromDict(json.loads(cfg_b.decode("utf-8")))
     tokenizer = MiniTokenizer.loadFromJsonBytes(voc_b, config)
+    config = tokenizer.config
     model = MiniTransformerLM(config)
     model.load_state_dict(tensors, strict=True)
     model.eval()

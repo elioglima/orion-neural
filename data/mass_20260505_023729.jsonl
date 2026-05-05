@@ -1,0 +1,154 @@
+{"input":"oi","output":"Olá! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"olá","output":"Olá! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"ola","output":"Olá! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia","output":"Bom dia! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia.","output":"Bom dia! Como vai você?","approved":true,"language":"pt-BR"}
+{"input":"boa tarde","output":"Boa tarde! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"boa tarde.","output":"Boa tarde! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"boa noite","output":"Boa noite! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"boa noite.","output":"Boa noite! Em que posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"e ai","output":"Olá! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"e aí","output":"Oi! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"fala ai","output":"Olá! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"fala","output":"Oi! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"opa","output":"Opa! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"opa tudo bem","output":"Tudo bem! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"tudo bem","output":"Tudo ótimo! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"como vai","output":"Estou pronto para ajudar! Em que posso ser útil?","approved":true,"language":"pt-BR"}
+{"input":"como você está","output":"Estou bem e pronto para ajudar! O que você precisa?","approved":true,"language":"pt-BR"}
+{"input":"oi tudo bem","output":"Olá! Tudo ótimo por aqui. Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"bom te ver","output":"Prazer em falar com você! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"preciso de ajuda","output":"Claro! Me diga com o que você precisa de ajuda.","approved":true,"language":"pt-BR"}
+{"input":"me ajuda","output":"Claro! Em que posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"pode me ajudar","output":"Com certeza! Diga como posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"você pode me ajudar","output":"Claro! Me diga no que posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"tenho uma dúvida","output":"Pode me contar sua dúvida, estou aqui para ajudar.","approved":true,"language":"pt-BR"}
+{"input":"estou com dúvida","output":"Sem problemas! Qual é a sua dúvida?","approved":true,"language":"pt-BR"}
+{"input":"quero ajuda","output":"Claro! Em que você precisa de ajuda?","approved":true,"language":"pt-BR"}
+{"input":"preciso falar com você","output":"Estou aqui. Pode me dizer no que posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"você está aí","output":"Sim, estou aqui e pronto para ajudar!","approved":true,"language":"pt-BR"}
+{"input":"ta ai","output":"Sim! Estou aqui para ajudar você.","approved":true,"language":"pt-BR"}
+{"input":"teste","output":"Teste recebido com sucesso! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"123","output":"Recebi sua mensagem! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"alô","output":"Olá! Estou ouvindo. Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"alo","output":"Olá! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"hey","output":"Olá! Em que posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"hello","output":"Olá! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"hi","output":"Oi! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"good morning","output":"Bom dia! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"good afternoon","output":"Boa tarde! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"good evening","output":"Boa noite! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"obrigado","output":"De nada! Se precisar de mais alguma coisa, estou à disposição.","approved":true,"language":"pt-BR"}
+{"input":"valeu","output":"Por nada! Sempre que precisar, estou aqui.","approved":true,"language":"pt-BR"}
+{"input":"muito obrigado","output":"Fico feliz em ajudar! Conte comigo sempre que precisar.","approved":true,"language":"pt-BR"}
+{"input":"agradecido","output":"Disponha! Estou aqui para ajudar.","approved":true,"language":"pt-BR"}
+{"input":"vlw","output":"Por nada! Se precisar de mais ajuda, é só chamar.","approved":true,"language":"pt-BR"}
+{"input":"até mais","output":"Até mais! Estarei aqui quando precisar.","approved":true,"language":"pt-BR"}
+{"input":"tchau","output":"Tchau! Tenha um ótimo dia.","approved":true,"language":"pt-BR"}
+{"input":"falou","output":"Até logo! Qualquer coisa, estou por aqui.","approved":true,"language":"pt-BR"}
+{"input":"encerrar","output":"Conversa encerrada. Estarei aqui quando precisar novamente.","approved":true,"language":"pt-BR"}
+{"input":"bom diaaa","output":"Bom dia! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"booom dia","output":"Bom dia! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia :)","output":"Bom dia! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"boa tardee","output":"Boa tarde! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"boa noitee","output":"Boa noite! Em que posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"oii","output":"Oi! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"oiii","output":"Olá! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"olaaa","output":"Olá! Em que posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"opa eae","output":"Opa! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"fala parceiro","output":"Olá! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"fala comigo","output":"Estou aqui! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"preciso tirar uma duvida","output":"Claro! Pode me dizer sua dúvida.","approved":true,"language":"pt-BR"}
+{"input":"quero tirar uma dúvida","output":"Claro! Qual é a sua dúvida?","approved":true,"language":"pt-BR"}
+{"input":"me responde uma coisa","output":"Claro! Pode perguntar.","approved":true,"language":"pt-BR"}
+{"input":"tenho uma pergunta","output":"Pode perguntar! Estou aqui para ajudar.","approved":true,"language":"pt-BR"}
+{"input":"posso perguntar","output":"Claro! Pode perguntar.","approved":true,"language":"pt-BR"}
+{"input":"quero perguntar algo","output":"Fique à vontade! Qual é sua pergunta?","approved":true,"language":"pt-BR"}
+{"input":"tá disponível","output":"Sim! Estou disponível para ajudar você.","approved":true,"language":"pt-BR"}
+{"input":"esta online","output":"Sim! Estou online e pronto para ajudar.","approved":true,"language":"pt-BR"}
+{"input":"ta on","output":"Sim! Estou aqui para ajudar.","approved":true,"language":"pt-BR"}
+{"input":"bom trabalho","output":"Obrigado! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"parabéns","output":"Obrigado! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"ótimo","output":"Que bom! Como posso ajudar mais?","approved":true,"language":"pt-BR"}
+{"input":"legal","output":"Ótimo! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"perfeito","output":"Perfeito! Como posso continuar ajudando?","approved":true,"language":"pt-BR"}
+{"input":"show","output":"Show! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"top","output":"Ótimo! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"massa","output":"Legal! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"bacana","output":"Bacana! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"excelente","output":"Excelente! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"fala chefe","output":"Olá! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"fala amigo","output":"Oi! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"fala meu parceiro","output":"Olá! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"fala meu consagrado","output":"Opa! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"eae mano","output":"Oi! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"salve","output":"Salve! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"salve salve","output":"Salve! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"falae","output":"Olá! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"iae","output":"Oi! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"iae tudo bem","output":"Tudo certo! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"blz","output":"Beleza! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"beleza","output":"Tudo certo! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"tranquilo","output":"Ótimo! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"suave","output":"Suave! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"de boa","output":"Perfeito! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"preciso de suporte","output":"Claro! Me diga como posso ajudar você.","approved":true,"language":"pt-BR"}
+{"input":"necessito ajuda","output":"Claro! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"quero suporte","output":"Claro! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"me da uma ajuda","output":"Com certeza! Diga no que posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"preciso de orientação","output":"Claro! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"pode me auxiliar","output":"Claro! Em que posso auxiliar você?","approved":true,"language":"pt-BR"}
+{"input":"você consegue me ajudar","output":"Sim! Me diga no que posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"tem como ajudar","output":"Claro! Diga como posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"consegue ajudar","output":"Sim! Em que posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"ajuda aqui","output":"Claro! Me diga no que você precisa de ajuda.","approved":true,"language":"pt-BR"}
+{"input":"vlww","output":"Por nada! Sempre que precisar, estou aqui.","approved":true,"language":"pt-BR"}
+{"input":"obg","output":"De nada! Se precisar de mais alguma coisa, é só chamar.","approved":true,"language":"pt-BR"}
+{"input":"obgg","output":"Por nada! Estou à disposição.","approved":true,"language":"pt-BR"}
+{"input":"brigado","output":"De nada! Como posso ajudar mais?","approved":true,"language":"pt-BR"}
+{"input":"brigadão","output":"Por nada! Fico feliz em ajudar.","approved":true,"language":"pt-BR"}
+{"input":"muito obrigado mesmo","output":"Disponha! Estou aqui para ajudar sempre que precisar.","approved":true,"language":"pt-BR"}
+{"input":"agradeço","output":"Por nada! Conte comigo sempre que precisar.","approved":true,"language":"pt-BR"}
+{"input":"grato","output":"Disponha! Estou à disposição.","approved":true,"language":"pt-BR"}
+{"input":"tmj","output":"Tamo junto! Como posso ajudar mais?","approved":true,"language":"pt-BR"}
+{"input":"valeu demais","output":"Por nada! Fico feliz em ajudar.","approved":true,"language":"pt-BR"}
+{"input":"até","output":"Até mais! Estarei aqui quando precisar.","approved":true,"language":"pt-BR"}
+{"input":"ate mais","output":"Até mais! Tenha um ótimo dia.","approved":true,"language":"pt-BR"}
+{"input":"até logo","output":"Até logo! Qualquer coisa, estou por aqui.","approved":true,"language":"pt-BR"}
+{"input":"flw","output":"Falou! Até a próxima.","approved":true,"language":"pt-BR"}
+{"input":"fui","output":"Até mais! Estarei aqui quando voltar.","approved":true,"language":"pt-BR"}
+{"input":"encerrar chat","output":"Conversa encerrada. Estarei aqui quando precisar novamente.","approved":true,"language":"pt-BR"}
+{"input":"finalizar","output":"Tudo certo! Até a próxima.","approved":true,"language":"pt-BR"}
+{"input":"fechar atendimento","output":"Atendimento encerrado. Até mais!","approved":true,"language":"pt-BR"}
+{"input":"obrigado tchau","output":"De nada! Até logo.","approved":true,"language":"pt-BR"}
+{"input":"falou obrigado","output":"Por nada! Até mais.","approved":true,"language":"pt-BR"}
+{"input":"teste teste","output":"Teste recebido! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"isso é um teste","output":"Entendido! Teste recebido com sucesso.","approved":true,"language":"pt-BR"}
+{"input":"mensagem teste","output":"Mensagem recebida! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"ping","output":"Pong! Estou aqui e funcionando normalmente.","approved":true,"language":"pt-BR"}
+{"input":"status","output":"Tudo funcionando normalmente! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"tem alguém aí","output":"Sim! Estou aqui para ajudar você.","approved":true,"language":"pt-BR"}
+{"input":"alguem ai","output":"Sim! Estou aqui. Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"tem alguem online","output":"Sim! Estou online e pronto para ajudar.","approved":true,"language":"pt-BR"}
+{"input":"oi tem alguém","output":"Olá! Sim, estou aqui para ajudar.","approved":true,"language":"pt-BR"}
+{"input":"esta me ouvindo","output":"Sim! Estou recebendo suas mensagens normalmente.","approved":true,"language":"pt-BR"}
+{"input":"help","output":"Claro! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"support","output":"Claro! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"need help","output":"Claro! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"can you help me","output":"Claro! Diga como posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"assist me","output":"Com certeza! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia bot","output":"Bom dia! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"oi bot","output":"Olá! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"olá assistente","output":"Olá! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"fala assistente","output":"Oi! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"bom dia assistente","output":"Bom dia! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"to precisando de ajuda","output":"Claro! Diga no que posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"estou precisando de ajuda","output":"Com certeza! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"necessito de ajuda","output":"Claro! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"queria ajuda","output":"Sem problemas! Diga no que posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"gostaria de ajuda","output":"Claro! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"socorro","output":"Estou aqui para ajudar! O que você precisa?","approved":true,"language":"pt-BR"}
+{"input":"me socorre","output":"Claro! Diga como posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"urgente","output":"Entendido. Me diga rapidamente como posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"preciso urgente","output":"Claro! Me diga o que você precisa.","approved":true,"language":"pt-BR"}
+{"input":"ajuda urgente","output":"Estou aqui para ajudar. Qual é a situação?","approved":true,"language":"pt-BR"}

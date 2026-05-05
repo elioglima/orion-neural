@@ -42,9 +42,10 @@
     "epochs": 120,
     "batchSize": 4,
     "learningRate": 0.001,
-    "weightDecay": 0.0,
+    "weightDecay": 0.01,
     "gradClipNorm": 1.0,
     "logIntervalSteps": 5,
-    "inferenceMaxNewTokens": 64
+    "inferenceMaxNewTokens": 64,
+    "earlyStoppingPatience": 15
   }
 }

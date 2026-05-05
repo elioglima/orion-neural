@@ -1,0 +1,71 @@
+{"input": "O que é proposição em lógica?", "output": "Frase declarativa com valor verdadeiro ou falso.", "approved": true, "language": "pt-BR"}
+{"input": "O que é negação lógica?", "output": "Operador ¬ que inverte o valor de verdade.", "approved": true, "language": "pt-BR"}
+{"input": "O que é conjunção?", "output": "E lógico; verdadeiro só quando ambos os operandos são verdadeiros.", "approved": true, "language": "pt-BR"}
+{"input": "O que é disjunção inclusiva?", "output": "OU lógico; falso só quando ambos são falsos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é disjunção exclusiva?", "output": "XOR; verdadeiro quando exatamente um operando é verdadeiro.", "approved": true, "language": "pt-BR"}
+{"input": "O que é implicação material?", "output": "p → q é falsa só quando p é verdadeira e q falsa.", "approved": true, "language": "pt-BR"}
+{"input": "O que é bicondicional?", "output": "p ↔ q verdadeiro quando p e q têm o mesmo valor.", "approved": true, "language": "pt-BR"}
+{"input": "O que é tautologia?", "output": "Fórmula sempre verdadeira em qualquer interpretação.", "approved": true, "language": "pt-BR"}
+{"input": "O que é contradição?", "output": "Fórmula sempre falsa.", "approved": true, "language": "pt-BR"}
+{"input": "O que é contingência?", "output": "Fórmula que pode ser verdadeira ou falsa conforme interpretação.", "approved": true, "language": "pt-BR"}
+{"input": "O que são leis de De Morgan?", "output": "¬(p∧q) ≡ ¬p∨¬q e ¬(p∨q) ≡ ¬p∧¬q.", "approved": true, "language": "pt-BR"}
+{"input": "O que é tabela verdade?", "output": "Listagem sistemática de valores de uma fórmula para todas combinações.", "approved": true, "language": "pt-BR"}
+{"input": "O que é argumento válido?", "output": "Impossível premissas verdadeiras e conclusão falsa.", "approved": true, "language": "pt-BR"}
+{"input": "O que é silogismo?", "output": "Raciocínio dedutivo com duas premissas e conclusão.", "approved": true, "language": "pt-BR"}
+{"input": "O que é predicado?", "output": "Afirma propriedade de objectos; base da lógica de primeira ordem.", "approved": true, "language": "pt-BR"}
+{"input": "O que é quantificador universal?", "output": "∀x significa para todo x na discussão.", "approved": true, "language": "pt-BR"}
+{"input": "O que é quantificador existencial?", "output": "∃x significa existe pelo menos um x.", "approved": true, "language": "pt-BR"}
+{"input": "O que é condicional em programação?", "output": "Executa um bloco só se a condição booleana for verdadeira.", "approved": true, "language": "pt-BR"}
+{"input": "O que é if-else?", "output": "Escolhe entre dois ramos conforme uma expressão booleana.", "approved": true, "language": "pt-BR"}
+{"input": "O que é else if encadeado?", "output": "Testa várias condições em sequência até a primeira verdadeira.", "approved": true, "language": "pt-BR"}
+{"input": "O que é operador ternário?", "output": "Expressão condicional compacta: condição ? a : b.", "approved": true, "language": "pt-BR"}
+{"input": "O que é switch ou match?", "output": "Seleção por valor discreto com múltiplos ramos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é laço while?", "output": "Repete enquanto a condição permanece verdadeira.", "approved": true, "language": "pt-BR"}
+{"input": "O que é laço for?", "output": "Iteração com contador ou sobre coleção.", "approved": true, "language": "pt-BR"}
+{"input": "O que é laço do-while?", "output": "Garante pelo menos uma execução antes de testar condição.", "approved": true, "language": "pt-BR"}
+{"input": "O que é break?", "output": "Interrompe o laço ou switch mais interno.", "approved": true, "language": "pt-BR"}
+{"input": "O que é continue?", "output": "Salta para a próxima iteração do laço.", "approved": true, "language": "pt-BR"}
+{"input": "O que é operador AND lógico em código?", "output": "Combina condições; em muitas linguagens && com curto-circuito.", "approved": true, "language": "pt-BR"}
+{"input": "O que é operador OR lógico em código?", "output": "Verdadeiro se qualquer operando for verdadeiro; || muitas vezes curto-circuita.", "approved": true, "language": "pt-BR"}
+{"input": "O que é curto-circuito?", "output": "Segundo operando não avaliado se o primeiro já decide o resultado.", "approved": true, "language": "pt-BR"}
+{"input": "O que é precedência de operadores?", "output": "Ordem em que operações são avaliadas sem parênteses.", "approved": true, "language": "pt-BR"}
+{"input": "O que é associatividade?", "output": "Como agrupar operações do mesmo nível; pode afectar ponto flutuante.", "approved": true, "language": "pt-BR"}
+{"input": "O que é de Morgan em condições?", "output": "Negar (A e B) vira (não A ou não B) na reescrita de guardas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é guard clause?", "output": "Retorno ou saída antecipada quando pré-condição falha.", "approved": true, "language": "pt-BR"}
+{"input": "O que é early return?", "output": "Sair da função cedo reduz aninhamento de ifs.", "approved": true, "language": "pt-BR"}
+{"input": "O que é invariante de laço?", "output": "Propriedade que permanece verdadeira a cada iteração se bem escolhida.", "approved": true, "language": "pt-BR"}
+{"input": "O que é pré-condição?", "output": "O que deve ser verdadeiro antes de executar um trecho.", "approved": true, "language": "pt-BR"}
+{"input": "O que é pós-condição?", "output": "O que deve ser verdadeiro após o trecho terminar com sucesso.", "approved": true, "language": "pt-BR"}
+{"input": "O que é asserção?", "output": "Verificação em tempo de execução ou prova de uma condição esperada.", "approved": true, "language": "pt-BR"}
+{"input": "O que é recursão?", "output": "Função que chama a si mesma com argumentos que tendem a um caso base.", "approved": true, "language": "pt-BR"}
+{"input": "O que é caso base na recursão?", "output": "Ramificação que não chama recursão e encerra a descida.", "approved": true, "language": "pt-BR"}
+{"input": "O que é pilha de chamadas?", "output": "Estrutura que guarda retornos de funções aninhadas ou recursivas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é estouro de pilha?", "output": "Recursão ou profundidade excessiva esgota memória da pilha.", "approved": true, "language": "pt-BR"}
+{"input": "O que é notação O grande?", "output": "Limite assintótico superior do crescimento de um algoritmo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é notação Θ?", "output": "Crescimento apertado assintótico entre constantes.", "approved": true, "language": "pt-BR"}
+{"input": "O que é notação Ω?", "output": "Limite assintótico inferior.", "approved": true, "language": "pt-BR"}
+{"input": "O que é análise de pior caso?", "output": "Cota superior de tempo ou espaço para a entrada mais adversa.", "approved": true, "language": "pt-BR"}
+{"input": "O que é análise amortizada?", "output": "Custo médio ao longo de uma sequência de operações.", "approved": true, "language": "pt-BR"}
+{"input": "O que é idempotência em funções?", "output": "Aplicar duas vezes dá o mesmo efeito que uma, para certos domínios.", "approved": true, "language": "pt-BR"}
+{"input": "O que é comutatividade?", "output": "a op b = b op a para operadores como + e * nos reais.", "approved": true, "language": "pt-BR"}
+{"input": "O que é elemento neutro?", "output": "Valor que não altera resultado da operação, como 0 na soma.", "approved": true, "language": "pt-BR"}
+{"input": "O que é máquina de estados finitos?", "output": "Modelo com estados e transições por símbolos de entrada.", "approved": true, "language": "pt-BR"}
+{"input": "O que é predicado como função?", "output": "Função que devolve booleano usada em filtros e validação.", "approved": true, "language": "pt-BR"}
+{"input": "O que é avaliação preguiçosa?", "output": "Expressão só calculada quando necessária.", "approved": true, "language": "pt-BR"}
+{"input": "O que é pattern matching?", "output": "Desestruturar valores e ramificar lógica por forma.", "approved": true, "language": "pt-BR"}
+{"input": "O que é type narrowing?", "output": "Refinar tipo dentro de ramos condicionais em linguagens tipadas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é truthiness?", "output": "Valores não booleanos interpretados como verdadeiro ou falso na linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "O que é coalescência nula?", "output": "Operador que escolhe alternativa quando valor é nulo ou indefinido.", "approved": true, "language": "pt-BR"}
+{"input": "O que é circuito de Demorgan em ifs?", "output": "Reorganizar negações para clarificar ramos e reduzir erros.", "approved": true, "language": "pt-BR"}
+{"input": "O que é loop infinito?", "output": "Condição sempre verdadeira sem break externo encerra por hardware ou kill.", "approved": true, "language": "pt-BR"}
+{"input": "O que é flag booleana?", "output": "Variável que memoriza estado sim/não ao longo do algoritmo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é decomposição lógica?", "output": "Dividir problema em subproblemas com contratos claros.", "approved": true, "language": "pt-BR"}
+{"input": "O que é prova por contradição?", "output": "Assume negação da tese e deriva contradição.", "approved": true, "language": "pt-BR"}
+{"input": "O que é prova por casos?", "output": "Particiona domínio e demonstra cada parte separadamente.", "approved": true, "language": "pt-BR"}
+{"input": "O que é indução estrutural?", "output": "Indução sobre árvores ou termos definidos recursivamente.", "approved": true, "language": "pt-BR"}
+{"input": "O que é correção parcial?", "output": "Se termina e pré-condição vale, pós-condição vale.", "approved": true, "language": "pt-BR"}
+{"input": "O que é terminabilidade?", "output": "Prova de que algoritmo não corre indefinidamente.", "approved": true, "language": "pt-BR"}
+{"input": "O que é complexidade espacial?", "output": "Memória extra usada em função do tamanho da entrada.", "approved": true, "language": "pt-BR"}
+{"input": "O que é redução entre problemas?", "output": "Transformar instância de A em instância de B preservando resposta.", "approved": true, "language": "pt-BR"}
+{"input": "O que é problema decidível?", "output": "Existe algoritmo que sempre para com resposta sim ou não.", "approved": true, "language": "pt-BR"}
+{"input": "O que é halting problem?", "output": "Inexistência de algoritmo geral que decide se programa para em toda entrada.", "approved": true, "language": "pt-BR"}

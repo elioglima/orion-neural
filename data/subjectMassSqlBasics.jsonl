@@ -1,0 +1,4 @@
+{"input": "O que faz SELECT?", "output": "SELECT consulta linhas e colunas de tabelas.", "approved": true, "language": "pt-BR"}
+{"input": "Para que serve WHERE?", "output": "WHERE filtra linhas por condição.", "approved": true, "language": "pt-BR"}
+{"input": "O que é chave primária?", "output": "Identificador único de cada linha.", "approved": true, "language": "pt-BR"}
+{"input": "O que é JOIN?", "output": "JOIN combina linhas de duas ou mais tabelas.", "approved": true, "language": "pt-BR"}

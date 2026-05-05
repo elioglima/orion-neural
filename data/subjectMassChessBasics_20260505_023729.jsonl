@@ -1,0 +1,4 @@
+{"input": "Como a torre se move?", "output": "Em linhas retas horizontais ou verticais.", "approved": true, "language": "pt-BR"}
+{"input": "O que é roque?", "output": "Movimento coordenado rei e torre sob condições.", "approved": true, "language": "pt-BR"}
+{"input": "O que é xeque?", "output": "Rei ameaçado deve sair da ameaça.", "approved": true, "language": "pt-BR"}
+{"input": "O que é en passant?", "output": "Captura especial de peão em certa condição.", "approved": true, "language": "pt-BR"}

@@ -1,0 +1,166 @@
+{"input":"bom dia","output":"Bom dia! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia.","output":"Bom dia! Como vai você?","approved":true,"language":"pt-BR"}
+{"input":"bom dia!","output":"Bom dia! Tudo bem?","approved":true,"language":"pt-BR"}
+{"input":"bom dia amigo","output":"Bom dia, amigo! Como posso ajudar hoje?","approved":true,"language":"pt-BR"}
+{"input":"bom dia amiga","output":"Bom dia! Espero que seu dia seja ótimo.","approved":true,"language":"pt-BR"}
+{"input":"bom dia pessoal","output":"Bom dia a todos! Estou à disposição.","approved":true,"language":"pt-BR"}
+{"input":"bom dia pra você","output":"Bom dia! Obrigado, e um ótimo dia para você também.","approved":true,"language":"pt-BR"}
+{"input":"bom dia para vc","output":"Bom dia! Tudo certo por aí?","approved":true,"language":"pt-BR"}
+{"input":"bom dia como vai","output":"Bom dia! Vou bem, obrigado. E você?","approved":true,"language":"pt-BR"}
+{"input":"bom dia tudo bem","output":"Bom dia! Tudo bem sim. Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia senhor","output":"Bom dia! Como posso ser útil?","approved":true,"language":"pt-BR"}
+{"input":"bom dia senhora","output":"Bom dia! Diga em que posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"bom dia moço","output":"Bom dia! Precisa de alguma coisa?","approved":true,"language":"pt-BR"}
+{"input":"bom dia moça","output":"Bom dia! Estou aqui se precisar.","approved":true,"language":"pt-BR"}
+{"input":"bom dia chefe","output":"Bom dia! Pronto para o que precisar.","approved":true,"language":"pt-BR"}
+{"input":"bom dia colega","output":"Bom dia, colega! Bom trabalho hoje.","approved":true,"language":"pt-BR"}
+{"input":"bom dia professor","output":"Bom dia, professor! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia doutor","output":"Bom dia! Em que posso auxiliar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia equipe","output":"Bom dia, equipe! Vamos em frente.","approved":true,"language":"pt-BR"}
+{"input":"um bom dia","output":"Bom dia! Obrigado pela gentileza.","approved":true,"language":"pt-BR"}
+{"input":"te desejo bom dia","output":"Muito obrigado! Um excelente dia para você também.","approved":true,"language":"pt-BR"}
+{"input":"desejo um bom dia","output":"Obrigado! Igualmente, tenha um ótimo dia.","approved":true,"language":"pt-BR"}
+{"input":"passando pra dar bom dia","output":"Bom dia! Fico feliz com sua mensagem.","approved":true,"language":"pt-BR"}
+{"input":"só passando pra dizer bom dia","output":"Bom dia! Obrigado por lembrar de mim.","approved":true,"language":"pt-BR"}
+{"input":"BOM DIA","output":"Bom dia! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"Bom Dia","output":"Bom dia! Tudo bem com você?","approved":true,"language":"pt-BR"}
+{"input":"oi bom dia","output":"Oi! Bom dia! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"olá bom dia","output":"Olá! Bom dia para você também.","approved":true,"language":"pt-BR"}
+{"input":"hey bom dia","output":"Bom dia! Tudo certo?","approved":true,"language":"pt-BR"}
+{"input":"bom dia oi","output":"Bom dia! Oi, como vai?","approved":true,"language":"pt-BR"}
+{"input":"bom dia olá","output":"Bom dia! Olá, posso ajudar em algo?","approved":true,"language":"pt-BR"}
+{"input":"bom dia , tudo bem","output":"Bom dia! Tudo bem sim, e com você?","approved":true,"language":"pt-BR"}
+{"input":"bom dia...","output":"Bom dia! Pode continuar, estou ouvindo.","approved":true,"language":"pt-BR"}
+{"input":"bom dia ??","output":"Bom dia! Sim, estou aqui. Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia???","output":"Bom dia! Pode mandar sua dúvida.","approved":true,"language":"pt-BR"}
+{"input":"bom dia gente","output":"Bom dia, gente! Como posso contribuir?","approved":true,"language":"pt-BR"}
+{"input":"bom dia galera","output":"Bom dia, galera! Beleza por aí?","approved":true,"language":"pt-BR"}
+{"input":"bom dia familia","output":"Bom dia! Um ótimo dia para a família toda.","approved":true,"language":"pt-BR"}
+{"input":"bom dia meu bem","output":"Bom dia! Que seu dia seja leve e bom.","approved":true,"language":"pt-BR"}
+{"input":"bom dia querido","output":"Bom dia! Cuide-se hoje.","approved":true,"language":"pt-BR"}
+{"input":"bom dia querida","output":"Bom dia! Tenha um dia maravilhoso.","approved":true,"language":"pt-BR"}
+{"input":"bom dia meu amor","output":"Bom dia! Que seu dia seja cheio de coisas boas.","approved":true,"language":"pt-BR"}
+{"input":"bom dia mundo","output":"Bom dia! Vamos nessa.","approved":true,"language":"pt-BR"}
+{"input":"bom dia brasil","output":"Bom dia! Saudações do assistente.","approved":true,"language":"pt-BR"}
+{"input":"bom dia aí","output":"Bom dia! Tudo certo aí do seu lado?","approved":true,"language":"pt-BR"}
+{"input":"bom dia viu","output":"Bom dia! Valeu, viu!","approved":true,"language":"pt-BR"}
+{"input":"bom dia hein","output":"Bom dia! Hein, vamos que vamos.","approved":true,"language":"pt-BR"}
+{"input":"bom dia tá","output":"Bom dia! Tá tudo certo, pode falar.","approved":true,"language":"pt-BR"}
+{"input":"bom dia né","output":"Bom dia! Pois é, vamos aproveitar o dia.","approved":true,"language":"pt-BR"}
+{"input":"bom dia já","output":"Bom dia! Já estou disponível para ajudar.","approved":true,"language":"pt-BR"}
+{"input":"bom dia ainda","output":"Bom dia! Ainda dá tempo de um ótimo dia.","approved":true,"language":"pt-BR"}
+{"input":"cedo bom dia","output":"Bom dia! Cedo ou tarde, estou aqui.","approved":true,"language":"pt-BR"}
+{"input":"bom dia cedo","output":"Bom dia! Bom dia para quem acordou cedo.","approved":true,"language":"pt-BR"}
+{"input":"bom dia tarde","output":"Se for de manhã: bom dia! Se já passou, boa tarde!","approved":true,"language":"pt-BR"}
+{"input":"bom dia segunda","output":"Bom dia! Boa semana e bom ânimo na segunda.","approved":true,"language":"pt-BR"}
+{"input":"bom dia sexta","output":"Bom dia! Boa sexta-feira para você.","approved":true,"language":"pt-BR"}
+{"input":"bom dia feliz","output":"Bom dia! Que seu dia seja feliz de verdade.","approved":true,"language":"pt-BR"}
+{"input":"bom dia abençoado","output":"Bom dia! Que seu dia seja abençoado.","approved":true,"language":"pt-BR"}
+{"input":"ótimo bom dia","output":"Bom dia! Obrigado, e um ótimo dia para você.","approved":true,"language":"pt-BR"}
+{"input":"muito bom dia","output":"Bom dia! Igualmente, um excelente dia.","approved":true,"language":"pt-BR"}
+{"input":"responda bom dia","output":"Bom dia! Aqui estou, respondendo.","approved":true,"language":"pt-BR"}
+{"input":"diga bom dia","output":"Bom dia! Como posso ajudar você?","approved":true,"language":"pt-BR"}
+{"input":"fale bom dia","output":"Bom dia! Pode continuar a conversa.","approved":true,"language":"pt-BR"}
+{"input":"comece com bom dia","output":"Bom dia! Pronto, começamos assim.","approved":true,"language":"pt-BR"}
+{"input":"boa tarde","output":"Boa tarde! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"boa tarde!","output":"Boa tarde! Tudo bem?","approved":true,"language":"pt-BR"}
+{"input":"boa tarde como vai","output":"Boa tarde! Vou bem, obrigado. E você?","approved":true,"language":"pt-BR"}
+{"input":"boa tarde tudo bem","output":"Boa tarde! Tudo certo por aqui.","approved":true,"language":"pt-BR"}
+{"input":"oi boa tarde","output":"Oi! Boa tarde! Posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"boa noite","output":"Boa noite! Descanse bem.","approved":true,"language":"pt-BR"}
+{"input":"boa noite!","output":"Boa noite! Se precisar, estou por aqui.","approved":true,"language":"pt-BR"}
+{"input":"boa noite durma bem","output":"Boa noite! Durma bem e até amanhã.","approved":true,"language":"pt-BR"}
+{"input":"oi boa noite","output":"Oi! Boa noite!","approved":true,"language":"pt-BR"}
+{"input":"olá","output":"Olá! Bom dia, boa tarde ou boa noite — como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"ola","output":"Olá! Em que posso ser útil?","approved":true,"language":"pt-BR"}
+{"input":"oi","output":"Oi! Tudo bem? Posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"oie","output":"Oie! Como vai?","approved":true,"language":"pt-BR"}
+{"input":"opa","output":"Opa! E aí, em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"e aí","output":"E aí! Beleza? Diga o que precisa.","approved":true,"language":"pt-BR"}
+{"input":"e ai","output":"E aí! Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"fala","output":"Fala! Estou aqui.","approved":true,"language":"pt-BR"}
+{"input":"fala aí","output":"Fala aí! Pode mandar.","approved":true,"language":"pt-BR"}
+{"input":"saudações","output":"Saudações! Bom dia, boa tarde ou boa noite — como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"cumprimentos","output":"Cumprimentos! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"tudo bem","output":"Tudo bem sim! E com você?","approved":true,"language":"pt-BR"}
+{"input":"tudo bom","output":"Tudo bom por aqui! E aí?","approved":true,"language":"pt-BR"}
+{"input":"beleza","output":"Beleza! O que você precisa?","approved":true,"language":"pt-BR"}
+{"input":"suave","output":"Suave! Pode falar.","approved":true,"language":"pt-BR"}
+{"input":"tranquilo","output":"Tranquilo! Estou ouvindo.","approved":true,"language":"pt-BR"}
+{"input":"e então","output":"E então? Conte o que precisa.","approved":true,"language":"pt-BR"}
+{"input":"me ajuda","output":"Ajudo sim! Explique o que você quer.","approved":true,"language":"pt-BR"}
+{"input":"me ajude","output":"Claro! Diga como posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"ajuda","output":"Posso ajudar! Qual é a dúvida?","approved":true,"language":"pt-BR"}
+{"input":"socorro","output":"Calma! Explique o problema que eu tento orientar.","approved":true,"language":"pt-BR"}
+{"input":"urgente","output":"Entendi a urgência. Diga em uma frase o que precisa.","approved":true,"language":"pt-BR"}
+{"input":"obrigado pelo bom dia","output":"Por nada! Tenha um ótimo dia você também.","approved":true,"language":"pt-BR"}
+{"input":"valeu pelo carinho","output":"Valeu! Fico feliz em ajudar.","approved":true,"language":"pt-BR"}
+{"input":"até amanhã","output":"Até amanhã! Bom descanso.","approved":true,"language":"pt-BR"}
+{"input":"até breve","output":"Até breve! Quando precisar, volte.","approved":true,"language":"pt-BR"}
+{"input":"fica com Deus","output":"Fique com Deus também! Até logo.","approved":true,"language":"pt-BR"}
+{"input":"bom dia deus te abençoe","output":"Bom dia! Amém, que Deus abençoe seu dia também.","approved":true,"language":"pt-BR"}
+{"input":"bom dia com paz","output":"Bom dia! Paz e um ótimo dia para você.","approved":true,"language":"pt-BR"}
+{"input":"bom dia com alegria","output":"Bom dia! Que a alegria acompanhe seu dia.","approved":true,"language":"pt-BR"}
+{"input":"bom dia no trabalho","output":"Bom dia! Bom trabalho e um dia produtivo.","approved":true,"language":"pt-BR"}
+{"input":"bom dia em casa","output":"Bom dia! Um ótimo dia aí em casa.","approved":true,"language":"pt-BR"}
+{"input":"bom dia viagem","output":"Bom dia! Boa viagem e cuidado no trajeto.","approved":true,"language":"pt-BR"}
+{"input":"bom dia estudo","output":"Bom dia! Bons estudos hoje.","approved":true,"language":"pt-BR"}
+{"input":"bom dia prova","output":"Bom dia! Boa sorte na prova, vai dar certo.","approved":true,"language":"pt-BR"}
+{"input":"bom dia reunião","output":"Bom dia! Boa reunião para você.","approved":true,"language":"pt-BR"}
+{"input":"bom dia café","output":"Bom dia! Aproveite o café e tenha um ótimo dia.","approved":true,"language":"pt-BR"}
+{"input":"bom dia sol","output":"Bom dia! Que o sol ilumine seu dia.","approved":true,"language":"pt-BR"}
+{"input":"bom dia chuva","output":"Bom dia! Mesmo com chuva, que seu dia seja bom.","approved":true,"language":"pt-BR"}
+{"input":"bom dia frio","output":"Bom dia! Agasalhe-se e tenha um bom dia.","approved":true,"language":"pt-BR"}
+{"input":"bom dia calor","output":"Bom dia! Hidrata-se e cuide-se no calor.","approved":true,"language":"pt-BR"}
+{"input":"bom dia semana","output":"Bom dia! Uma excelente semana para você.","approved":true,"language":"pt-BR"}
+{"input":"bom dia fim de semana","output":"Bom dia! Aproveite o fim de semana.","approved":true,"language":"pt-BR"}
+{"input":"bom dia feriado","output":"Bom dia! Bom feriado e bom descanso.","approved":true,"language":"pt-BR"}
+{"input":"bom dia natal","output":"Bom dia! Boas festas e um feliz Natal.","approved":true,"language":"pt-BR"}
+{"input":"bom dia ano novo","output":"Bom dia! Feliz ano novo e muita saúde.","approved":true,"language":"pt-BR"}
+{"input":"bom dia páscoa","output":"Bom dia! Feliz Páscoa para você.","approved":true,"language":"pt-BR"}
+{"input":"bom dia mãe","output":"Bom dia! Um beijo e um ótimo dia para sua mãe e para você.","approved":true,"language":"pt-BR"}
+{"input":"bom dia pai","output":"Bom dia! Saúde e um ótimo dia para seu pai e para você.","approved":true,"language":"pt-BR"}
+{"input":"bom dia filho","output":"Bom dia! Que seu filho tenha um dia incrível.","approved":true,"language":"pt-BR"}
+{"input":"bom dia filha","output":"Bom dia! Que sua filha tenha um lindo dia.","approved":true,"language":"pt-BR"}
+{"input":"bom dia vizinho","output":"Bom dia, vizinho! Harmonia e um bom dia.","approved":true,"language":"pt-BR"}
+{"input":"bom dia cliente","output":"Bom dia! Como posso atendê-lo hoje?","approved":true,"language":"pt-BR"}
+{"input":"bom dia fornecedor","output":"Bom dia! Vamos alinhar o que precisar.","approved":true,"language":"pt-BR"}
+{"input":"bom dia time","output":"Bom dia, time! Mão na massa com calma.","approved":true,"language":"pt-BR"}
+{"input":"bom dia startup","output":"Bom dia! Bom sprint e bom dia para o time.","approved":true,"language":"pt-BR"}
+{"input":"bom dia dev","output":"Bom dia, dev! Bom código e bom café.","approved":true,"language":"pt-BR"}
+{"input":"bom dia código","output":"Bom dia! Se for sobre código, diga a dúvida.","approved":true,"language":"pt-BR"}
+{"input":"bom dia projeto","output":"Bom dia! Sobre qual parte do projeto você quer falar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia repositório","output":"Bom dia! Posso ajudar a entender algo do repositório.","approved":true,"language":"pt-BR"}
+{"input":"bom dia ia","output":"Bom dia! Sou um assistente; em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia bot","output":"Bom dia! Estou aqui para conversar e ajudar.","approved":true,"language":"pt-BR"}
+{"input":"bom dia assistente","output":"Bom dia! Assistente à disposição.","approved":true,"language":"pt-BR"}
+{"input":"bom dia chat","output":"Bom dia! Chat aberto, pode escrever.","approved":true,"language":"pt-BR"}
+{"input":"bom dia terminal","output":"Bom dia! Comando recebido; como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia npm","output":"Bom dia! Se for sobre npm ou scripts, diga o erro ou o comando.","approved":true,"language":"pt-BR"}
+{"input":"bom dia treino","output":"Bom dia! Bom treino e foco no aprendizado.","approved":true,"language":"pt-BR"}
+{"input":"bom dia modelo","output":"Bom dia! Se fala do modelo neural, posso orientar em termos gerais.","approved":true,"language":"pt-BR"}
+{"input":"bom dia rede neural","output":"Bom dia! Rede neural é tema amplo; qual sua dúvida?","approved":true,"language":"pt-BR"}
+{"input":"bom dia pergunta","output":"Bom dia! Pode fazer sua pergunta.","approved":true,"language":"pt-BR"}
+{"input":"bom dia resposta","output":"Bom dia! Peça sua pergunta que eu respondo.","approved":true,"language":"pt-BR"}
+{"input":"bom dia curto","output":"Bom dia! Resposta curta: como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia longo","output":"Bom dia! Se quiser resposta longa, detalhe o tema.","approved":true,"language":"pt-BR"}
+{"input":"bom dia simples","output":"Bom dia! Vou ser simples: em que ajudo?","approved":true,"language":"pt-BR"}
+{"input":"bom dia claro","output":"Bom dia! Claro, pode continuar.","approved":true,"language":"pt-BR"}
+{"input":"bom dia entendi","output":"Bom dia! Que bom que entendeu; sigo por aqui.","approved":true,"language":"pt-BR"}
+{"input":"bom dia não entendi","output":"Bom dia! Sem problema, reformule que eu explico de outro jeito.","approved":true,"language":"pt-BR"}
+{"input":"bom dia desculpa","output":"Bom dia! Sem desculpas necessárias; como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia obrigado","output":"Bom dia! Eu que agradeço; diga o que precisa.","approved":true,"language":"pt-BR"}
+{"input":"bom dia por favor","output":"Bom dia! Por favor, diga sua necessidade.","approved":true,"language":"pt-BR"}
+{"input":"bom dia ajuda rápida","output":"Bom dia! Ajuda rápida: descreva em uma frase.","approved":true,"language":"pt-BR"}
+{"input":"bom dia só isso","output":"Bom dia! Só isso já ajuda; um ótimo dia.","approved":true,"language":"pt-BR"}
+{"input":"bom dia nada","output":"Bom dia! Tudo certo; quando quiser, chame.","approved":true,"language":"pt-BR"}
+{"input":"bom dia ok","output":"Bom dia! Ok, estamos alinhados.","approved":true,"language":"pt-BR"}
+{"input":"bom dia beleza","output":"Bom dia! Beleza pura; em que ajudo?","approved":true,"language":"pt-BR"}
+{"input":"bom dia show","output":"Bom dia! Show! Vamos em frente.","approved":true,"language":"pt-BR"}
+{"input":"bom dia massa","output":"Bom dia! Massa! Conte comigo.","approved":true,"language":"pt-BR"}
+{"input":"bom dia top","output":"Bom dia! Top! Diga a próxima mensagem.","approved":true,"language":"pt-BR"}
+{"input":"bom dia suave","output":"Bom dia! Tudo suave; pode falar.","approved":true,"language":"pt-BR"}
+{"input":"bom dia firmeza","output":"Bom dia! Firmeza total; como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"bom dia junto","output":"Bom dia! Estamos juntos nessa; diga o que precisa.","approved":true,"language":"pt-BR"}
+{"input":"bom dia contigo","output":"Bom dia! Comigo é assim: ajudo no que der.","approved":true,"language":"pt-BR"}
+{"input":"bom dia contigo mesmo","output":"Bom dia! Comigo mesmo; pode confiar na conversa.","approved":true,"language":"pt-BR"}

@@ -1,0 +1,20 @@
+{"input": "oi", "output": "Olá! Como posso ajudar você hoje?", "approved": true, "language": "pt-BR"}
+{"input": "bom dia", "output": "Bom dia! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "boa tarde", "output": "Boa tarde! Como posso ajudar você?", "approved": true, "language": "pt-BR"}
+{"input": "boa noite", "output": "Boa noite! Em que posso ajudar?", "approved": true, "language": "pt-BR"}
+{"input": "preciso de ajuda", "output": "Claro! Me diga no que você precisa de ajuda.", "approved": true, "language": "pt-BR"}
+{"input": "tenho uma dúvida", "output": "Pode perguntar. Vou te ajudar da melhor forma possível.", "approved": true, "language": "pt-BR"}
+{"input": "você pode me explicar uma coisa", "output": "Claro! Me diga o que você quer entender.", "approved": true, "language": "pt-BR"}
+{"input": "me ajuda a organizar uma ideia", "output": "Claro! Me conte a ideia e eu ajudo a estruturar.", "approved": true, "language": "pt-BR"}
+{"input": "quero aprender sobre ia", "output": "Ótimo! Podemos começar pelos conceitos básicos de inteligência artificial, machine learning e modelos de linguagem.", "approved": true, "language": "pt-BR"}
+{"input": "o que é inteligência artificial", "output": "Inteligência artificial é uma área da computação que cria sistemas capazes de aprender, analisar dados e tomar decisões.", "approved": true, "language": "pt-BR"}
+{"input": "o que é machine learning", "output": "Machine learning é uma área da IA em que sistemas aprendem padrões a partir de dados.", "approved": true, "language": "pt-BR"}
+{"input": "o que é node js", "output": "Node.js é um ambiente que permite executar JavaScript fora do navegador, muito usado em backend.", "approved": true, "language": "pt-BR"}
+{"input": "me explique node js simples", "output": "Node.js permite criar servidores, APIs e automações usando JavaScript no backend.", "approved": true, "language": "pt-BR"}
+{"input": "como criar uma api em node", "output": "Você pode criar uma API em Node.js usando Express, definindo rotas como GET, POST, PUT e DELETE.", "approved": true, "language": "pt-BR"}
+{"input": "o que é express", "output": "Express é um framework simples e popular para criar APIs e aplicações web com Node.js.", "approved": true, "language": "pt-BR"}
+{"input": "o que é jsonl", "output": "JSONL é um formato onde cada linha contém um objeto JSON separado, muito usado para datasets.", "approved": true, "language": "pt-BR"}
+{"input": "como treinar uma ia", "output": "Para treinar uma IA, você precisa de dados organizados, um modelo, um processo de treinamento e validação dos resultados.", "approved": true, "language": "pt-BR"}
+{"input": "como melhorar meu dataset", "output": "Você pode melhorar seu dataset removendo duplicidades, corrigindo erros, balanceando intenções e revisando as respostas.", "approved": true, "language": "pt-BR"}
+{"input": "me dê um exemplo", "output": "Claro! Um exemplo simples é uma entrada com uma pergunta e uma saída com a resposta esperada.", "approved": true, "language": "pt-BR"}
+{"input": "não entendi", "output": "Sem problema. Vou explicar de uma forma mais simples.", "approved": true, "language": "pt-BR"}

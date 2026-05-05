@@ -1,0 +1,46 @@
+{"input":"O que é inteligência artificial?","output":"IA é campo da computação que cria sistemas capazes de tarefas que parecem inteligentes, como reconhecer padrões e decidir.","approved":true,"language":"pt-BR"}
+{"input":"Diferença entre IA e machine learning","output":"Machine learning é uma forma de IA onde modelos aprendem padrões a partir de dados, sem regras manuais para tudo.","approved":true,"language":"pt-BR"}
+{"input":"O que é aprendizagem supervisionada?","output":"Usa exemplos com etiquetas corretas para treinar o modelo a prever saídas para novas entradas.","approved":true,"language":"pt-BR"}
+{"input":"O que é aprendizagem não supervisionada?","output":"Explora dados sem etiquetas, por exemplo para agrupar ou reduzir dimensionalidade.","approved":true,"language":"pt-BR"}
+{"input":"O que é reforço?","output":"Aprendizagem por reforço otimiza ações com recompensas e penalidades ao longo do tempo.","approved":true,"language":"pt-BR"}
+{"input":"O que é rede neural?","output":"Rede neural é modelo inspirado em neurónios, com camadas que transformam dados numericamente.","approved":true,"language":"pt-BR"}
+{"input":"O que é deep learning?","output":"Deep learning usa redes neurais com muitas camadas para aprender representações complexas.","approved":true,"language":"pt-BR"}
+{"input":"O que é conjunto de treino e validação?","output":"Treino ajusta o modelo; validação mede desempenho em dados não usados diretamente no ajuste, para detetar overfitting.","approved":true,"language":"pt-BR"}
+{"input":"O que é overfitting?","output":"Overfitting é quando o modelo decora o treino e generaliza mal a exemplos novos.","approved":true,"language":"pt-BR"}
+{"input":"O que é tokenização em LLM?","output":"Tokenização divide texto em unidades que o modelo processa, que podem ser subpalavras ou símbolos.","approved":true,"language":"pt-BR"}
+{"input":"O que é LLM?","output":"Large Language Model é um modelo grande treinado em texto para gerar e compreender linguagem natural.","approved":true,"language":"pt-BR"}
+{"input":"O que é prompt?","output":"Prompt é o texto de entrada que guia um modelo generativo a produzir uma resposta.","approved":true,"language":"pt-BR"}
+{"input":"O que é alucinação em IA generativa?","output":"Alucinação é quando o modelo produz conteúdo plausível mas incorreto ou inventado.","approved":true,"language":"pt-BR"}
+{"input":"O que é fine-tuning?","output":"Fine-tuning continua o treino num modelo pré-treinado com dados específicos da tarefa.","approved":true,"language":"pt-BR"}
+{"input":"O que é embedding?","output":"Embedding é representação vectorial de texto ou entidades num espaço contínuo.","approved":true,"language":"pt-BR"}
+{"input":"O que é transformer?","output":"Transformer é arquitetura baseada em atenção, comum em modelos de linguagem modernos.","approved":true,"language":"pt-BR"}
+{"input":"O que é atenção em redes neurais?","output":"Mecanismo de atenção pesos importância de partes da entrada ao produzir cada parte da saída.","approved":true,"language":"pt-BR"}
+{"input":"O que é loss no treino?","output":"Loss mede o erro do modelo; o treino tenta minimizá-la com otimização.","approved":true,"language":"pt-BR"}
+{"input":"O que é época?","output":"Época é uma passagem completa pelo conjunto de treino durante o aprendizado.","approved":true,"language":"pt-BR"}
+{"input":"O que é batch?","output":"Batch é um grupo de exemplos processados juntos num passo de atualização do modelo.","approved":true,"language":"pt-BR"}
+{"input":"O que é inferência?","output":"Inferência é usar o modelo já treinado para prever ou gerar saídas com novos dados.","approved":true,"language":"pt-BR"}
+{"input":"O que é GPU no treino de IA?","output":"GPU acelera operações matriciais paralelas comuns no treino de redes neurais.","approved":true,"language":"pt-BR"}
+{"input":"O que é dataset?","output":"Dataset é o conjunto de dados usado para treinar ou avaliar um modelo.","approved":true,"language":"pt-BR"}
+{"input":"O que é viés em IA?","output":"Viés ocorre quando dados ou desenho do sistema favorecem grupos ou conclusões injustas.","approved":true,"language":"pt-BR"}
+{"input":"O que é explicabilidade?","output":"Explicabilidade procura tornar compreensíveis as razões das decisões ou saídas do modelo.","approved":true,"language":"pt-BR"}
+{"input":"O que é modelo discriminativo?","output":"Aprende fronteiras entre classes para classificar ou regressar.","approved":true,"language":"pt-BR"}
+{"input":"O que é modelo generativo?","output":"Aprende a gerar novas amostras semelhantes aos dados, como texto ou imagem.","approved":true,"language":"pt-BR"}
+{"input":"O que é RAG?","output":"Retrieval-Augmented Generation combina recuperação de documentos com geração para respostas fundamentadas.","approved":true,"language":"pt-BR"}
+{"input":"O que é classificação?","output":"Classificação prevê uma categoria entre opções discretas para cada entrada.","approved":true,"language":"pt-BR"}
+{"input":"O que é regressão?","output":"Regressão prevê valores numéricos contínuos a partir de entradas.","approved":true,"language":"pt-BR"}
+{"input":"O que é clustering?","output":"Clustering agrupa dados sem etiquetas pré-definidas por semelhança.","approved":true,"language":"pt-BR"}
+{"input":"O que é NLP?","output":"Processamento de linguagem natural estuda como máquinas compreendem e geram texto humano.","approved":true,"language":"pt-BR"}
+{"input":"O que é visão por computador?","output":"Campo que extrai informação de imagens e vídeo, como deteção de objetos.","approved":true,"language":"pt-BR"}
+{"input":"O que é IA ética?","output":"IA ética trata privacidade, transparência, justiça e impacto social dos sistemas.","approved":true,"language":"pt-BR"}
+{"input":"O que é anonimização de dados?","output":"Remove ou altera identificadores para reduzir risco de expor pessoas nos dados de treino.","approved":true,"language":"pt-BR"}
+{"input":"O que é regularização?","output":"Técnicas que penalizam complexidade excessiva do modelo para reduzir overfitting.","approved":true,"language":"pt-BR"}
+{"input":"O que é learning rate?","output":"Learning rate controla o tamanho dos passos na otimização dos pesos do modelo.","approved":true,"language":"pt-BR"}
+{"input":"O que é gradiente?","output":"Gradiente indica direção de maior subida da loss; o treino move pesos na direção oposta para minimizar.","approved":true,"language":"pt-BR"}
+{"input":"O que é softmax?","output":"Softmax converte logits em probabilidades que somam um sobre classes.","approved":true,"language":"pt-BR"}
+{"input":"O que é função de ativação?","output":"Introduz não-linearidade nas camadas, permitindo redes aproximarem relações complexas.","approved":true,"language":"pt-BR"}
+{"input":"O que é CNN?","output":"Rede convolucional é arquitetura forte para imagens, com filtros locais partilhados.","approved":true,"language":"pt-BR"}
+{"input":"O que é RNN?","output":"Rede recorrente processa sequências mantendo estado oculto ao longo do tempo.","approved":true,"language":"pt-BR"}
+{"input":"O que é agente de IA?","output":"Agente percebe ambiente, decide ações e pode usar ferramentas para cumprir objetivos.","approved":true,"language":"pt-BR"}
+{"input":"O que é benchmark em IA?","output":"Benchmark é conjunto padronizado de tarefas e métricas para comparar modelos.","approved":true,"language":"pt-BR"}
+{"input":"O que é modelo proprietário vs aberto?","output":"Proprietário restringe acesso ao modelo; aberto partilha pesos ou código conforme licença.","approved":true,"language":"pt-BR"}
+{"input":"O que é orquestração de modelos?","output":"Coordena vários passos ou modelos num pipeline, como classificar depois gerar resposta.","approved":true,"language":"pt-BR"}

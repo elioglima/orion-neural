@@ -1,0 +1,4 @@
+{"input": "O que é sudoku?", "output": "Grade 9x9 com dígitos 1-9 sem repetir linha, coluna e bloco.", "approved": true, "language": "pt-BR"}
+{"input": "Defina quebra-cabeça lógico.", "output": "Problema resolvido por dedução sem adivinhação.", "approved": true, "language": "pt-BR"}
+{"input": "O que é paradoxo?", "output": "Argumento com conclusões aparentemente contraditórias.", "approved": true, "language": "pt-BR"}
+{"input": "O que é indução matemática?", "output": "Prova para todos os naturais com passo base e indutivo.", "approved": true, "language": "pt-BR"}

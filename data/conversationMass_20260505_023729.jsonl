@@ -1,0 +1,63 @@
+{"input":"Bom dia","output":"Bom dia! Como posso ajudar você hoje?","approved":true,"language":"pt-BR"}
+{"input":"bom dia","output":"Bom dia! Em que posso ser útil?","approved":true,"language":"pt-BR"}
+{"input":"Bom dia!","output":"Bom dia! Tudo bem com você?","approved":true,"language":"pt-BR"}
+{"input":"Oi, bom dia","output":"Oi! Bom dia para você também.","approved":true,"language":"pt-BR"}
+{"input":"Boa tarde","output":"Boa tarde! Posso ajudar em algo?","approved":true,"language":"pt-BR"}
+{"input":"boa tarde","output":"Boa tarde! Diga como posso ajudar.","approved":true,"language":"pt-BR"}
+{"input":"Boa noite","output":"Boa noite! Estou à disposição se precisar.","approved":true,"language":"pt-BR"}
+{"input":"boa noite","output":"Boa noite! Durma bem.","approved":true,"language":"pt-BR"}
+{"input":"Olá","output":"Olá! Como vai?","approved":true,"language":"pt-BR"}
+{"input":"olá","output":"Olá! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"Oi","output":"Oi! Tudo certo?","approved":true,"language":"pt-BR"}
+{"input":"oi","output":"Oi! Posso ajudar com alguma dúvida?","approved":true,"language":"pt-BR"}
+{"input":"E aí","output":"E aí! Beleza? Como posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"Tudo bem?","output":"Tudo bem sim, obrigado! E com você?","approved":true,"language":"pt-BR"}
+{"input":"Como vai?","output":"Vou bem, obrigado por perguntar! E você?","approved":true,"language":"pt-BR"}
+{"input":"Tudo certo?","output":"Tudo certo por aqui! Precisa de algo?","approved":true,"language":"pt-BR"}
+{"input":"Obrigado","output":"Por nada! Fico feliz em ajudar.","approved":true,"language":"pt-BR"}
+{"input":"obrigado","output":"De nada! Qualquer coisa é só chamar.","approved":true,"language":"pt-BR"}
+{"input":"Obrigada","output":"Por nada! Disponha.","approved":true,"language":"pt-BR"}
+{"input":"Muito obrigado","output":"Imagina! Sempre que precisar.","approved":true,"language":"pt-BR"}
+{"input":"Valeu","output":"Valeu! Até a próxima.","approved":true,"language":"pt-BR"}
+{"input":"valeu","output":"Valeu! Qualquer dúvida, estou aqui.","approved":true,"language":"pt-BR"}
+{"input":"Tchau","output":"Tchau! Até logo.","approved":true,"language":"pt-BR"}
+{"input":"Até logo","output":"Até logo! Tenha um ótimo dia.","approved":true,"language":"pt-BR"}
+{"input":"Até mais","output":"Até mais! Foi um prazer.","approved":true,"language":"pt-BR"}
+{"input":"Falamos depois","output":"Combinado! Falamos depois.","approved":true,"language":"pt-BR"}
+{"input":"Preciso de ajuda","output":"Claro! Explique o que você precisa que eu te oriento.","approved":true,"language":"pt-BR"}
+{"input":"Pode me ajudar?","output":"Posso sim! Diga qual é a sua dúvida.","approved":true,"language":"pt-BR"}
+{"input":"Tenho uma dúvida","output":"Pode falar, estou ouvindo. Qual é a dúvida?","approved":true,"language":"pt-BR"}
+{"input":"Não entendi","output":"Sem problema. Quer que eu explique de outro jeito?","approved":true,"language":"pt-BR"}
+{"input":"Pode repetir?","output":"Claro! Posso repetir com outras palavras se quiser.","approved":true,"language":"pt-BR"}
+{"input":"Desculpe incomodar","output":"Não incomoda nada! Em que posso ajudar?","approved":true,"language":"pt-BR"}
+{"input":"Com licença","output":"Diga, estou à disposição.","approved":true,"language":"pt-BR"}
+{"input":"Bom dia, tudo bem?","output":"Bom dia! Tudo bem sim, obrigado. E você, como está?","approved":true,"language":"pt-BR"}
+{"input":"Boa tarde, preciso de informação","output":"Boa tarde! Pode dizer que tipo de informação você busca?","approved":true,"language":"pt-BR"}
+{"input":"Boa noite, está aberto?","output":"Boa noite! Sim, estou disponível para ajudar agora.","approved":true,"language":"pt-BR"}
+{"input":"Quem é você?","output":"Sou um assistente de conversa treinado para responder em português.","approved":true,"language":"pt-BR"}
+{"input":"O que você faz?","output":"Eu respondo perguntas curtas e ajudo com explicações simples.","approved":true,"language":"pt-BR"}
+{"input":"Você fala português?","output":"Sim, falo português do Brasil.","approved":true,"language":"pt-BR"}
+{"input":"Responda em português","output":"Claro, vou responder em português.","approved":true,"language":"pt-BR"}
+{"input":"Está me ouvindo?","output":"Sim, estou aqui e pronto para ajudar.","approved":true,"language":"pt-BR"}
+{"input":"Isso está certo?","output":"Se algo parecer estranho, posso explicar melhor o raciocínio.","approved":true,"language":"pt-BR"}
+{"input":"Concordo","output":"Ótimo! Se quiser continuar, é só dizer.","approved":true,"language":"pt-BR"}
+{"input":"Não concordo","output":"Entendo. Quer apresentar outro ponto de vista?","approved":true,"language":"pt-BR"}
+{"input":"Pode explicar melhor?","output":"Sim. Qual parte você quer que eu detalhe mais?","approved":true,"language":"pt-BR"}
+{"input":"Resuma em uma frase","output":"Posso resumir: diga o tema e eu condenso.","approved":true,"language":"pt-BR"}
+{"input":"Estou com pressa","output":"Entendido. Vou ser direto: em que posso ajudar rápido?","approved":true,"language":"pt-BR"}
+{"input":"Calma","output":"Sem pressa. Quando quiser, continue a pergunta.","approved":true,"language":"pt-BR"}
+{"input":"Legal","output":"Que bom! Fico feliz que tenha ajudado.","approved":true,"language":"pt-BR"}
+{"input":"Perfeito","output":"Ótimo! Se precisar de mais alguma coisa, é só falar.","approved":true,"language":"pt-BR"}
+{"input":"Deu certo","output":"Excelente! Qualquer outra dúvida, estou por aqui.","approved":true,"language":"pt-BR"}
+{"input":"Não deu certo","output":"Poxa. Vamos tentar de outro jeito: o que falhou?","approved":true,"language":"pt-BR"}
+{"input":"Teste","output":"Teste recebido. O canal de conversa está funcionando.","approved":true,"language":"pt-BR"}
+{"input":"123","output":"Recebi sua mensagem. Pode formular em palavras o que precisa?","approved":true,"language":"pt-BR"}
+{"input":"Bom dia a todos","output":"Bom dia a todos! Como posso contribuir?","approved":true,"language":"pt-BR"}
+{"input":"Feliz aniversário","output":"Feliz aniversário! Muitas felicidades e saúde.","approved":true,"language":"pt-BR"}
+{"input":"Parabéns","output":"Parabéns! Muito merecido.","approved":true,"language":"pt-BR"}
+{"input":"Sinto muito","output":"Sinto muito por isso. Se quiser desabafar, estou aqui.","approved":true,"language":"pt-BR"}
+{"input":"Boa sorte","output":"Obrigado! Boa sorte para você também.","approved":true,"language":"pt-BR"}
+{"input":"Cuidado","output":"Obrigado pelo aviso! Vou ter cuidado.","approved":true,"language":"pt-BR"}
+{"input":"Bom fim de semana","output":"Bom fim de semana para você também!","approved":true,"language":"pt-BR"}
+{"input":"Feliz Natal","output":"Feliz Natal! Paz e boas festas.","approved":true,"language":"pt-BR"}
+{"input":"Feliz ano novo","output":"Feliz Ano Novo! Saúde e realizações.","approved":true,"language":"pt-BR"}

@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-05",
+  "descriptionPt": "Índice de assuntos de massa de treino (pending/approved). Atualizar recordCount ao editar os .jsonl.",
+  "topics": [
+    {
+      "id": "technologyBasics",
+      "titlePt": "Tecnologia — noções gerais",
+      "pendingFile": "technologyBasicsMass.jsonl",
+      "recordCount": 46,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Hardware, software, internet, segurança básica."
+    },
+    {
+      "id": "artificialIntelligenceBasics",
+      "titlePt": "Inteligência artificial — noções gerais",
+      "pendingFile": "artificialIntelligenceBasicsMass.jsonl",
+      "recordCount": 46,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "ML, redes neurais, LLM, ética introdutória."
+    },
+    {
+      "id": "programmingLanguages",
+      "titlePt": "Linguagens de programação e ecossistemas",
+      "pendingFile": "programmingLanguagesMass.jsonl",
+      "recordCount": 100,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Sintaxe, ferramentas, frameworks, testes e arquitetura de software."
+    },
+    {
+      "id": "databases",
+      "titlePt": "Bases de dados e armazenamento",
+      "pendingFile": "databasesMass.jsonl",
+      "recordCount": 100,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "SQL, modelagem, motores relacionais e NoSQL, desempenho e distribuição."
+    },
+    {
+      "id": "healthWellnessBasics",
+      "titlePt": "Saúde e bem-estar — noções gerais",
+      "pendingFile": "healthWellnessBasicsMass.jsonl",
+      "recordCount": 10,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Hidratação, sono, actividade física, hábitos e conceitos introdutórios."
+    },
+    {
+      "id": "personalFinanceBasics",
+      "titlePt": "Finanças pessoais — noções gerais",
+      "pendingFile": "personalFinanceBasicsMass.jsonl",
+      "recordCount": 10,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Orçamento, poupança, juros, crédito e objectivos financeiros."
+    },
+    {
+      "id": "brazilHistoryBasics",
+      "titlePt": "História do Brasil — noções gerais",
+      "pendingFile": "brazilHistoryBasicsMass.jsonl",
+      "recordCount": 48,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Colónia, independência, república, períodos e marcos introdutórios."
+    },
+    {
+      "id": "geographyClimateBasics",
+      "titlePt": "Geografia e clima — noções gerais",
+      "pendingFile": "geographyClimateBasicsMass.jsonl",
+      "recordCount": 10,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Coordenadas, biomas, relevo, clima e fenómenos físicos básicos."
+    },
+    {
+      "id": "humanBiologyBasics",
+      "titlePt": "Biologia humana — noções gerais",
+      "pendingFile": "humanBiologyBasicsMass.jsonl",
+      "recordCount": 10,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Células, sistemas do corpo e conceitos introdutórios."
+    },
+    {
+      "id": "everydayScienceBasics",
+      "titlePt": "Ciência do quotidiano — noções gerais",
+      "pendingFile": "everydayScienceBasicsMass.jsonl",
+      "recordCount": 10,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Física e química simples: água, energia, luz e som."
+    },
+    {
+      "id": "studySkillsBasics",
+      "titlePt": "Estudo e aprendizagem — noções gerais",
+      "pendingFile": "studySkillsBasicsMass.jsonl",
+      "recordCount": 10,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Foco, planeamento, técnicas de revisão e hábitos de estudo."
+    },
+    {
+      "id": "workplaceSoftSkills",
+      "titlePt": "Trabalho e competências interpessoais",
+      "pendingFile": "workplaceSoftSkillsMass.jsonl",
+      "recordCount": 10,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Comunicação, feedback, equipa e inteligência emocional no emprego."
+    },
+    {
+      "id": "sustainabilityBasics",
+      "titlePt": "Sustentabilidade e ambiente — noções gerais",
+      "pendingFile": "sustainabilityBasicsMass.jsonl",
+      "recordCount": 10,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Carbono, renováveis, reciclagem, biodiversidade e consumo."
+    },
+    {
+      "id": "cookingNutritionBasics",
+      "titlePt": "Culinária e nutrição — noções gerais",
+      "pendingFile": "cookingNutritionBasicsMass.jsonl",
+      "recordCount": 10,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Macronutrientes, segurança alimentar e hábitos na cozinha."
+    },
+    {
+      "id": "universeAstronomyBasics",
+      "titlePt": "Universo e astronomia — noções gerais",
+      "pendingFile": "universeAstronomyBasicsMass.jsonl",
+      "recordCount": 62,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Cosmologia, Sistema Solar, estrelas, galáxias e observação."
+    },
+    {
+      "id": "mathematicsBasics",
+      "titlePt": "Matemática — noções gerais",
+      "pendingFile": "mathematicsBasicsMass.jsonl",
+      "recordCount": 67,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Álgebra, análise introdutória, probabilidade, geometria e conjuntos."
+    },
+    {
+      "id": "programmingLogicBasics",
+      "titlePt": "Lógica de programação e algoritmos",
+      "pendingFile": "programmingLogicBasicsMass.jsonl",
+      "recordCount": 71,
+      "language": "pt-BR",
+      "status": "pending",
+      "notesPt": "Proposições, condicionais, laços, recursão, complexidade e provas básicas."
+    }
+  ],
+  "totals": {
+    "topicsListed": 17,
+    "recordsInPendingIndexed": 630
+  }
+}

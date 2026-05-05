@@ -1,0 +1,4 @@
+{"input": "O que é uma soneto?", "output": "Soneto é poema fixo de catorze versos com rimas reguladas.", "approved": true, "language": "pt-BR"}
+{"input": "Defina narrador em primeira pessoa.", "output": "Narrador usa eu e participa como personagem.", "approved": true, "language": "pt-BR"}
+{"input": "O que é metáfora?", "output": "Metáfora compara termos por analogia sem conectivo explícito.", "approved": true, "language": "pt-BR"}
+{"input": "Explique trama e subplot.", "output": "Trama principal guia a história; subplot acompanha linha secundária.", "approved": true, "language": "pt-BR"}

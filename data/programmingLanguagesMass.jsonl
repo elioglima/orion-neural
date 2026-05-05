@@ -1,0 +1,100 @@
+{"input": "O que é a linguagem Python?", "output": "Python é uma linguagem interpretada, de alto nível e multiparadigma, popular em dados e automação.", "approved": true, "language": "pt-BR"}
+{"input": "Para que serve o pip?", "output": "pip instala e gere pacotes Python a partir do PyPI.", "approved": true, "language": "pt-BR"}
+{"input": "O que é um venv?", "output": "venv cria ambiente virtual isolado com Python e dependências por projeto.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma lista em Python?", "output": "Lista é sequência mutável ordenada com colchetes, por exemplo [1, 2, 3].", "approved": true, "language": "pt-BR"}
+{"input": "O que é um dicionário em Python?", "output": "Dicionário mapeia chaves a valores com sintaxe {chave: valor}.", "approved": true, "language": "pt-BR"}
+{"input": "O que é uma tupla em Python?", "output": "Tupla é sequência imutável definida com parênteses ou vírgulas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é list comprehension?", "output": "Forma concisa de criar listas a partir de iteráveis com filtros opcionais.", "approved": true, "language": "pt-BR"}
+{"input": "O que é def em Python?", "output": "def define função com nome, parâmetros e corpo indentado.", "approved": true, "language": "pt-BR"}
+{"input": "O que é *args?", "output": "*args recolhe argumentos posicionais extras numa tupla.", "approved": true, "language": "pt-BR"}
+{"input": "O que é **kwargs?", "output": "**kwargs recolhe argumentos nomeados extras num dicionário.", "approved": true, "language": "pt-BR"}
+{"input": "O que é decorator?", "output": "Função que envolve outra para adicionar comportamento antes ou depois.", "approved": true, "language": "pt-BR"}
+{"input": "O que é PEP 8?", "output": "Guia de estilo oficial para código Python.", "approved": true, "language": "pt-BR"}
+{"input": "O que é None?", "output": "Representa ausência de valor.", "approved": true, "language": "pt-BR"}
+{"input": "O que é slicing?", "output": "Extrai partes de sequências com [início:fim:passo].", "approved": true, "language": "pt-BR"}
+{"input": "O que é generator?", "output": "Produz valores sob demanda com yield.", "approved": true, "language": "pt-BR"}
+{"input": "O que é asyncio?", "output": "Suporta código concorrente assíncrono com async e await.", "approved": true, "language": "pt-BR"}
+{"input": "O que é type hints?", "output": "Anotações de tipo opcionais que documentam e ajudam mypy.", "approved": true, "language": "pt-BR"}
+{"input": "O que é pytest?", "output": "Framework popular para testes automáticos em Python.", "approved": true, "language": "pt-BR"}
+{"input": "O que é NumPy?", "output": "Biblioteca de arrays numéricos eficientes.", "approved": true, "language": "pt-BR"}
+{"input": "O que é JavaScript?", "output": "Linguagem dinâmica para browser e, com Node.js, para servidores.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Node.js?", "output": "Executa JavaScript fora do browser com motor V8.", "approved": true, "language": "pt-BR"}
+{"input": "O que é npm?", "output": "Registo e ferramenta de pacotes JavaScript.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Promise?", "output": "Representa valor futuro de operação assíncrona.", "approved": true, "language": "pt-BR"}
+{"input": "O que é async/await em JS?", "output": "Simplifica cadeias de Promises.", "approved": true, "language": "pt-BR"}
+{"input": "O que é closure em JS?", "output": "Função que captura variáveis do escopo onde foi criada.", "approved": true, "language": "pt-BR"}
+{"input": "O que é let e const?", "output": "let e const têm escopo de bloco; const não reatribui referência.", "approved": true, "language": "pt-BR"}
+{"input": "O que é TypeScript?", "output": "Superset de JavaScript com tipos estáticos opcionais.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Java?", "output": "Linguagem OOP compilada para bytecode na JVM.", "approved": true, "language": "pt-BR"}
+{"input": "O que é JVM?", "output": "Máquina virtual que executa bytecode Java.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Maven?", "output": "Automatiza build Java com pom.xml.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Gradle?", "output": "Build com DSL Groovy ou Kotlin e cache incremental.", "approved": true, "language": "pt-BR"}
+{"input": "O que é interface em Java?", "output": "Define contrato de métodos a implementar.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Spring Boot?", "output": "Framework que simplifica apps Java com convenção.", "approved": true, "language": "pt-BR"}
+{"input": "O que é C?", "output": "Linguagem procedural de baixo nível para sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é ponteiro em C?", "output": "Guarda endereço de memória de outra variável.", "approved": true, "language": "pt-BR"}
+{"input": "O que é malloc?", "output": "Aloca memória dinâmica no heap.", "approved": true, "language": "pt-BR"}
+{"input": "O que é C++?", "output": "Estende C com classes, templates e RAII.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Go?", "output": "Linguagem com goroutines e compilação rápida.", "approved": true, "language": "pt-BR"}
+{"input": "O que é goroutine?", "output": "Função concorrente leve em Go.", "approved": true, "language": "pt-BR"}
+{"input": "O que é channel em Go?", "output": "Canal tipado entre goroutines.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Rust?", "output": "Segurança de memória sem GC com ownership.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Cargo?", "output": "Build e pacotes do Rust.", "approved": true, "language": "pt-BR"}
+{"input": "O que é PHP?", "output": "Linguagem server-side comum na web.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Composer?", "output": "Gestor de dependências PHP.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Ruby?", "output": "Linguagem OOP com sintaxe elegante.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Ruby on Rails?", "output": "Framework web com convenção sobre configuração.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Swift?", "output": "Linguagem Apple para iOS e servidores.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Kotlin?", "output": "Linguagem JVM moderna para Android e backend.", "approved": true, "language": "pt-BR"}
+{"input": "O que é linguagem compilada?", "output": "Traduz fonte para executável ou bytecode antes de correr.", "approved": true, "language": "pt-BR"}
+{"input": "O que é linguagem interpretada?", "output": "Executa via interpretador em tempo de execução.", "approved": true, "language": "pt-BR"}
+{"input": "O que é tipagem estática?", "output": "Tipos verificados em tempo de compilação.", "approved": true, "language": "pt-BR"}
+{"input": "O que é tipagem dinâmica?", "output": "Tipos associados em tempo de execução.", "approved": true, "language": "pt-BR"}
+{"input": "O que é OOP?", "output": "Organiza código em objetos com estado e comportamento.", "approved": true, "language": "pt-BR"}
+{"input": "O que é programação funcional?", "output": "Enfatiza funções puras e imutabilidade.", "approved": true, "language": "pt-BR"}
+{"input": "O que é recursão?", "output": "Função que chama a si mesma até caso base.", "approved": true, "language": "pt-BR"}
+{"input": "O que é garbage collector?", "output": "Reclama memória não referenciada automaticamente.", "approved": true, "language": "pt-BR"}
+{"input": "O que é stack overflow?", "output": "Pilha de chamadas excede limite, por exemplo recursão infinita.", "approved": true, "language": "pt-BR"}
+{"input": "O que é framework?", "output": "Define esqueleto da aplicação e inversão de controlo.", "approved": true, "language": "pt-BR"}
+{"input": "O que é SDK?", "output": "Kit com APIs e ferramentas para uma plataforma.", "approved": true, "language": "pt-BR"}
+{"input": "O que é REPL?", "output": "Loop interativo read-eval-print.", "approved": true, "language": "pt-BR"}
+{"input": "O que é FFI?", "output": "Chama código de outra linguagem, por exemplo C desde Python.", "approved": true, "language": "pt-BR"}
+{"input": "O que é transpilação?", "output": "Traduz código para outra linguagem, como TS para JS.", "approved": true, "language": "pt-BR"}
+{"input": "O que é bytecode?", "output": "Código intermédio para máquina virtual.", "approved": true, "language": "pt-BR"}
+{"input": "O que é JIT?", "output": "Compila trechos em tempo de execução.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Haskell?", "output": "Linguagem funcional pura com tipos fortes.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Lua?", "output": "Linguagem leve para scripting embutido.", "approved": true, "language": "pt-BR"}
+{"input": "O que é R?", "output": "Linguagem para estatística e dados.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Solidity?", "output": "Contratos inteligentes em blockchains EVM.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Julia?", "output": "Computação técnica com desempenho alto.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Dart?", "output": "Usada com Flutter para UI multiplataforma.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Scala?", "output": "OOP e funcional na JVM.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Elixir?", "output": "Na BEAM com modelo ator.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Erlang?", "output": "Tolerância a falhas e processos leves.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Clojure?", "output": "Lisp na JVM.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Perl?", "output": "Texto e administração de sistemas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é shell script?", "output": "Automatiza comandos no terminal.", "approved": true, "language": "pt-BR"}
+{"input": "O que é package manager?", "output": "Resolve e instala dependências declaradas.", "approved": true, "language": "pt-BR"}
+{"input": "O que é lockfile?", "output": "Fixa versões exatas para builds reprodutíveis.", "approved": true, "language": "pt-BR"}
+{"input": "O que é monorepo?", "output": "Um repositório com vários pacotes ou serviços.", "approved": true, "language": "pt-BR"}
+{"input": "O que é GIL em Python?", "output": "Lock global limita threads CPU-bound no CPython.", "approved": true, "language": "pt-BR"}
+{"input": "O que é multiprocessing?", "output": "Processos separados para paralelismo CPU.", "approved": true, "language": "pt-BR"}
+{"input": "O que é monkey patching?", "output": "Altera comportamento em tempo de execução.", "approved": true, "language": "pt-BR"}
+{"input": "O que é duck typing?", "output": "Foco no comportamento observável do objeto.", "approved": true, "language": "pt-BR"}
+{"input": "O que é reflection?", "output": "Inspeciona tipos em tempo de execução.", "approved": true, "language": "pt-BR"}
+{"input": "O que é mutex?", "output": "Exclusão mútua em secção crítica.", "approved": true, "language": "pt-BR"}
+{"input": "O que é deadlock?", "output": "Espera circular sem progresso.", "approved": true, "language": "pt-BR"}
+{"input": "O que é race condition?", "output": "Resultado depende da ordem concorrente.", "approved": true, "language": "pt-BR"}
+{"input": "O que é pure function?", "output": "Sem efeitos laterais; mesma saída para mesma entrada.", "approved": true, "language": "pt-BR"}
+{"input": "O que é lambda?", "output": "Função anónima inline.", "approved": true, "language": "pt-BR"}
+{"input": "O que é map/filter/reduce?", "output": "Operações funcionais sobre coleções.", "approved": true, "language": "pt-BR"}
+{"input": "O que é trait em Rust?", "output": "Comportamento partilhável entre tipos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é pré-processador em C?", "output": "Expande includes e macros.", "approved": true, "language": "pt-BR"}
+{"input": "O que é undefined behavior em C?", "output": "Comportamento não definido pelo standard.", "approved": true, "language": "pt-BR"}
+{"input": "O que é dataclass?", "output": "Em Python, gera boilerplate para classes de dados.", "approved": true, "language": "pt-BR"}
+{"input": "O que é context manager?", "output": "with garante setup e teardown.", "approved": true, "language": "pt-BR"}
+{"input": "O que é argparse?", "output": "Parsing de argumentos de linha de comando em Python.", "approved": true, "language": "pt-BR"}
+{"input": "O que é Dockerfile?", "output": "Receita para imagem de contentor.", "approved": true, "language": "pt-BR"}
+{"input": "O que é GraphQL?", "output": "Consulta APIs pedindo campos exatos.", "approved": true, "language": "pt-BR"}
+{"input": "O que é gRPC?", "output": "RPC com protobuf e HTTP/2.", "approved": true, "language": "pt-BR"}
+{"input": "O que é OAuth2?", "output": "Autorização com tokens delegados.", "approved": true, "language": "pt-BR"}
