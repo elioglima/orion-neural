@@ -1,0 +1,74 @@
+# Orion Neural — núcleo Python (`neural-core`)
+
+Pacote **`orion_neural`**: carregamento de dataset, tokenizer, modelo Transformer mini (V1), treino em CPU e inferência greedy. A configuração ativa do modelo e do treino está em **`../storage/configs/modelConfigV1.json`** (relativo à raiz do repositório).
+
+## Pré-requisitos
+
+- Python **3.13+** recomendado (ambiente local testado com 3.13).
+- Repositório clonado com a pasta **`storage/`** intacta (configs, datasets de exemplo).
+
+## Ambiente virtual
+
+O venv do projeto fica neste diretório:
+
+```bash
+cd neural-core
+python3 -m venv pyvenv
+source pyvenv/bin/activate
+pip install -U pip setuptools wheel
+pip install -r requirements.txt
+```
+
+O ficheiro `requirements.txt` instala dependências (`torch`, `numpy`) e o pacote em modo editável (`-e .`).
+
+## Executar o treino
+
+A partir de **`neural-core`**, com o venv ativo:
+
+```bash
+python -m orion_neural.training.runTraining --dataset toyDataset.jsonl
+```
+
+Opções úteis:
+
+| Opção | Descrição |
+|--------|-----------|
+| `--dataset` | Nome do ficheiro JSONL dentro de `storage/datasets/approved/` (padrão: `toyDataset.jsonl`). |
+| `--device` | `cpu` ou `cuda` (padrão: `cpu`). |
+| `--epochs` | Sobrescreve só o número de épocas definido em `modelConfigV1.json` → `trainingHyperparams.epochs`. |
+
+Saídas por run:
+
+- `storage/models/training/run_<timestamp>/checkpoint.pt` — pesos do modelo.
+- `storage/models/training/run_<timestamp>/metrics.json` — perdas por época.
+- `storage/models/training/run_<timestamp>/modelConfigV1.snapshot.json` — cópia da config usada na run.
+- `storage/vocab/vocabulary.json` — vocabulário gerado a partir do split de treino (atualizado a cada treino).
+
+## Executar inferência (geração)
+
+Indique o checkpoint de uma run concreta:
+
+```bash
+python -m orion_neural.inference.runGenerate \
+  --checkpoint ../storage/models/training/run_<timestamp>/checkpoint.pt \
+  --prompt "Qual é o seu nome?"
+```
+
+| Opção | Descrição |
+|--------|-----------|
+| `--checkpoint` | Caminho para `checkpoint.pt`. |
+| `--prompt` | Texto de entrada (será tokenizado como no treino). |
+| `--device` | `cpu` ou `cuda`. |
+
+A config e o vocabulário lidos são os da raiz do repo (`storage/configs/modelConfigV1.json` e `storage/vocab/vocabulary.json`). Garanta que o vocabulário corresponde ao treino que produziu o checkpoint (ou volte a treinar para alinhar).
+
+## Resolução da raiz do repositório
+
+Os scripts procuram **`storage/configs/modelConfigV1.json`** a partir do diretório de trabalho atual e pastas superiores. Execute normalmente a partir de **`neural-core`** ou da **raiz do repo**; não é necessário exportar `PYTHONPATH` manualmente após `pip install -e .`.
+
+## Documentação relacionada
+
+- Licença (uso não comercial): `../LICENSE`
+- Plano de fases: `../docs/developmentPlan.md`
+- Contrato `model.orion` (próximas fases): `../docs/modelOrionContract.md`
+- Visão de produto e arquitetura: `../docs/README.md`

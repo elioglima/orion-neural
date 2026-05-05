@@ -1,0 +1,50 @@
+{
+  "modelVersion": "v1",
+  "embeddingDim": 8,
+  "vocabSize": 1000,
+  "maxPositions": 128,
+  "attentionDim": 8,
+  "ffnHiddenDim": 16,
+  "projectionVocabDim": 1000,
+  "specialTokens": {
+    "padId": 0,
+    "unkId": 1,
+    "bosId": 2,
+    "eosId": 3,
+    "reservedCount": 4,
+    "firstUserTokenId": 4
+  },
+  "vocabPersistence": {
+    "fileName": "vocabulary.json",
+    "relativeTo": "storage/vocab"
+  },
+  "paths": {
+    "datasetsPending": "storage/datasets/pending",
+    "datasetsApproved": "storage/datasets/approved",
+    "datasetsRejected": "storage/datasets/rejected",
+    "datasetsTrained": "storage/datasets/trained",
+    "vocabDir": "storage/vocab",
+    "configsDir": "storage/configs",
+    "modelsActive": "storage/models/active",
+    "modelsStaging": "storage/models/staging",
+    "modelsArchive": "storage/models/archive",
+    "modelsTraining": "storage/models/training"
+  },
+  "datasetLoader": {
+    "assumeApprovedWhenMissing": true,
+    "skipWhenApprovedFalse": true
+  },
+  "trainingSplit": {
+    "trainRatio": 0.9,
+    "seed": 42
+  },
+  "trainingHyperparams": {
+    "epochs": 120,
+    "batchSize": 4,
+    "learningRate": 0.001,
+    "weightDecay": 0.0,
+    "gradClipNorm": 1.0,
+    "logIntervalSteps": 5,
+    "inferenceMaxNewTokens": 64
+  }
+}
